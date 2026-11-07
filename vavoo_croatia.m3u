@@ -1,1 +1,523 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="ARENA SPORT 1 HR (7).hr" tvg-name="ARENA SPORT 1 HR (7)" group-title="Balkans",ARENA SPORT 1 HR (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F79472391
+#EXTINF:-1 tvg-id="ARENA SPORT PREMIUM 1 (7).hr" tvg-name="ARENA SPORT PREMIUM 1 (7)" group-title="Balkans",ARENA SPORT PREMIUM 1 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2057912072
+#EXTINF:-1 tvg-id="ARENA SPORT PREMIUM 2 (7).hr" tvg-name="ARENA SPORT PREMIUM 2 (7)" group-title="Balkans",ARENA SPORT PREMIUM 2 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1024017880
+#EXTINF:-1 tvg-id="ARENA SPORT 1 SRB (7).hr" tvg-name="ARENA SPORT 1 SRB (7)" group-title="Balkans",ARENA SPORT 1 SRB (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2389983617
+#EXTINF:-1 tvg-id="ARENA SPORT 1 HD (1).hr" tvg-name="ARENA SPORT 1 HD (1)" group-title="Balkans",ARENA SPORT 1 HD (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F418286784
+#EXTINF:-1 tvg-id="RTS 1 (7).hr" tvg-name="RTS 1 (7)" group-title="Balkans",RTS 1 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3977868689
+#EXTINF:-1 tvg-id="ARENA SPORT 2 BIH (7).hr" tvg-name="ARENA SPORT 2 BIH (7)" group-title="Balkans",ARENA SPORT 2 BIH (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1441857735
+#EXTINF:-1 tvg-id="ARENA SPORT 2 HD (1).hr" tvg-name="ARENA SPORT 2 HD (1)" group-title="Balkans",ARENA SPORT 2 HD (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2522975011
+#EXTINF:-1 tvg-id="ARENA SPORT 2 SRB (7).hr" tvg-name="ARENA SPORT 2 SRB (7)" group-title="Balkans",ARENA SPORT 2 SRB (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3086581060
+#EXTINF:-1 tvg-id="RTS 2 (7).hr" tvg-name="RTS 2 (7)" group-title="Balkans",RTS 2 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2864254785
+#EXTINF:-1 tvg-id="ARENA SPORT 10 HR (7).hr" tvg-name="ARENA SPORT 10 HR (7)" group-title="Balkans",ARENA SPORT 10 HR (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3991014499
+#EXTINF:-1 tvg-id="ARENA SPORT 4 HD (1).hr" tvg-name="ARENA SPORT 4 HD (1)" group-title="Balkans",ARENA SPORT 4 HD (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1343128228
+#EXTINF:-1 tvg-id="NOVA BH (7).hr" tvg-name="NOVA BH (7)" group-title="Balkans",NOVA BH (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F663124824
+#EXTINF:-1 tvg-id="ARENA SPORT 3 HD (1).hr" tvg-name="ARENA SPORT 3 HD (1)" group-title="Balkans",ARENA SPORT 3 HD (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1523289021
+#EXTINF:-1 tvg-id="ARENA SPORT 4 BIH (7).hr" tvg-name="ARENA SPORT 4 BIH (7)" group-title="Balkans",ARENA SPORT 4 BIH (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F652966221
+#EXTINF:-1 tvg-id="PINK 1 (1).hr" tvg-name="PINK 1 (1)" group-title="Balkans",PINK 1 (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2085201572
+#EXTINF:-1 tvg-id="ARENA SPORT 5 HD (1).hr" tvg-name="ARENA SPORT 5 HD (1)" group-title="Balkans",ARENA SPORT 5 HD (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2628026938
+#EXTINF:-1 tvg-id="ARENA SPORT 3 SRB (7).hr" tvg-name="ARENA SPORT 3 SRB (7)" group-title="Balkans",ARENA SPORT 3 SRB (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2692901127
+#EXTINF:-1 tvg-id="ARENA SPORT 5 [LIVE DURING EVENTS ONLY] (7).hr" tvg-name="ARENA SPORT 5 [LIVE DURING EVENTS ONLY] (7)" group-title="Balkans",ARENA SPORT 5 [LIVE DURING EVENTS ONLY] (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2118074007
+#EXTINF:-1 tvg-id="ARENA SPORT 5 SRB (7).hr" tvg-name="ARENA SPORT 5 SRB (7)" group-title="Balkans",ARENA SPORT 5 SRB (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3549958285
+#EXTINF:-1 tvg-id="LUD ZBUNJEN NORMALAN (7).hr" tvg-name="LUD ZBUNJEN NORMALAN (7)" group-title="Balkans",LUD ZBUNJEN NORMALAN (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1205199104
+#EXTINF:-1 tvg-id="ARENA SPORT 4 SRB (7).hr" tvg-name="ARENA SPORT 4 SRB (7)" group-title="Balkans",ARENA SPORT 4 SRB (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3303212238
+#EXTINF:-1 tvg-id="FEDERALNA TELEVIZIJA (7).hr" tvg-name="FEDERALNA TELEVIZIJA (7)" group-title="Balkans",FEDERALNA TELEVIZIJA (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F106979797
+#EXTINF:-1 tvg-id="ARENA SPORT PREMIUM 3 (7).hr" tvg-name="ARENA SPORT PREMIUM 3 (7)" group-title="Balkans",ARENA SPORT PREMIUM 3 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F6909032
+#EXTINF:-1 tvg-id="HAYAT (7).hr" tvg-name="HAYAT (7)" group-title="Balkans",HAYAT (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3601267133
+#EXTINF:-1 tvg-id="CINESTAR ACTION (1).hr" tvg-name="CINESTAR ACTION (1)" group-title="Balkans",CINESTAR ACTION (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1294430320
+#EXTINF:-1 tvg-id="AMC (1).hr" tvg-name="AMC (1)" group-title="Balkans",AMC (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2245194560
+#EXTINF:-1 tvg-id="ANIMAL PLANET (1).hr" tvg-name="ANIMAL PLANET (1)" group-title="Balkans",ANIMAL PLANET (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2168918882
+#EXTINF:-1 tvg-id="AXN (1).hr" tvg-name="AXN (1)" group-title="Balkans",AXN (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F777626841
+#EXTINF:-1 tvg-id="HRT 3 (7).hr" tvg-name="HRT 3 (7)" group-title="Balkans",HRT 3 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2919225623
+#EXTINF:-1 tvg-id="N1 SRB (7).hr" tvg-name="N1 SRB (7)" group-title="Balkans",N1 SRB (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2826018474
+#EXTINF:-1 tvg-id="24 KITCHEN (7).hr" tvg-name="24 KITCHEN (7)" group-title="Balkans",24 KITCHEN (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F802245103
+#EXTINF:-1 tvg-id="CINEMAX 1 (7).hr" tvg-name="CINEMAX 1 (7)" group-title="Balkans",CINEMAX 1 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1989623711
+#EXTINF:-1 tvg-id="CINESTAR FANTASY (1).hr" tvg-name="CINESTAR FANTASY (1)" group-title="Balkans",CINESTAR FANTASY (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2089535721
+#EXTINF:-1 tvg-id="FILMBOX (7).hr" tvg-name="FILMBOX (7)" group-title="Balkans",FILMBOX (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1045294698
+#EXTINF:-1 tvg-id="HAPPY TV (7).hr" tvg-name="HAPPY TV (7)" group-title="Balkans",HAPPY TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1442214730
+#EXTINF:-1 tvg-id="HRT 2 (7).hr" tvg-name="HRT 2 (7)" group-title="Balkans",HRT 2 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2426400935
+#EXTINF:-1 tvg-id="HRT 4 (7).hr" tvg-name="HRT 4 (7)" group-title="Balkans",HRT 4 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F534709511
+#EXTINF:-1 tvg-id="PINK 1 (7).hr" tvg-name="PINK 1 (7)" group-title="Balkans",PINK 1 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3013941449
+#EXTINF:-1 tvg-id="PINK ACTION (1).hr" tvg-name="PINK ACTION (1)" group-title="Balkans",PINK ACTION (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1266026394
+#EXTINF:-1 tvg-id="SPORT KLUB 1 (1).hr" tvg-name="SPORT KLUB 1 (1)" group-title="Balkans",SPORT KLUB 1 (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4133020721
+#EXTINF:-1 tvg-id="AXN (7).hr" tvg-name="AXN (7)" group-title="Balkans",AXN (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2587266077
+#EXTINF:-1 tvg-id="CARTOON NETWORK (7).hr" tvg-name="CARTOON NETWORK (7)" group-title="Balkans",CARTOON NETWORK (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4201794202
+#EXTINF:-1 tvg-id="CINEMANIA (1).hr" tvg-name="CINEMANIA (1)" group-title="Balkans",CINEMANIA (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3999207369
+#EXTINF:-1 tvg-id="DISCOVERY ID (7).hr" tvg-name="DISCOVERY ID (7)" group-title="Balkans",DISCOVERY ID (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F858477141
+#EXTINF:-1 tvg-id="DM SAT (7).hr" tvg-name="DM SAT (7)" group-title="Balkans",DM SAT (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3274058933
+#EXTINF:-1 tvg-id="FILMBOX EXTRA (7).hr" tvg-name="FILMBOX EXTRA (7)" group-title="Balkans",FILMBOX EXTRA (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2174124399
+#EXTINF:-1 tvg-id="HBO 3 (7).hr" tvg-name="HBO 3 (7)" group-title="Balkans",HBO 3 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3030196232
+#EXTINF:-1 tvg-id="IZVORNA TV (7).hr" tvg-name="IZVORNA TV (7)" group-title="Balkans",IZVORNA TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2180774477
+#EXTINF:-1 tvg-id="MTV (7).hr" tvg-name="MTV (7)" group-title="Balkans",MTV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2059729489
+#EXTINF:-1 tvg-id="PINK 2 (7).hr" tvg-name="PINK 2 (7)" group-title="Balkans",PINK 2 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4093993497
+#EXTINF:-1 tvg-id="SPORT KLUB 1 (7).hr" tvg-name="SPORT KLUB 1 (7)" group-title="Balkans",SPORT KLUB 1 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2074791740
+#EXTINF:-1 tvg-id="SPORT KLUB 2 [LIVE DURING EVENTS ONLY] (7).hr" tvg-name="SPORT KLUB 2 [LIVE DURING EVENTS ONLY] (7)" group-title="Balkans",SPORT KLUB 2 [LIVE DURING EVENTS ONLY] (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2936483261
+#EXTINF:-1 tvg-id="BBC EARTH (7).hr" tvg-name="BBC EARTH (7)" group-title="Balkans",BBC EARTH (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1561391128
+#EXTINF:-1 tvg-id="BN MUSIC (7).hr" tvg-name="BN MUSIC (7)" group-title="Balkans",BN MUSIC (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F446208285
+#EXTINF:-1 tvg-id="CINEMA TV BH (7).hr" tvg-name="CINEMA TV BH (7)" group-title="Balkans",CINEMA TV BH (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3863662541
+#EXTINF:-1 tvg-id="CINESTAR ACTION TV (7).hr" tvg-name="CINESTAR ACTION TV (7)" group-title="Balkans",CINESTAR ACTION TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3874892108
+#EXTINF:-1 tvg-id="CINESTAR PREMIERE 1 (1).hr" tvg-name="CINESTAR PREMIERE 1 (1)" group-title="Balkans",CINESTAR PREMIERE 1 (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2024576859
+#EXTINF:-1 tvg-id="DA VINCI LEARNING (7).hr" tvg-name="DA VINCI LEARNING (7)" group-title="Balkans",DA VINCI LEARNING (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F297494844
+#EXTINF:-1 tvg-id="DOKU TV (7).hr" tvg-name="DOKU TV (7)" group-title="Balkans",DOKU TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1778938190
+#EXTINF:-1 tvg-id="EUROSPORT 1 (7).hr" tvg-name="EUROSPORT 1 (7)" group-title="Balkans",EUROSPORT 1 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F330188485
+#EXTINF:-1 tvg-id="FOX CRIME (7).hr" tvg-name="FOX CRIME (7)" group-title="Balkans",FOX CRIME (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3060779131
+#EXTINF:-1 tvg-id="HAYAT FOLK (7).hr" tvg-name="HAYAT FOLK (7)" group-title="Balkans",HAYAT FOLK (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4138302100
+#EXTINF:-1 tvg-id="HAYAT PLUS (7).hr" tvg-name="HAYAT PLUS (7)" group-title="Balkans",HAYAT PLUS (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F165468085
+#EXTINF:-1 tvg-id="HISTORY CHANNEL (7).hr" tvg-name="HISTORY CHANNEL (7)" group-title="Balkans",HISTORY CHANNEL (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1761826370
+#EXTINF:-1 tvg-id="KINO TV (7).hr" tvg-name="KINO TV (7)" group-title="Balkans",KINO TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1392680291
+#EXTINF:-1 tvg-id="M1 FILM (7).hr" tvg-name="M1 FILM (7)" group-title="Balkans",M1 FILM (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F861731842
+#EXTINF:-1 tvg-id="MAXCRO SELECT 9 (7).hr" tvg-name="MAXCRO SELECT 9 (7)" group-title="Balkans",MAXCRO SELECT 9 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1678720811
+#EXTINF:-1 tvg-id="MTV 00S (7).hr" tvg-name="MTV 00S (7)" group-title="Balkans",MTV 00S (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1265586676
+#EXTINF:-1 tvg-id="NATIONAL GEOGRAPHIC HD (1).hr" tvg-name="NATIONAL GEOGRAPHIC HD (1)" group-title="Balkans",NATIONAL GEOGRAPHIC HD (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1939231416
+#EXTINF:-1 tvg-id="OBN (7).hr" tvg-name="OBN (7)" group-title="Balkans",OBN (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1749341885
+#EXTINF:-1 tvg-id="PINK 2 (1).hr" tvg-name="PINK 2 (1)" group-title="Balkans",PINK 2 (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1005182068
+#EXTINF:-1 tvg-id="SPORT KLUB 3 (7).hr" tvg-name="SPORT KLUB 3 (7)" group-title="Balkans",SPORT KLUB 3 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F23764060
+#EXTINF:-1 tvg-id="ANIMAL PLANET (7).hr" tvg-name="ANIMAL PLANET (7)" group-title="Balkans",ANIMAL PLANET (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2913748672
+#EXTINF:-1 tvg-id="CINEMAX 1 HD (1).hr" tvg-name="CINEMAX 1 HD (1)" group-title="Balkans",CINEMAX 1 HD (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2636960944
+#EXTINF:-1 tvg-id="CINEMAX 2 HD (1).hr" tvg-name="CINEMAX 2 HD (1)" group-title="Balkans",CINEMAX 2 HD (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F329503571
+#EXTINF:-1 tvg-id="CINESTAR (1).hr" tvg-name="CINESTAR (1)" group-title="Balkans",CINESTAR (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3780174251
+#EXTINF:-1 tvg-id="CMC TV (7).hr" tvg-name="CMC TV (7)" group-title="Balkans",CMC TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2344983146
+#EXTINF:-1 tvg-id="CRIME & INVESTIGATION (7).hr" tvg-name="CRIME & INVESTIGATION (7)" group-title="Balkans",CRIME & INVESTIGATION (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1184655216
+#EXTINF:-1 tvg-id="DISCOVERY (1).hr" tvg-name="DISCOVERY (1)" group-title="Balkans",DISCOVERY (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2556336719
+#EXTINF:-1 tvg-id="DISCOVERY CI (1).hr" tvg-name="DISCOVERY CI (1)" group-title="Balkans",DISCOVERY CI (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3889340047
+#EXTINF:-1 tvg-id="FILMBOX PLUS (7).hr" tvg-name="FILMBOX PLUS (7)" group-title="Balkans",FILMBOX PLUS (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3436666239
+#EXTINF:-1 tvg-id="FOOD NETWORK (7).hr" tvg-name="FOOD NETWORK (7)" group-title="Balkans",FOOD NETWORK (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F429517847
+#EXTINF:-1 tvg-id="FOX (7).hr" tvg-name="FOX (7)" group-title="Balkans",FOX (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2934104722
+#EXTINF:-1 tvg-id="HAHA (7).hr" tvg-name="HAHA (7)" group-title="Balkans",HAHA (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1788977439
+#EXTINF:-1 tvg-id="HBO 3 HD (1).hr" tvg-name="HBO 3 HD (1)" group-title="Balkans",HBO 3 HD (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1253444189
+#EXTINF:-1 tvg-id="HIT BRCKO (7).hr" tvg-name="HIT BRCKO (7)" group-title="Balkans",HIT BRCKO (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2253144925
+#EXTINF:-1 tvg-id="KLASIK TV (1).hr" tvg-name="KLASIK TV (1)" group-title="Balkans",KLASIK TV (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4019883638
+#EXTINF:-1 tvg-id="PINK HORROR (1).hr" tvg-name="PINK HORROR (1)" group-title="Balkans",PINK HORROR (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1475437684
+#EXTINF:-1 tvg-id="RTL 2 (7).hr" tvg-name="RTL 2 (7)" group-title="Balkans",RTL 2 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F992994150
+#EXTINF:-1 tvg-id="SPORT KLUB 2 (1).hr" tvg-name="SPORT KLUB 2 (1)" group-title="Balkans",SPORT KLUB 2 (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2985860833
+#EXTINF:-1 tvg-id="BALKANIKA (7).hr" tvg-name="BALKANIKA (7)" group-title="Balkans",BALKANIKA (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2398384130
+#EXTINF:-1 tvg-id="CINEMANIA (7).hr" tvg-name="CINEMANIA (7)" group-title="Balkans",CINEMANIA (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2763008054
+#EXTINF:-1 tvg-id="CINESTAR FANTASY (7).hr" tvg-name="CINESTAR FANTASY (7)" group-title="Balkans",CINESTAR FANTASY (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2407104780
+#EXTINF:-1 tvg-id="CINESTAR TV (7).hr" tvg-name="CINESTAR TV (7)" group-title="Balkans",CINESTAR TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3677791084
+#EXTINF:-1 tvg-id="DOCUBOX (7).hr" tvg-name="DOCUBOX (7)" group-title="Balkans",DOCUBOX (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F467190435
+#EXTINF:-1 tvg-id="EUROSPORT 2 (7).hr" tvg-name="EUROSPORT 2 (7)" group-title="Balkans",EUROSPORT 2 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1410219029
+#EXTINF:-1 tvg-id="FOX (1).hr" tvg-name="FOX (1)" group-title="Balkans",FOX (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F445499990
+#EXTINF:-1 tvg-id="FOX MOVIES (1).hr" tvg-name="FOX MOVIES (1)" group-title="Balkans",FOX MOVIES (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2183237728
+#EXTINF:-1 tvg-id="FOX MOVIES (7).hr" tvg-name="FOX MOVIES (7)" group-title="Balkans",FOX MOVIES (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4257106942
+#EXTINF:-1 tvg-id="HAYAT MUSIC (7).hr" tvg-name="HAYAT MUSIC (7)" group-title="Balkans",HAYAT MUSIC (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F206145844
+#EXTINF:-1 tvg-id="HGTV (7).hr" tvg-name="HGTV (7)" group-title="Balkans",HGTV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2946833751
+#EXTINF:-1 tvg-id="LOONEY TUNES (7).hr" tvg-name="LOONEY TUNES (7)" group-title="Balkans",LOONEY TUNES (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2107037648
+#EXTINF:-1 tvg-id="NAT GEO WILD (7).hr" tvg-name="NAT GEO WILD (7)" group-title="Balkans",NAT GEO WILD (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2112036279
+#EXTINF:-1 tvg-id="PINK 3 (1).hr" tvg-name="PINK 3 (1)" group-title="Balkans",PINK 3 (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F109704644
+#EXTINF:-1 tvg-id="RTL (7).hr" tvg-name="RTL (7)" group-title="Balkans",RTL (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3238173013
+#EXTINF:-1 tvg-id="SPORT KLUB 4 (1).hr" tvg-name="SPORT KLUB 4 (1)" group-title="Balkans",SPORT KLUB 4 (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1052273473
+#EXTINF:-1 tvg-id="AXN ADRIA (7).hr" tvg-name="AXN ADRIA (7)" group-title="Balkans",AXN ADRIA (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1781921808
+#EXTINF:-1 tvg-id="CINE+ SELECT 3 (7).hr" tvg-name="CINE+ SELECT 3 (7)" group-title="Balkans",CINE+ SELECT 3 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3970282984
+#EXTINF:-1 tvg-id="CINEMAX 2 (7).hr" tvg-name="CINEMAX 2 (7)" group-title="Balkans",CINEMAX 2 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F825705807
+#EXTINF:-1 tvg-id="CINESTAR PREMIERE 2 (7).hr" tvg-name="CINESTAR PREMIERE 2 (7)" group-title="Balkans",CINESTAR PREMIERE 2 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F993512041
+#EXTINF:-1 tvg-id="CITYPLAY (7).hr" tvg-name="CITYPLAY (7)" group-title="Balkans",CITYPLAY (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3120372067
+#EXTINF:-1 tvg-id="DISCOVERY SCIENCE (7).hr" tvg-name="DISCOVERY SCIENCE (7)" group-title="Balkans",DISCOVERY SCIENCE (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2253936606
+#EXTINF:-1 tvg-id="DOMA (7).hr" tvg-name="DOMA (7)" group-title="Balkans",DOMA (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1039949502
+#EXTINF:-1 tvg-id="FIGHTBOX (7).hr" tvg-name="FIGHTBOX (7)" group-title="Balkans",FIGHTBOX (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2237874125
+#EXTINF:-1 tvg-id="FOX LIFE (1).hr" tvg-name="FOX LIFE (1)" group-title="Balkans",FOX LIFE (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3243625503
+#EXTINF:-1 tvg-id="GRAND 2 (7).hr" tvg-name="GRAND 2 (7)" group-title="Balkans",GRAND 2 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F381504600
+#EXTINF:-1 tvg-id="HAYATOVCI (1).hr" tvg-name="HAYATOVCI (1)" group-title="Balkans",HAYATOVCI (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1368386480
+#EXTINF:-1 tvg-id="HAYATOVCI (7).hr" tvg-name="HAYATOVCI (7)" group-title="Balkans",HAYATOVCI (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F459328591
+#EXTINF:-1 tvg-id="HISTORY 2 (7).hr" tvg-name="HISTORY 2 (7)" group-title="Balkans",HISTORY 2 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F21335052
+#EXTINF:-1 tvg-id="HISTORY HD (1).hr" tvg-name="HISTORY HD (1)" group-title="Balkans",HISTORY HD (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F639412623
+#EXTINF:-1 tvg-id="HNTV (7).hr" tvg-name="HNTV (7)" group-title="Balkans",HNTV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F977098884
+#EXTINF:-1 tvg-id="IDJ TV (7).hr" tvg-name="IDJ TV (7)" group-title="Balkans",IDJ TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F789293011
+#EXTINF:-1 tvg-id="JUGOTON TV (7).hr" tvg-name="JUGOTON TV (7)" group-title="Balkans",JUGOTON TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2383601048
+#EXTINF:-1 tvg-id="KCN 1 (7).hr" tvg-name="KCN 1 (7)" group-title="Balkans",KCN 1 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2634892423
+#EXTINF:-1 tvg-id="KCN 2 (7).hr" tvg-name="KCN 2 (7)" group-title="Balkans",KCN 2 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3668786775
+#EXTINF:-1 tvg-id="KLAPE I TAMBURE (7).hr" tvg-name="KLAPE I TAMBURE (7)" group-title="Balkans",KLAPE I TAMBURE (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1571019946
+#EXTINF:-1 tvg-id="LOV I RIBOLOV (1).hr" tvg-name="LOV I RIBOLOV (1)" group-title="Balkans",LOV I RIBOLOV (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2373884218
+#EXTINF:-1 tvg-id="LOV I RIBOLOV (7).hr" tvg-name="LOV I RIBOLOV (7)" group-title="Balkans",LOV I RIBOLOV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2710949016
+#EXTINF:-1 tvg-id="MAXCRO SELECT 3 (7).hr" tvg-name="MAXCRO SELECT 3 (7)" group-title="Balkans",MAXCRO SELECT 3 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F784279434
+#EXTINF:-1 tvg-id="MINI TV (7).hr" tvg-name="MINI TV (7)" group-title="Balkans",MINI TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2111332007
+#EXTINF:-1 tvg-id="MTV HITS (7).hr" tvg-name="MTV HITS (7)" group-title="Balkans",MTV HITS (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2308335794
+#EXTINF:-1 tvg-id="NICKJR HR (1).hr" tvg-name="NICKJR HR (1)" group-title="Balkans",NICKJR HR (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3723378765
+#EXTINF:-1 tvg-id="NICKTOONS (7).hr" tvg-name="NICKTOONS (7)" group-title="Balkans",NICKTOONS (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2189044746
+#EXTINF:-1 tvg-id="PINK WORLD CINEMA (7).hr" tvg-name="PINK WORLD CINEMA (7)" group-title="Balkans",PINK WORLD CINEMA (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3844486588
+#EXTINF:-1 tvg-id="PRVA PLUS (7).hr" tvg-name="PRVA PLUS (7)" group-title="Balkans",PRVA PLUS (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F700411465
+#EXTINF:-1 tvg-id="PRVA TV (7).hr" tvg-name="PRVA TV (7)" group-title="Balkans",PRVA TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F50943656
+#EXTINF:-1 tvg-id="RED TV (7).hr" tvg-name="RED TV (7)" group-title="Balkans",RED TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4071939005
+#EXTINF:-1 tvg-id="SPORT TV 1 (7).hr" tvg-name="SPORT TV 1 (7)" group-title="Balkans",SPORT TV 1 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1645162648
+#EXTINF:-1 tvg-id="AXN SPIN (7).hr" tvg-name="AXN SPIN (7)" group-title="Balkans",AXN SPIN (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1179697406
+#EXTINF:-1 tvg-id="BALKAN TRIP (7).hr" tvg-name="BALKAN TRIP (7)" group-title="Balkans",BALKAN TRIP (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3630683467
+#EXTINF:-1 tvg-id="CINESTAR PREMIERE 2 (1).hr" tvg-name="CINESTAR PREMIERE 2 (1)" group-title="Balkans",CINESTAR PREMIERE 2 (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1057811851
+#EXTINF:-1 tvg-id="CITY TV (7).hr" tvg-name="CITY TV (7)" group-title="Balkans",CITY TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1794870373
+#EXTINF:-1 tvg-id="DISCOVERY CHANNEL (7).hr" tvg-name="DISCOVERY CHANNEL (7)" group-title="Balkans",DISCOVERY CHANNEL (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3988084672
+#EXTINF:-1 tvg-id="FOX CRIME (1).hr" tvg-name="FOX CRIME (1)" group-title="Balkans",FOX CRIME (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4236308356
+#EXTINF:-1 tvg-id="FOX LIFE (7).hr" tvg-name="FOX LIFE (7)" group-title="Balkans",FOX LIFE (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1324249288
+#EXTINF:-1 tvg-id="KCN 3 (7).hr" tvg-name="KCN 3 (7)" group-title="Balkans",KCN 3 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3888977895
+#EXTINF:-1 tvg-id="RTCG 2 (7).hr" tvg-name="RTCG 2 (7)" group-title="Balkans",RTCG 2 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4057622695
+#EXTINF:-1 tvg-id="RTRS (7).hr" tvg-name="RTRS (7)" group-title="Balkans",RTRS (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F173136522
+#EXTINF:-1 tvg-id="SCIFI (7).hr" tvg-name="SCIFI (7)" group-title="Balkans",SCIFI (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1488837929
+#EXTINF:-1 tvg-id="SPORT KLUB 3 (1).hr" tvg-name="SPORT KLUB 3 (1)" group-title="Balkans",SPORT KLUB 3 (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2358818641
+#EXTINF:-1 tvg-id="SPORT KLUB GOLF (7).hr" tvg-name="SPORT KLUB GOLF (7)" group-title="Balkans",SPORT KLUB GOLF (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1906574408
+#EXTINF:-1 tvg-id="SPORTSKA TV (7).hr" tvg-name="SPORTSKA TV (7)" group-title="Balkans",SPORTSKA TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1583059029
+#EXTINF:-1 tvg-id="ZADRUGA 3 (7).hr" tvg-name="ZADRUGA 3 (7)" group-title="Balkans",ZADRUGA 3 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1025852629
+#EXTINF:-1 tvg-id="CINE+ SELECT 4 (7).hr" tvg-name="CINE+ SELECT 4 (7)" group-title="Balkans",CINE+ SELECT 4 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1585801720
+#EXTINF:-1 tvg-id="CINESTAR TV 2 (7).hr" tvg-name="CINESTAR TV 2 (7)" group-title="Balkans",CINESTAR TV 2 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4087852378
+#EXTINF:-1 tvg-id="GRAND TV (7).hr" tvg-name="GRAND TV (7)" group-title="Balkans",GRAND TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1537612094
+#EXTINF:-1 tvg-id="MAXCRO SELECT 8 (7).hr" tvg-name="MAXCRO SELECT 8 (7)" group-title="Balkans",MAXCRO SELECT 8 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1500452507
+#EXTINF:-1 tvg-id="NATIONAL GEO WILD HD (1).hr" tvg-name="NATIONAL GEO WILD HD (1)" group-title="Balkans",NATIONAL GEO WILD HD (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1589024375
+#EXTINF:-1 tvg-id="PIKABOO (1).hr" tvg-name="PIKABOO (1)" group-title="Balkans",PIKABOO (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4162582937
+#EXTINF:-1 tvg-id="PIKABOO (7).hr" tvg-name="PIKABOO (7)" group-title="Balkans",PIKABOO (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2566968310
+#EXTINF:-1 tvg-id="PINK CRIME & MYSTERY (1).hr" tvg-name="PINK CRIME & MYSTERY (1)" group-title="Balkans",PINK CRIME & MYSTERY (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398596310
+#EXTINF:-1 tvg-id="PINK CRIME & MYSTERY (7).hr" tvg-name="PINK CRIME & MYSTERY (7)" group-title="Balkans",PINK CRIME & MYSTERY (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1334542737
+#EXTINF:-1 tvg-id="PINK FOLK (7).hr" tvg-name="PINK FOLK (7)" group-title="Balkans",PINK FOLK (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2824290269
+#EXTINF:-1 tvg-id="PINK FOLK 1 (1).hr" tvg-name="PINK FOLK 1 (1)" group-title="Balkans",PINK FOLK 1 (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4118748881
+#EXTINF:-1 tvg-id="PINK KIDS (1).hr" tvg-name="PINK KIDS (1)" group-title="Balkans",PINK KIDS (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2796447463
+#EXTINF:-1 tvg-id="PINK KIDS (7).hr" tvg-name="PINK KIDS (7)" group-title="Balkans",PINK KIDS (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3963699480
+#EXTINF:-1 tvg-id="PINK PEDIA (1).hr" tvg-name="PINK PEDIA (1)" group-title="Balkans",PINK PEDIA (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2231709942
+#EXTINF:-1 tvg-id="PINK SCI FI & FANTASY (1).hr" tvg-name="PINK SCI FI & FANTASY (1)" group-title="Balkans",PINK SCI FI & FANTASY (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2309828666
+#EXTINF:-1 tvg-id="PINK SUPER KIDS (7).hr" tvg-name="PINK SUPER KIDS (7)" group-title="Balkans",PINK SUPER KIDS (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F469885336
+#EXTINF:-1 tvg-id="PRVA KICK (7).hr" tvg-name="PRVA KICK (7)" group-title="Balkans",PRVA KICK (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3746124118
+#EXTINF:-1 tvg-id="PRVA MAX (7).hr" tvg-name="PRVA MAX (7)" group-title="Balkans",PRVA MAX (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1795614240
+#EXTINF:-1 tvg-id="RTCG SAT (7).hr" tvg-name="RTCG SAT (7)" group-title="Balkans",RTCG SAT (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F788826952
+#EXTINF:-1 tvg-id="RTL LIVING (7).hr" tvg-name="RTL LIVING (7)" group-title="Balkans",RTL LIVING (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3171935302
+#EXTINF:-1 tvg-id="RTS 3 (7).hr" tvg-name="RTS 3 (7)" group-title="Balkans",RTS 3 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2547590897
+#EXTINF:-1 tvg-id="RTS DRAMA (7).hr" tvg-name="RTS DRAMA (7)" group-title="Balkans",RTS DRAMA (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1047810031
+#EXTINF:-1 tvg-id="RTS TREZOR (7).hr" tvg-name="RTS TREZOR (7)" group-title="Balkans",RTS TREZOR (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F506589367
+#EXTINF:-1 tvg-id="RTS ZIVOT (7).hr" tvg-name="RTS ZIVOT (7)" group-title="Balkans",RTS ZIVOT (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1008132296
+#EXTINF:-1 tvg-id="RTV 1 (7).hr" tvg-name="RTV 1 (7)" group-title="Balkans",RTV 1 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3206634038
+#EXTINF:-1 tvg-id="SUPER STAR TV HD (1).hr" tvg-name="SUPER STAR TV HD (1)" group-title="Balkans",SUPER STAR TV HD (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1773133498
+#EXTINF:-1 tvg-id="TV1000 (1).hr" tvg-name="TV1000 (1)" group-title="Balkans",TV1000 (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2742200248
+#EXTINF:-1 tvg-id="CINE+ SELECT 2 (7).hr" tvg-name="CINE+ SELECT 2 (7)" group-title="Balkans",CINE+ SELECT 2 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3519388760
+#EXTINF:-1 tvg-id="CINESTAR COMEDY (7).hr" tvg-name="CINESTAR COMEDY (7)" group-title="Balkans",CINESTAR COMEDY (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1202980829
+#EXTINF:-1 tvg-id="DISNEY CHANEL (7).hr" tvg-name="DISNEY CHANEL (7)" group-title="Balkans",DISNEY CHANEL (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1846596197
+#EXTINF:-1 tvg-id="PINK BH (7).hr" tvg-name="PINK BH (7)" group-title="Balkans",PINK BH (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1354766451
+#EXTINF:-1 tvg-id="PINK COMEDY (1).hr" tvg-name="PINK COMEDY (1)" group-title="Balkans",PINK COMEDY (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3051675542
+#EXTINF:-1 tvg-id="PINK COMEDY (7).hr" tvg-name="PINK COMEDY (7)" group-title="Balkans",PINK COMEDY (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4042990906
+#EXTINF:-1 tvg-id="PINK EXTRA (1).hr" tvg-name="PINK EXTRA (1)" group-title="Balkans",PINK EXTRA (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2317581732
+#EXTINF:-1 tvg-id="PINK EXTRA (7).hr" tvg-name="PINK EXTRA (7)" group-title="Balkans",PINK EXTRA (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4122781242
+#EXTINF:-1 tvg-id="PINK FAMILY (1).hr" tvg-name="PINK FAMILY (1)" group-title="Balkans",PINK FAMILY (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2969315161
+#EXTINF:-1 tvg-id="PINK FASHION (7).hr" tvg-name="PINK FASHION (7)" group-title="Balkans",PINK FASHION (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1375797154
+#EXTINF:-1 tvg-id="PINK FOLK 1 (7).hr" tvg-name="PINK FOLK 1 (7)" group-title="Balkans",PINK FOLK 1 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2959139965
+#EXTINF:-1 tvg-id="PINK HITS (7).hr" tvg-name="PINK HITS (7)" group-title="Balkans",PINK HITS (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1628980320
+#EXTINF:-1 tvg-id="PINK KUVAR (7).hr" tvg-name="PINK KUVAR (7)" group-title="Balkans",PINK KUVAR (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2481382455
+#EXTINF:-1 tvg-id="PINK MUSIC 1 (1).hr" tvg-name="PINK MUSIC 1 (1)" group-title="Balkans",PINK MUSIC 1 (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F946661176
+#EXTINF:-1 tvg-id="PINK MUSIC 2 (1).hr" tvg-name="PINK MUSIC 2 (1)" group-title="Balkans",PINK MUSIC 2 (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2144116200
+#EXTINF:-1 tvg-id="PINK PLUS TV (7).hr" tvg-name="PINK PLUS TV (7)" group-title="Balkans",PINK PLUS TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2497251648
+#EXTINF:-1 tvg-id="PINK ROMANCE (7).hr" tvg-name="PINK ROMANCE (7)" group-title="Balkans",PINK ROMANCE (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3961402740
+#EXTINF:-1 tvg-id="PINK SCI-FI & FANTASY (7).hr" tvg-name="PINK SCI-FI & FANTASY (7)" group-title="Balkans",PINK SCI-FI & FANTASY (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F559958860
+#EXTINF:-1 tvg-id="PINK SERIJE (7).hr" tvg-name="PINK SERIJE (7)" group-title="Balkans",PINK SERIJE (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3210378316
+#EXTINF:-1 tvg-id="PINK STYLE (7).hr" tvg-name="PINK STYLE (7)" group-title="Balkans",PINK STYLE (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3493997669
+#EXTINF:-1 tvg-id="PINK SUPER KIDS (1).hr" tvg-name="PINK SUPER KIDS (1)" group-title="Balkans",PINK SUPER KIDS (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3892334137
+#EXTINF:-1 tvg-id="PINK THRILLER (7).hr" tvg-name="PINK THRILLER (7)" group-title="Balkans",PINK THRILLER (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1572807593
+#EXTINF:-1 tvg-id="PINK WESTERN (7).hr" tvg-name="PINK WESTERN (7)" group-title="Balkans",PINK WESTERN (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1735334790
+#EXTINF:-1 tvg-id="PRVA WORLD TV (7).hr" tvg-name="PRVA WORLD TV (7)" group-title="Balkans",PRVA WORLD TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F240416575
+#EXTINF:-1 tvg-id="RTL CRIME (7).hr" tvg-name="RTL CRIME (7)" group-title="Balkans",RTL CRIME (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2708798092
+#EXTINF:-1 tvg-id="RTL KOCKICA (7).hr" tvg-name="RTL KOCKICA (7)" group-title="Balkans",RTL KOCKICA (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1930307647
+#EXTINF:-1 tvg-id="RTL PASSION (7).hr" tvg-name="RTL PASSION (7)" group-title="Balkans",RTL PASSION (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F370959430
+#EXTINF:-1 tvg-id="RTS SVET (7).hr" tvg-name="RTS SVET (7)" group-title="Balkans",RTS SVET (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3688766735
+#EXTINF:-1 tvg-id="SANDZAK TV (7).hr" tvg-name="SANDZAK TV (7)" group-title="Balkans",SANDZAK TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F304843368
+#EXTINF:-1 tvg-id="SCIFI (1).hr" tvg-name="SCIFI (1)" group-title="Balkans",SCIFI (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2981047212
+#EXTINF:-1 tvg-id="SOBRANISKI KANAL (7).hr" tvg-name="SOBRANISKI KANAL (7)" group-title="Balkans",SOBRANISKI KANAL (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4026229012
+#EXTINF:-1 tvg-id="SOS KANAL (7).hr" tvg-name="SOS KANAL (7)" group-title="Balkans",SOS KANAL (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3405730466
+#EXTINF:-1 tvg-id="STUDIO B (7).hr" tvg-name="STUDIO B (7)" group-title="Balkans",STUDIO B (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3830380986
+#EXTINF:-1 tvg-id="TK TUZLA (7).hr" tvg-name="TK TUZLA (7)" group-title="Balkans",TK TUZLA (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F924585577
+#EXTINF:-1 tvg-id="TOM AND JERRY (7).hr" tvg-name="TOM AND JERRY (7)" group-title="Balkans",TOM AND JERRY (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F443724116
+#EXTINF:-1 tvg-id="TRAVEL CHANNEL (7).hr" tvg-name="TRAVEL CHANNEL (7)" group-title="Balkans",TRAVEL CHANNEL (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F494867044
+#EXTINF:-1 tvg-id="TV 1 (7).hr" tvg-name="TV 1 (7)" group-title="Balkans",TV 1 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4273556163
+#EXTINF:-1 tvg-id="TV NASHA (7).hr" tvg-name="TV NASHA (7)" group-title="Balkans",TV NASHA (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2640869214
+#EXTINF:-1 tvg-id="TV SEVDAH (7).hr" tvg-name="TV SEVDAH (7)" group-title="Balkans",TV SEVDAH (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3016725456
+#EXTINF:-1 tvg-id="VAVOOM (1).hr" tvg-name="VAVOOM (1)" group-title="Balkans",VAVOOM (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1411303991
+#EXTINF:-1 tvg-id="VIASAT EXPLORE (7).hr" tvg-name="VIASAT EXPLORE (7)" group-title="Balkans",VIASAT EXPLORE (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4251906469
+#EXTINF:-1 tvg-id="X-TOXIC (7).hr" tvg-name="X-TOXIC (7)" group-title="Balkans",X-TOXIC (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1295762615
+#EXTINF:-1 tvg-id="DISNEY CHANNEL (1).hr" tvg-name="DISNEY CHANNEL (1)" group-title="Balkans",DISNEY CHANNEL (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3093326914
+#EXTINF:-1 tvg-id="HBO (7).hr" tvg-name="HBO (7)" group-title="Balkans",HBO (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2424553859
+#EXTINF:-1 tvg-id="HBO 2 (7).hr" tvg-name="HBO 2 (7)" group-title="Balkans",HBO 2 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2315061688
+#EXTINF:-1 tvg-id="PINK ACTION (7).hr" tvg-name="PINK ACTION (7)" group-title="Balkans",PINK ACTION (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F241827126
+#EXTINF:-1 tvg-id="PINK FAMILY (7).hr" tvg-name="PINK FAMILY (7)" group-title="Balkans",PINK FAMILY (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4125351413
+#EXTINF:-1 tvg-id="PINK HAHA (1).hr" tvg-name="PINK HAHA (1)" group-title="Balkans",PINK HAHA (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1982606330
+#EXTINF:-1 tvg-id="PINK HAHA (7).hr" tvg-name="PINK HAHA (7)" group-title="Balkans",PINK HAHA (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1019415557
+#EXTINF:-1 tvg-id="PINK HITS 2 (7).hr" tvg-name="PINK HITS 2 (7)" group-title="Balkans",PINK HITS 2 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1635528611
+#EXTINF:-1 tvg-id="PINK KONCERT (7).hr" tvg-name="PINK KONCERT (7)" group-title="Balkans",PINK KONCERT (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3573600116
+#EXTINF:-1 tvg-id="PINK LOL (7).hr" tvg-name="PINK LOL (7)" group-title="Balkans",PINK LOL (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1318827435
+#EXTINF:-1 tvg-id="PINK M (7).hr" tvg-name="PINK M (7)" group-title="Balkans",PINK M (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2407994631
+#EXTINF:-1 tvg-id="PINK N ROLL (7).hr" tvg-name="PINK N ROLL (7)" group-title="Balkans",PINK N ROLL (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3278309033
+#EXTINF:-1 tvg-id="PINK PLUS (1).hr" tvg-name="PINK PLUS (1)" group-title="Balkans",PINK PLUS (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F500020483
+#EXTINF:-1 tvg-id="PINK ROMANCE (1).hr" tvg-name="PINK ROMANCE (1)" group-title="Balkans",PINK ROMANCE (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1642864249
+#EXTINF:-1 tvg-id="PINK SERIJE (1).hr" tvg-name="PINK SERIJE (1)" group-title="Balkans",PINK SERIJE (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4198860512
+#EXTINF:-1 tvg-id="PINK SHOW (1).hr" tvg-name="PINK SHOW (1)" group-title="Balkans",PINK SHOW (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F817893838
+#EXTINF:-1 tvg-id="PINK ZABAVA (1).hr" tvg-name="PINK ZABAVA (1)" group-title="Balkans",PINK ZABAVA (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2507990858
+#EXTINF:-1 tvg-id="POSAVINA TV (7).hr" tvg-name="POSAVINA TV (7)" group-title="Balkans",POSAVINA TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F139247412
+#EXTINF:-1 tvg-id="RTCG 1 (7).hr" tvg-name="RTCG 1 (7)" group-title="Balkans",RTCG 1 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3061453431
+#EXTINF:-1 tvg-id="SEVDAH TV (7).hr" tvg-name="SEVDAH TV (7)" group-title="Balkans",SEVDAH TV (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2704279693
+#EXTINF:-1 tvg-id="TK TUZLA BH (7).hr" tvg-name="TK TUZLA BH (7)" group-title="Balkans",TK TUZLA BH (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2043372515
+#EXTINF:-1 tvg-id="TLC (1).hr" tvg-name="TLC (1)" group-title="Balkans",TLC (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2070451084
+#EXTINF:-1 tvg-id="TLC (7).hr" tvg-name="TLC (7)" group-title="Balkans",TLC (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3473390408
+#EXTINF:-1 tvg-id="TNT KIDS (7).hr" tvg-name="TNT KIDS (7)" group-title="Balkans",TNT KIDS (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3721590485
+#EXTINF:-1 tvg-id="TV 5 (7).hr" tvg-name="TV 5 (7)" group-title="Balkans",TV 5 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F188345347
+#EXTINF:-1 tvg-id="TV GLAS DRINE (7).hr" tvg-name="TV GLAS DRINE (7)" group-title="Balkans",TV GLAS DRINE (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3457822370
+#EXTINF:-1 tvg-id="TV NOVI PAZAR (7).hr" tvg-name="TV NOVI PAZAR (7)" group-title="Balkans",TV NOVI PAZAR (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2682748849
+#EXTINF:-1 tvg-id="TV SEHARA (7).hr" tvg-name="TV SEHARA (7)" group-title="Balkans",TV SEHARA (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F9735466
+#EXTINF:-1 tvg-id="TV SLON (7).hr" tvg-name="TV SLON (7)" group-title="Balkans",TV SLON (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1921712595
+#EXTINF:-1 tvg-id="TV VIJESTI CG (7).hr" tvg-name="TV VIJESTI CG (7)" group-title="Balkans",TV VIJESTI CG (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1464267314
+#EXTINF:-1 tvg-id="VALENTINO MUSIC (7).hr" tvg-name="VALENTINO MUSIC (7)" group-title="Balkans",VALENTINO MUSIC (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2834889577
+#EXTINF:-1 tvg-id="VIASAT EXPLORE (1).hr" tvg-name="VIASAT EXPLORE (1)" group-title="Balkans",VIASAT EXPLORE (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2538406656
+#EXTINF:-1 tvg-id="VIASAT HISTORY (1).hr" tvg-name="VIASAT HISTORY (1)" group-title="Balkans",VIASAT HISTORY (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2809579529
+#EXTINF:-1 tvg-id="VIASAT HISTORY (7).hr" tvg-name="VIASAT HISTORY (7)" group-title="Balkans",VIASAT HISTORY (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3444914860
+#EXTINF:-1 tvg-id="VIASAT NATURE (1).hr" tvg-name="VIASAT NATURE (1)" group-title="Balkans",VIASAT NATURE (1)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4180679982
+#EXTINF:-1 tvg-id="VIASAT NATURE (7).hr" tvg-name="VIASAT NATURE (7)" group-title="Balkans",VIASAT NATURE (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3587917964
+#EXTINF:-1 tvg-id="ZADRUGA 1 (7).hr" tvg-name="ZADRUGA 1 (7)" group-title="Balkans",ZADRUGA 1 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1206196149
+#EXTINF:-1 tvg-id="ZADRUGA 2 (7).hr" tvg-name="ZADRUGA 2 (7)" group-title="Balkans",ZADRUGA 2 (7)
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4549989
