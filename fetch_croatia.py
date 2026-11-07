@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Geil.to M3U Generator - v3.1
-Usklađeno s Kodi skriptom: region=AT, language=de, mobilni UA, X-Requested-With
+Geil.to M3U Generator - v3.2
+Filtrira po URL patternu (/live/play/) umjesto type polja
 """
 
 import requests
@@ -13,7 +13,6 @@ import xml.etree.ElementTree as ET
 from difflib import get_close_matches
 from urllib.parse import quote
 
-# ---------- KONFIGURACIJA ----------
 WORKER_BASE = "https://hr-list.hallgrunt.workers.dev"
 PROXY_PATH = "/manifest.m3u8"
 
@@ -23,9 +22,6 @@ EPG_URL = "https://iptv-epg.org/files/epg-hr.xml"
 REGION = "AT"
 LANGUAGE = "de"
 SORT = "trending"
-
-TARGET_GROUPS = ["Croatia", "Hrvatska", "HR", "CRO", "Croatian"]
-FALLBACK_GROUPS = ["Balkans"]
 
 GEIL_CATALOG_URL = "https://geil.to/live/catalog/live/channels.json"
 
@@ -43,12 +39,17 @@ session.headers.update(HEADERS)
 
 # -----------------------------------
 
+def is_live_channel(item):
+    """Live kanal = type 'iptv' ILI URL sadrži '/live/play/'."""
+    if item.get("type") in ("iptv", "channel", "live"):
+        return True
+    url = item.get("url", "") or ""
+    if "/live/play/" in url or "/play/" in url:
+        return True
+    return False
+
 def fetch_catalog_page(cursor=None):
-    params = {
-        "region": REGION,
-        "language": LANGUAGE,
-        "sort": SORT,
-    }
+    params = {"region": REGION, "language": LANGUAGE, "sort": SORT}
     if cursor is not None:
         params["cursor"] = cursor
     try:
@@ -66,29 +67,22 @@ def fetch_all_channels():
     all_items = []
     cursor = None
     page = 1
-
     while page <= 100:
         print(f"📡 Stranica {page}...", file=sys.stderr)
         items, next_cursor = fetch_catalog_page(cursor)
-
         if not items:
-            print(f"   → Prazna stranica, gotovo.", file=sys.stderr)
             break
-
         for item in items:
-            if 'group' not in item or not item.get('group'):
+            if not item.get('group'):
                 tags = item.get('tags') or []
                 item['group'] = tags[0] if tags else ''
-
         all_items.extend(items)
-        print(f"   → {len(items)} kanala (ukupno {len(all_items)})", file=sys.stderr)
-
+        print(f"   → {len(items)} (ukupno {len(all_items)})", file=sys.stderr)
         if not next_cursor:
             break
         cursor = next_cursor
         page += 1
         time.sleep(0.3)
-
     return all_items
 
 def extract_channel_id(item):
@@ -145,21 +139,43 @@ def build_proxy_url(channel_id):
 def main():
     epg_data = fetch_epg_data()
 
-    print(f"📡 Dohvaćam SVE kanale (region={REGION}, language={LANGUAGE})...", file=sys.stderr)
+    print(f"📡 Dohvaćam katalog (region={REGION}, language={LANGUAGE})...", file=sys.stderr)
     all_items = fetch_all_channels()
 
     if not all_items:
-        print("❌ Nema kanala.", file=sys.stderr)
+        print("❌ Nema itema.", file=sys.stderr)
         sys.exit(1)
 
-    print(f"\n✅ Ukupno dohvaćeno: {len(all_items)} kanala", file=sys.stderr)
+    print(f"\n✅ Ukupno: {len(all_items)} itema", file=sys.stderr)
 
-    wanted_groups = set(TARGET_GROUPS + FALLBACK_GROUPS)
+    # === DEBUG: što je stvarno u podacima ===
+    type_counts = {}
+    group_counts = {}
+    live_count = 0
+    for item in all_items:
+        t = item.get("type", "MISSING")
+        type_counts[t] = type_counts.get(t, 0) + 1
+        g = extract_channel_group(item) or "NO_GROUP"
+        group_counts[g] = group_counts.get(g, 0) + 1
+        if is_live_channel(item):
+            live_count += 1
+
+    print(f"🔍 Tipovi: {type_counts}", file=sys.stderr)
+    print(f"🔍 Live kanala (URL pattern): {live_count}", file=sys.stderr)
+    print(f"🔍 Top 20 grupa:", file=sys.stderr)
+    for g, c in sorted(group_counts.items(), key=lambda x: -x[1])[:20]:
+        print(f"   {g}: {c}", file=sys.stderr)
+
+    # Grupe — hrvatski (HR/EN/DE varijante)
+    TARGETS = ["Croatia", "Hrvatska", "HR", "CRO", "Croatian", "Kroatien"]
+    FALLBACKS = ["Balkans", "Balkan", "Ex-YU", "Südeuropa", "Europa", "Europe"]
+    wanted = set(TARGETS + FALLBACKS)
+
     filtered = []
     found_groups = set()
 
     for item in all_items:
-        if item.get("type") != "iptv":
+        if not is_live_channel(item):
             continue
         group = extract_channel_group(item)
         base_group = group
@@ -168,7 +184,11 @@ def main():
                 base_group = base_group.split(sep)[0].strip()
                 break
 
-        if base_group in wanted_groups or any(t in group for t in TARGET_GROUPS):
+        group_lower = group.lower()
+        is_target = (base_group in wanted or
+                     any(t.lower() in group_lower for t in TARGETS))
+
+        if is_target:
             cid = extract_channel_id(item)
             if cid:
                 filtered.append({
@@ -178,10 +198,11 @@ def main():
                 })
                 found_groups.add(base_group or group)
 
+    # Fallback: uzmi SVE live kanale ako nema Croatia grupe
     if not filtered:
-        print("⚠️ Nema Croatia grupe, uzimam SVE kanale iz kataloga.", file=sys.stderr)
+        print("⚠️ Nema Croatia grupe — uzimam SVE live kanale.", file=sys.stderr)
         for item in all_items:
-            if item.get("type") == "iptv":
+            if is_live_channel(item):
                 cid = extract_channel_id(item)
                 if cid:
                     filtered.append({
@@ -189,12 +210,18 @@ def main():
                         "name": extract_channel_name(item),
                         "group": extract_channel_group(item) or "Other",
                     })
+                    found_groups.add(extract_channel_group(item) or "Other")
 
     seen = set()
     unique = [c for c in filtered if not (c["id"] in seen or seen.add(c["id"]))]
 
-    print(f"✅ Nakon filtriranja: {len(unique)} kanala", file=sys.stderr)
-    print(f"   Grupe: {', '.join(sorted(found_groups))}", file=sys.stderr)
+    print(f"\n✅ Nakon filtriranja: {len(unique)} kanala", file=sys.stderr)
+    if found_groups:
+        print(f"   Grupe: {', '.join(sorted(found_groups)[:20])}", file=sys.stderr)
+
+    if not unique:
+        print("❌ Nema kanala za playlistu.", file=sys.stderr)
+        sys.exit(1)
 
     lines = ["#EXTM3U"]
     for ch in unique:
