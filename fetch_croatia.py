@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Geil.to M3U Generator v4.0 - m3u_plus format, grupirano po zemljama
-- Detekcija zemlje po: badge (HR/SRB/BIH), suffix (6)/(7), ključne riječi
-- group-title: HRVATSKA, SRBIJA, BOSNA, CRNA GORA, SLOVENIJA, OSTALO
+Geil.to M3U Generator - jednostavna verzija
+Filtrira samo grupu Balkans, sve u jednu grupu.
 """
 
 import requests
@@ -25,6 +24,10 @@ REGION = "AT"
 LANGUAGE = "de"
 SORT = "trending"
 
+# Jedina grupa koju tražimo
+TARGET_GROUP = "Balkans"
+OUTPUT_GROUP_NAME = "BALKAN"
+
 GEIL_CATALOG_URL = "https://geil.to/live/catalog/live/channels.json"
 
 HEADERS = {
@@ -39,60 +42,13 @@ HEADERS = {
 session = requests.Session()
 session.headers.update(HEADERS)
 
-# ---------- MAPIRANJE ZEMALJA ----------
-
-# Suffix (N) iz imena kanala → zemlja
-SUFFIX_COUNTRY = {
-    "6": "HRVATSKA",
-    "7": "SRBIJA",
-    # (1) izgleda kao "premium/HD" grupa — tretiramo kao OSTALO, otkrit ćemo dalje
-}
-
-# Badge u imenu (npr. "ARENA SPORT 1 HR", "RTS 1 SRB")
-BADGE_PATTERNS = [
-    (r"\b(HR|CRO|CROATIA)\b", "HRVATSKA"),
-    (r"\b(SRB|SRBIJA|SERBIA)\b", "SRBIJA"),
-    (r"\b(BIH|BOSNA|BOSNIA)\b", "BOSNA"),
-    (r"\b(MNE|MONTENEGRO|CRNA GORA|CG)\b", "CRNA GORA"),
-    (r"\b(SLO|SLOVENIJA|SLOVENIA)\b", "SLOVENIJA"),
-]
-
-# Ključne riječi u imenu kanala → zemlja (fallback)
-KEYWORD_HINTS = {
-    "HRVATSKA": [
-        "hrt", "nova tv", "nova family", "nova cinema", "nova world",
-        "rtl", "rtl2", "rtl kockica", "rtl crime", "rtl passion",
-        "rtl adria", "rtl croatia", "doma", "cmc", "laudato",
-        "jadran", "otv", "sb tv", "klasik", "mreza zagreb",
-        "plava vinkovacka", "slavonska", "osjecka", "libertas",
-        "kreator", "klape", "jugoton", "hajduk", "sport klub",
-        "max sport", "aurora", "posavina",
-    ],
-    "SRBIJA": [
-        "rts", "pink", "grand", "happy", "prva", "b92", "studio b",
-        "kopernikus", "kurir", "nova s", "arena sport srb",
-    ],
-    "BOSNA": [
-        "bhrt", "ftv", "hayat", "hayatovci", "face", "nova bh",
-        "tv1", "atv", "bn tv", "oslobodenje", "dani",
-    ],
-    "CRNA GORA": [
-        "rtcg", "vijesti", "prva cg",
-    ],
-}
-
-# Grupa (puni string, npr. "Balkans ➾ Croatia ➾ HD") → zemlja
-GROUP_HINTS = {
-    "HRVATSKA": ["croat", "hrvat", "hrvatska"],
-    "SRBIJA": ["serb", "srbij", "srbija"],
-    "BOSNA": ["bosn", "bosna", "bih"],
-    "CRNA GORA": ["monteneg", "crna gora", "crna_gora"],
-}
-
-# Redoslijed grupa u outputu
-GROUP_ORDER = ["HRVATSKA", "SRBIJA", "BOSNA", "CRNA GORA", "SLOVENIJA", "OSTALO"]
-
 # -----------------------------------
+
+def is_live_channel(item):
+    if item.get("type") in ("iptv", "channel", "live"):
+        return True
+    url = item.get("url", "") or ""
+    return "/live/play/" in url or "/play/" in url
 
 def extract_channel_id(item):
     if "id" in item:
@@ -114,43 +70,9 @@ def extract_full_group(item):
         g = tags[0] if tags else ""
     return g
 
-def is_live_channel(item):
-    if item.get("type") in ("iptv", "channel", "live"):
-        return True
-    url = item.get("url", "") or ""
-    return "/live/play/" in url or "/play/" in url
-
 def clean_display_name(name):
-    """Ukloni (6), (7), (1) suffix iz prikaznog imena."""
+    """Ukloni (6), (7) suffix iz prikaznog imena."""
     return re.sub(r"\s*\(\d+\)\s*$", "", name).strip()
-
-def detect_country(name, full_group):
-    """Vrati HRVATSKA / SRBIJA / BOSNA / CRNA GORA / SLOVENIJA / OSTALO."""
-    name_upper = name.upper()
-
-    # 1. Badge u imenu (najspecifičniji signal)
-    for pattern, country in BADGE_PATTERNS:
-        if re.search(pattern, name_upper):
-            return country
-
-    # 2. Suffix (N) u imenu
-    m = re.search(r"\((\d+)\)\s*$", name)
-    if m and m.group(1) in SUFFIX_COUNTRY:
-        return SUFFIX_COUNTRY[m.group(1)]
-
-    # 3. Puni group string (može biti "Balkans ➾ Croatia ➾ HD")
-    group_lower = full_group.lower()
-    for country, hints in GROUP_HINTS.items():
-        if any(h in group_lower for h in hints):
-            return country
-
-    # 4. Ključne riječi u imenu
-    name_lower = name.lower()
-    for country, keywords in KEYWORD_HINTS.items():
-        if any(kw in name_lower for kw in keywords):
-            return country
-
-    return "OSTALO"
 
 def fetch_catalog_page(cursor=None):
     params = {"region": REGION, "language": LANGUAGE, "sort": SORT}
@@ -223,7 +145,7 @@ def build_proxy_url(channel_id):
 def main():
     epg_data = fetch_epg_data()
 
-    print(f"📡 Dohvaćam katalog (region={REGION}, language={LANGUAGE})...", file=sys.stderr)
+    print(f"📡 Dohvaćam katalog (region={REGION})...", file=sys.stderr)
     all_items = fetch_all_channels()
 
     if not all_items:
@@ -232,80 +154,53 @@ def main():
 
     print(f"\n✅ Ukupno: {len(all_items)} itema", file=sys.stderr)
 
-    # Obradi svaki kanal, detektiraj zemlju
-    channels_by_country = {c: [] for c in GROUP_ORDER}
-    stats = {}
-
+    # Filtriraj samo Balkans
+    filtered = []
     for item in all_items:
         if not is_live_channel(item):
+            continue
+        full_group = extract_full_group(item)
+        if TARGET_GROUP.lower() not in full_group.lower():
             continue
         cid = extract_channel_id(item)
         if not cid:
             continue
-
         name = extract_channel_name(item)
-        full_group = extract_full_group(item)
-        country = detect_country(name, full_group)
-
-        clean_name = clean_display_name(name)
-        channels_by_country[country].append({
+        filtered.append({
             "id": cid,
-            "name": clean_name,
-            "full_name": name,
-            "country": country,
-            "group": full_group,
+            "name": clean_display_name(name),
         })
-        stats[country] = stats.get(country, 0) + 1
 
-    # Deduplikacija po ID-u unutar svake zemlje
-    for country in channels_by_country:
-        seen = set()
-        unique = []
-        for ch in channels_by_country[country]:
-            if ch["id"] not in seen:
-                seen.add(ch["id"])
-                unique.append(ch)
-        channels_by_country[country] = unique
+    # Deduplikacija po ID-u
+    seen = set()
+    unique = [c for c in filtered if not (c["id"] in seen or seen.add(c["id"]))]
 
-    # Debug ispis
-    print(f"\n🔍 Detektirano po zemljama:", file=sys.stderr)
-    total = 0
-    for country in GROUP_ORDER:
-        count = len(channels_by_country[country])
-        total += count
-        if count > 0:
-            print(f"   {country}: {count}", file=sys.stderr)
+    # Sortiraj po imenu
+    unique.sort(key=lambda x: x["name"].lower())
 
-    if total == 0:
-        print("❌ Nema kanala.", file=sys.stderr)
+    print(f"✅ Balkans kanala: {len(unique)}", file=sys.stderr)
+
+    if not unique:
+        print("❌ Nema Balkans kanala.", file=sys.stderr)
         sys.exit(1)
 
-    # === M3U_PLUS GENERIRANJE ===
+    # Generiraj M3U
     lines = [f'#EXTM3U url-tvg="{EPG_URL}" x-tvg-url="{EPG_URL}"']
 
-    for country in GROUP_ORDER:
-        chans = channels_by_country[country]
-        if not chans:
-            continue
-        # Sortiraj po imenu unutar zemlje
-        chans.sort(key=lambda x: x["name"].lower())
-
-        for ch in chans:
-            final_url = build_proxy_url(ch["id"])
-            epg_id = get_epg_id(ch["name"], epg_data) or ""
-            tvg_id = f"{ch['name']}.hr"
-
-            tvg_id_attr = f' tvg-id="{tvg_id or epg_id}"' if (tvg_id or epg_id) else ' tvg-id=""'
-            lines.append(
-                f'#EXTINF:-1{tvg_id_attr} tvg-name="{ch["name"]}" group-title="{country}",{ch["name"]}'
-            )
-            lines.append(final_url)
+    for ch in unique:
+        final_url = build_proxy_url(ch["id"])
+        epg_id = get_epg_id(ch["name"], epg_data) or ""
+        tvg_id = f"{ch['name']}.hr"
+        tvg_id_attr = f' tvg-id="{tvg_id or epg_id}"' if (tvg_id or epg_id) else ' tvg-id=""'
+        lines.append(
+            f'#EXTINF:-1{tvg_id_attr} tvg-name="{ch["name"]}" group-title="{OUTPUT_GROUP_NAME}",{ch["name"]}'
+        )
+        lines.append(final_url)
 
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
 
-    print(f"\n🎉 Gotovo! {total} kanala → {OUTPUT_FILE}", file=sys.stderr)
-    print(f"   Grupe: {', '.join(c for c in GROUP_ORDER if channels_by_country[c])}", file=sys.stderr)
+    print(f"\n🎉 Gotovo! {len(unique)} kanala → {OUTPUT_FILE}", file=sys.stderr)
 
 if __name__ == "__main__":
     main()
