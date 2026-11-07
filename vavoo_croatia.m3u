@@ -1,573 +1,575 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-hr.xml" x-tvg-url="https://iptv-epg.org/files/epg-hr.xml"
-#EXTINF:-1 tvg-id="24 KITCHEN.hr" tvg-name="24 KITCHEN" group-title="BALKAN",24 KITCHEN
+#EXTINF:-1 tvg-id="24 KITCHEN.hr" tvg-name="24 KITCHEN" group-title="CROATIA",24 KITCHEN
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F802245103
-#EXTINF:-1 tvg-id="AMC.hr" tvg-name="AMC" group-title="BALKAN",AMC
+#EXTINF:-1 tvg-id="AMC.hr" tvg-name="AMC" group-title="CROATIA",AMC
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2245194560
-#EXTINF:-1 tvg-id="ANIMAL PLANET.hr" tvg-name="ANIMAL PLANET" group-title="BALKAN",ANIMAL PLANET
+#EXTINF:-1 tvg-id="ANIMAL PLANET.hr" tvg-name="ANIMAL PLANET" group-title="CROATIA",ANIMAL PLANET
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2168918882
-#EXTINF:-1 tvg-id="ANIMAL PLANET.hr" tvg-name="ANIMAL PLANET" group-title="BALKAN",ANIMAL PLANET
+#EXTINF:-1 tvg-id="ANIMAL PLANET.hr" tvg-name="ANIMAL PLANET" group-title="CROATIA",ANIMAL PLANET
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2913748672
-#EXTINF:-1 tvg-id="ARENA SPORT 1 HD.hr" tvg-name="ARENA SPORT 1 HD" group-title="BALKAN",ARENA SPORT 1 HD
+#EXTINF:-1 tvg-id="ARENA SPORT 1 HD.hr" tvg-name="ARENA SPORT 1 HD" group-title="CROATIA",ARENA SPORT 1 HD
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F418286784
-#EXTINF:-1 tvg-id="ARENA SPORT 1 HR.hr" tvg-name="ARENA SPORT 1 HR" group-title="BALKAN",ARENA SPORT 1 HR
+#EXTINF:-1 tvg-id="ARENA SPORT 1 HR.hr" tvg-name="ARENA SPORT 1 HR" group-title="CROATIA",ARENA SPORT 1 HR
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F79472391
-#EXTINF:-1 tvg-id="ARENA SPORT 1 SRB.hr" tvg-name="ARENA SPORT 1 SRB" group-title="BALKAN",ARENA SPORT 1 SRB
+#EXTINF:-1 tvg-id="ARENA SPORT 1 SRB.hr" tvg-name="ARENA SPORT 1 SRB" group-title="CROATIA",ARENA SPORT 1 SRB
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2389983617
-#EXTINF:-1 tvg-id="ARENA SPORT 10 HR.hr" tvg-name="ARENA SPORT 10 HR" group-title="BALKAN",ARENA SPORT 10 HR
+#EXTINF:-1 tvg-id="ARENA SPORT 10 HR.hr" tvg-name="ARENA SPORT 10 HR" group-title="CROATIA",ARENA SPORT 10 HR
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3991014499
-#EXTINF:-1 tvg-id="ARENA SPORT 2 BIH.hr" tvg-name="ARENA SPORT 2 BIH" group-title="BALKAN",ARENA SPORT 2 BIH
+#EXTINF:-1 tvg-id="ARENA SPORT 2 BIH.hr" tvg-name="ARENA SPORT 2 BIH" group-title="CROATIA",ARENA SPORT 2 BIH
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1441857735
-#EXTINF:-1 tvg-id="ARENA SPORT 2 HD.hr" tvg-name="ARENA SPORT 2 HD" group-title="BALKAN",ARENA SPORT 2 HD
+#EXTINF:-1 tvg-id="ARENA SPORT 2 HD.hr" tvg-name="ARENA SPORT 2 HD" group-title="CROATIA",ARENA SPORT 2 HD
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2522975011
-#EXTINF:-1 tvg-id="ARENA SPORT 2 SRB.hr" tvg-name="ARENA SPORT 2 SRB" group-title="BALKAN",ARENA SPORT 2 SRB
+#EXTINF:-1 tvg-id="ARENA SPORT 2 SRB.hr" tvg-name="ARENA SPORT 2 SRB" group-title="CROATIA",ARENA SPORT 2 SRB
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3086581060
-#EXTINF:-1 tvg-id="ARENA SPORT 3 HD.hr" tvg-name="ARENA SPORT 3 HD" group-title="BALKAN",ARENA SPORT 3 HD
+#EXTINF:-1 tvg-id="ARENA SPORT 3 HD.hr" tvg-name="ARENA SPORT 3 HD" group-title="CROATIA",ARENA SPORT 3 HD
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1523289021
-#EXTINF:-1 tvg-id="ARENA SPORT 3 SRB.hr" tvg-name="ARENA SPORT 3 SRB" group-title="BALKAN",ARENA SPORT 3 SRB
+#EXTINF:-1 tvg-id="ARENA SPORT 3 SRB.hr" tvg-name="ARENA SPORT 3 SRB" group-title="CROATIA",ARENA SPORT 3 SRB
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2692901127
-#EXTINF:-1 tvg-id="ARENA SPORT 4 BIH.hr" tvg-name="ARENA SPORT 4 BIH" group-title="BALKAN",ARENA SPORT 4 BIH
+#EXTINF:-1 tvg-id="ARENA SPORT 4 BIH.hr" tvg-name="ARENA SPORT 4 BIH" group-title="CROATIA",ARENA SPORT 4 BIH
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F652966221
-#EXTINF:-1 tvg-id="ARENA SPORT 4 HD.hr" tvg-name="ARENA SPORT 4 HD" group-title="BALKAN",ARENA SPORT 4 HD
+#EXTINF:-1 tvg-id="ARENA SPORT 4 HD.hr" tvg-name="ARENA SPORT 4 HD" group-title="CROATIA",ARENA SPORT 4 HD
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1343128228
-#EXTINF:-1 tvg-id="ARENA SPORT 4 SRB.hr" tvg-name="ARENA SPORT 4 SRB" group-title="BALKAN",ARENA SPORT 4 SRB
+#EXTINF:-1 tvg-id="ARENA SPORT 4 SRB.hr" tvg-name="ARENA SPORT 4 SRB" group-title="CROATIA",ARENA SPORT 4 SRB
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3303212238
-#EXTINF:-1 tvg-id="ARENA SPORT 5 [LIVE DURING EVENTS ONLY].hr" tvg-name="ARENA SPORT 5 [LIVE DURING EVENTS ONLY]" group-title="BALKAN",ARENA SPORT 5 [LIVE DURING EVENTS ONLY]
+#EXTINF:-1 tvg-id="ARENA SPORT 5 [LIVE DURING EVENTS ONLY].hr" tvg-name="ARENA SPORT 5 [LIVE DURING EVENTS ONLY]" group-title="CROATIA",ARENA SPORT 5 [LIVE DURING EVENTS ONLY]
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2118074007
-#EXTINF:-1 tvg-id="ARENA SPORT 5 HD.hr" tvg-name="ARENA SPORT 5 HD" group-title="BALKAN",ARENA SPORT 5 HD
+#EXTINF:-1 tvg-id="ARENA SPORT 5 HD.hr" tvg-name="ARENA SPORT 5 HD" group-title="CROATIA",ARENA SPORT 5 HD
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2628026938
-#EXTINF:-1 tvg-id="ARENA SPORT 5 SRB.hr" tvg-name="ARENA SPORT 5 SRB" group-title="BALKAN",ARENA SPORT 5 SRB
+#EXTINF:-1 tvg-id="ARENA SPORT 5 SRB.hr" tvg-name="ARENA SPORT 5 SRB" group-title="CROATIA",ARENA SPORT 5 SRB
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3549958285
-#EXTINF:-1 tvg-id="ARENA SPORT PREMIUM 1.hr" tvg-name="ARENA SPORT PREMIUM 1" group-title="BALKAN",ARENA SPORT PREMIUM 1
+#EXTINF:-1 tvg-id="ARENA SPORT PREMIUM 1.hr" tvg-name="ARENA SPORT PREMIUM 1" group-title="CROATIA",ARENA SPORT PREMIUM 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2057912072
-#EXTINF:-1 tvg-id="ARENA SPORT PREMIUM 3.hr" tvg-name="ARENA SPORT PREMIUM 3" group-title="BALKAN",ARENA SPORT PREMIUM 3
+#EXTINF:-1 tvg-id="ARENA SPORT PREMIUM 2.hr" tvg-name="ARENA SPORT PREMIUM 2" group-title="CROATIA",ARENA SPORT PREMIUM 2
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1024017880
+#EXTINF:-1 tvg-id="ARENA SPORT PREMIUM 3.hr" tvg-name="ARENA SPORT PREMIUM 3" group-title="CROATIA",ARENA SPORT PREMIUM 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F6909032
-#EXTINF:-1 tvg-id="AXN.hr" tvg-name="AXN" group-title="BALKAN",AXN
+#EXTINF:-1 tvg-id="AXN.hr" tvg-name="AXN" group-title="CROATIA",AXN
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F777626841
-#EXTINF:-1 tvg-id="AXN.hr" tvg-name="AXN" group-title="BALKAN",AXN
+#EXTINF:-1 tvg-id="AXN.hr" tvg-name="AXN" group-title="CROATIA",AXN
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2587266077
-#EXTINF:-1 tvg-id="AXN ADRIA.hr" tvg-name="AXN ADRIA" group-title="BALKAN",AXN ADRIA
+#EXTINF:-1 tvg-id="AXN ADRIA.hr" tvg-name="AXN ADRIA" group-title="CROATIA",AXN ADRIA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1781921808
-#EXTINF:-1 tvg-id="AXN SPIN.hr" tvg-name="AXN SPIN" group-title="BALKAN",AXN SPIN
+#EXTINF:-1 tvg-id="AXN SPIN.hr" tvg-name="AXN SPIN" group-title="CROATIA",AXN SPIN
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1179697406
-#EXTINF:-1 tvg-id="BALKAN TRIP.hr" tvg-name="BALKAN TRIP" group-title="BALKAN",BALKAN TRIP
+#EXTINF:-1 tvg-id="BALKAN TRIP.hr" tvg-name="BALKAN TRIP" group-title="CROATIA",BALKAN TRIP
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3630683467
-#EXTINF:-1 tvg-id="BALKANIKA.hr" tvg-name="BALKANIKA" group-title="BALKAN",BALKANIKA
+#EXTINF:-1 tvg-id="BALKANIKA.hr" tvg-name="BALKANIKA" group-title="CROATIA",BALKANIKA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2398384130
-#EXTINF:-1 tvg-id="BBC EARTH.hr" tvg-name="BBC EARTH" group-title="BALKAN",BBC EARTH
+#EXTINF:-1 tvg-id="BBC EARTH.hr" tvg-name="BBC EARTH" group-title="CROATIA",BBC EARTH
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1561391128
-#EXTINF:-1 tvg-id="BN MUSIC.hr" tvg-name="BN MUSIC" group-title="BALKAN",BN MUSIC
+#EXTINF:-1 tvg-id="BN MUSIC.hr" tvg-name="BN MUSIC" group-title="CROATIA",BN MUSIC
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F446208285
-#EXTINF:-1 tvg-id="CARTOON NETWORK.hr" tvg-name="CARTOON NETWORK" group-title="BALKAN",CARTOON NETWORK
+#EXTINF:-1 tvg-id="CARTOON NETWORK.hr" tvg-name="CARTOON NETWORK" group-title="CROATIA",CARTOON NETWORK
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4201794202
-#EXTINF:-1 tvg-id="CINE+ SELECT 10.hr" tvg-name="CINE+ SELECT 10" group-title="BALKAN",CINE+ SELECT 10
+#EXTINF:-1 tvg-id="CC EXTRA.hr" tvg-name="CC EXTRA" group-title="CROATIA",CC EXTRA
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F867765469
+#EXTINF:-1 tvg-id="CINE+ SELECT 10.hr" tvg-name="CINE+ SELECT 10" group-title="CROATIA",CINE+ SELECT 10
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F355106282
-#EXTINF:-1 tvg-id="CINE+ SELECT 2.hr" tvg-name="CINE+ SELECT 2" group-title="BALKAN",CINE+ SELECT 2
+#EXTINF:-1 tvg-id="CINE+ SELECT 2.hr" tvg-name="CINE+ SELECT 2" group-title="CROATIA",CINE+ SELECT 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3519388760
-#EXTINF:-1 tvg-id="CINE+ SELECT 3.hr" tvg-name="CINE+ SELECT 3" group-title="BALKAN",CINE+ SELECT 3
+#EXTINF:-1 tvg-id="CINE+ SELECT 3.hr" tvg-name="CINE+ SELECT 3" group-title="CROATIA",CINE+ SELECT 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3970282984
-#EXTINF:-1 tvg-id="CINE+ SELECT 4.hr" tvg-name="CINE+ SELECT 4" group-title="BALKAN",CINE+ SELECT 4
+#EXTINF:-1 tvg-id="CINE+ SELECT 4.hr" tvg-name="CINE+ SELECT 4" group-title="CROATIA",CINE+ SELECT 4
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1585801720
-#EXTINF:-1 tvg-id="CINE+ SELECT 6.hr" tvg-name="CINE+ SELECT 6" group-title="BALKAN",CINE+ SELECT 6
+#EXTINF:-1 tvg-id="CINE+ SELECT 6.hr" tvg-name="CINE+ SELECT 6" group-title="CROATIA",CINE+ SELECT 6
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F608516760
-#EXTINF:-1 tvg-id="CINE+ SELECT 7.hr" tvg-name="CINE+ SELECT 7" group-title="BALKAN",CINE+ SELECT 7
+#EXTINF:-1 tvg-id="CINE+ SELECT 7.hr" tvg-name="CINE+ SELECT 7" group-title="CROATIA",CINE+ SELECT 7
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F421860136
-#EXTINF:-1 tvg-id="CINE+ SELECT 9.hr" tvg-name="CINE+ SELECT 9" group-title="BALKAN",CINE+ SELECT 9
+#EXTINF:-1 tvg-id="CINE+ SELECT 9.hr" tvg-name="CINE+ SELECT 9" group-title="CROATIA",CINE+ SELECT 9
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2786438473
-#EXTINF:-1 tvg-id="CINEMA TV BH.hr" tvg-name="CINEMA TV BH" group-title="BALKAN",CINEMA TV BH
+#EXTINF:-1 tvg-id="CINEMA TV BH.hr" tvg-name="CINEMA TV BH" group-title="CROATIA",CINEMA TV BH
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3863662541
-#EXTINF:-1 tvg-id="CINEMANIA.hr" tvg-name="CINEMANIA" group-title="BALKAN",CINEMANIA
+#EXTINF:-1 tvg-id="CINEMANIA.hr" tvg-name="CINEMANIA" group-title="CROATIA",CINEMANIA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3999207369
-#EXTINF:-1 tvg-id="CINEMANIA.hr" tvg-name="CINEMANIA" group-title="BALKAN",CINEMANIA
+#EXTINF:-1 tvg-id="CINEMANIA.hr" tvg-name="CINEMANIA" group-title="CROATIA",CINEMANIA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2763008054
-#EXTINF:-1 tvg-id="CINEMAX 1.hr" tvg-name="CINEMAX 1" group-title="BALKAN",CINEMAX 1
+#EXTINF:-1 tvg-id="CINEMAX 1.hr" tvg-name="CINEMAX 1" group-title="CROATIA",CINEMAX 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1989623711
-#EXTINF:-1 tvg-id="CINEMAX 1 HD.hr" tvg-name="CINEMAX 1 HD" group-title="BALKAN",CINEMAX 1 HD
+#EXTINF:-1 tvg-id="CINEMAX 1 HD.hr" tvg-name="CINEMAX 1 HD" group-title="CROATIA",CINEMAX 1 HD
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2636960944
-#EXTINF:-1 tvg-id="CINEMAX 2.hr" tvg-name="CINEMAX 2" group-title="BALKAN",CINEMAX 2
+#EXTINF:-1 tvg-id="CINEMAX 2.hr" tvg-name="CINEMAX 2" group-title="CROATIA",CINEMAX 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F825705807
-#EXTINF:-1 tvg-id="CINEMAX 2 HD.hr" tvg-name="CINEMAX 2 HD" group-title="BALKAN",CINEMAX 2 HD
+#EXTINF:-1 tvg-id="CINEMAX 2 HD.hr" tvg-name="CINEMAX 2 HD" group-title="CROATIA",CINEMAX 2 HD
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F329503571
-#EXTINF:-1 tvg-id="CINESTAR.hr" tvg-name="CINESTAR" group-title="BALKAN",CINESTAR
+#EXTINF:-1 tvg-id="CINESTAR.hr" tvg-name="CINESTAR" group-title="CROATIA",CINESTAR
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3780174251
-#EXTINF:-1 tvg-id="CINESTAR ACTION.hr" tvg-name="CINESTAR ACTION" group-title="BALKAN",CINESTAR ACTION
+#EXTINF:-1 tvg-id="CINESTAR ACTION.hr" tvg-name="CINESTAR ACTION" group-title="CROATIA",CINESTAR ACTION
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1294430320
-#EXTINF:-1 tvg-id="CINESTAR ACTION TV.hr" tvg-name="CINESTAR ACTION TV" group-title="BALKAN",CINESTAR ACTION TV
+#EXTINF:-1 tvg-id="CINESTAR ACTION TV.hr" tvg-name="CINESTAR ACTION TV" group-title="CROATIA",CINESTAR ACTION TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3874892108
-#EXTINF:-1 tvg-id="CINESTAR FANTASY.hr" tvg-name="CINESTAR FANTASY" group-title="BALKAN",CINESTAR FANTASY
+#EXTINF:-1 tvg-id="CINESTAR COMEDY.hr" tvg-name="CINESTAR COMEDY" group-title="CROATIA",CINESTAR COMEDY
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1202980829
+#EXTINF:-1 tvg-id="CINESTAR FANTASY.hr" tvg-name="CINESTAR FANTASY" group-title="CROATIA",CINESTAR FANTASY
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2089535721
-#EXTINF:-1 tvg-id="CINESTAR FANTASY.hr" tvg-name="CINESTAR FANTASY" group-title="BALKAN",CINESTAR FANTASY
+#EXTINF:-1 tvg-id="CINESTAR FANTASY.hr" tvg-name="CINESTAR FANTASY" group-title="CROATIA",CINESTAR FANTASY
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2407104780
-#EXTINF:-1 tvg-id="CINESTAR PREMIERE 1.hr" tvg-name="CINESTAR PREMIERE 1" group-title="BALKAN",CINESTAR PREMIERE 1
+#EXTINF:-1 tvg-id="CINESTAR PREMIERE 1.hr" tvg-name="CINESTAR PREMIERE 1" group-title="CROATIA",CINESTAR PREMIERE 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2024576859
-#EXTINF:-1 tvg-id="CINESTAR PREMIERE 2.hr" tvg-name="CINESTAR PREMIERE 2" group-title="BALKAN",CINESTAR PREMIERE 2
+#EXTINF:-1 tvg-id="CINESTAR PREMIERE 1.hr" tvg-name="CINESTAR PREMIERE 1" group-title="CROATIA",CINESTAR PREMIERE 1
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2090315961
+#EXTINF:-1 tvg-id="CINESTAR PREMIERE 2.hr" tvg-name="CINESTAR PREMIERE 2" group-title="CROATIA",CINESTAR PREMIERE 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1057811851
-#EXTINF:-1 tvg-id="CINESTAR PREMIERE 2.hr" tvg-name="CINESTAR PREMIERE 2" group-title="BALKAN",CINESTAR PREMIERE 2
+#EXTINF:-1 tvg-id="CINESTAR PREMIERE 2.hr" tvg-name="CINESTAR PREMIERE 2" group-title="CROATIA",CINESTAR PREMIERE 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F993512041
-#EXTINF:-1 tvg-id="CINESTAR TV.hr" tvg-name="CINESTAR TV" group-title="BALKAN",CINESTAR TV
+#EXTINF:-1 tvg-id="CINESTAR TV.hr" tvg-name="CINESTAR TV" group-title="CROATIA",CINESTAR TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3677791084
-#EXTINF:-1 tvg-id="CINESTAR TV 2.hr" tvg-name="CINESTAR TV 2" group-title="BALKAN",CINESTAR TV 2
+#EXTINF:-1 tvg-id="CINESTAR TV 2.hr" tvg-name="CINESTAR TV 2" group-title="CROATIA",CINESTAR TV 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4087852378
-#EXTINF:-1 tvg-id="CITY TV.hr" tvg-name="CITY TV" group-title="BALKAN",CITY TV
+#EXTINF:-1 tvg-id="CITY TV.hr" tvg-name="CITY TV" group-title="CROATIA",CITY TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1794870373
-#EXTINF:-1 tvg-id="CITYPLAY.hr" tvg-name="CITYPLAY" group-title="BALKAN",CITYPLAY
+#EXTINF:-1 tvg-id="CITYPLAY.hr" tvg-name="CITYPLAY" group-title="CROATIA",CITYPLAY
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3120372067
-#EXTINF:-1 tvg-id="CMC TV.hr" tvg-name="CMC TV" group-title="BALKAN",CMC TV
+#EXTINF:-1 tvg-id="CMC TV.hr" tvg-name="CMC TV" group-title="CROATIA",CMC TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2344983146
-#EXTINF:-1 tvg-id="CRIME & INVESTIGATION.hr" tvg-name="CRIME & INVESTIGATION" group-title="BALKAN",CRIME & INVESTIGATION
+#EXTINF:-1 tvg-id="CRIME & INVESTIGATION.hr" tvg-name="CRIME & INVESTIGATION" group-title="CROATIA",CRIME & INVESTIGATION
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1184655216
-#EXTINF:-1 tvg-id="DA VINCI LEARNING.hr" tvg-name="DA VINCI LEARNING" group-title="BALKAN",DA VINCI LEARNING
+#EXTINF:-1 tvg-id="DA VINCI LEARNING.hr" tvg-name="DA VINCI LEARNING" group-title="CROATIA",DA VINCI LEARNING
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F297494844
-#EXTINF:-1 tvg-id="DISCOVERY.hr" tvg-name="DISCOVERY" group-title="BALKAN",DISCOVERY
+#EXTINF:-1 tvg-id="DISCOVERY.hr" tvg-name="DISCOVERY" group-title="CROATIA",DISCOVERY
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2556336719
-#EXTINF:-1 tvg-id="DISCOVERY CHANNEL.hr" tvg-name="DISCOVERY CHANNEL" group-title="BALKAN",DISCOVERY CHANNEL
+#EXTINF:-1 tvg-id="DISCOVERY CHANNEL.hr" tvg-name="DISCOVERY CHANNEL" group-title="CROATIA",DISCOVERY CHANNEL
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3988084672
-#EXTINF:-1 tvg-id="DISCOVERY CI.hr" tvg-name="DISCOVERY CI" group-title="BALKAN",DISCOVERY CI
+#EXTINF:-1 tvg-id="DISCOVERY CI.hr" tvg-name="DISCOVERY CI" group-title="CROATIA",DISCOVERY CI
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3889340047
-#EXTINF:-1 tvg-id="DISCOVERY ID.hr" tvg-name="DISCOVERY ID" group-title="BALKAN",DISCOVERY ID
+#EXTINF:-1 tvg-id="DISCOVERY ID.hr" tvg-name="DISCOVERY ID" group-title="CROATIA",DISCOVERY ID
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F858477141
-#EXTINF:-1 tvg-id="DISCOVERY SCIENCE.hr" tvg-name="DISCOVERY SCIENCE" group-title="BALKAN",DISCOVERY SCIENCE
+#EXTINF:-1 tvg-id="DISCOVERY SCIENCE.hr" tvg-name="DISCOVERY SCIENCE" group-title="CROATIA",DISCOVERY SCIENCE
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2253936606
-#EXTINF:-1 tvg-id="DISNEY CHANEL.hr" tvg-name="DISNEY CHANEL" group-title="BALKAN",DISNEY CHANEL
+#EXTINF:-1 tvg-id="DISNEY CHANEL.hr" tvg-name="DISNEY CHANEL" group-title="CROATIA",DISNEY CHANEL
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1846596197
-#EXTINF:-1 tvg-id="DISNEY CHANNEL.hr" tvg-name="DISNEY CHANNEL" group-title="BALKAN",DISNEY CHANNEL
+#EXTINF:-1 tvg-id="DISNEY CHANNEL.hr" tvg-name="DISNEY CHANNEL" group-title="CROATIA",DISNEY CHANNEL
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3093326914
-#EXTINF:-1 tvg-id="DM SAT.hr" tvg-name="DM SAT" group-title="BALKAN",DM SAT
+#EXTINF:-1 tvg-id="DM SAT.hr" tvg-name="DM SAT" group-title="CROATIA",DM SAT
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3274058933
-#EXTINF:-1 tvg-id="DOCUBOX.hr" tvg-name="DOCUBOX" group-title="BALKAN",DOCUBOX
+#EXTINF:-1 tvg-id="DOCUBOX.hr" tvg-name="DOCUBOX" group-title="CROATIA",DOCUBOX
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F467190435
-#EXTINF:-1 tvg-id="DOKU TV.hr" tvg-name="DOKU TV" group-title="BALKAN",DOKU TV
+#EXTINF:-1 tvg-id="DOKU TV.hr" tvg-name="DOKU TV" group-title="CROATIA",DOKU TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1778938190
-#EXTINF:-1 tvg-id="DOMA.hr" tvg-name="DOMA" group-title="BALKAN",DOMA
+#EXTINF:-1 tvg-id="DOMA.hr" tvg-name="DOMA" group-title="CROATIA",DOMA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1039949502
-#EXTINF:-1 tvg-id="EUROSPORT 1.hr" tvg-name="EUROSPORT 1" group-title="BALKAN",EUROSPORT 1
+#EXTINF:-1 tvg-id="EPIC DRAMA.hr" tvg-name="EPIC DRAMA" group-title="CROATIA",EPIC DRAMA
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3559293169
+#EXTINF:-1 tvg-id="EUROSPORT 1.hr" tvg-name="EUROSPORT 1" group-title="CROATIA",EUROSPORT 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F330188485
-#EXTINF:-1 tvg-id="EUROSPORT 2.hr" tvg-name="EUROSPORT 2" group-title="BALKAN",EUROSPORT 2
+#EXTINF:-1 tvg-id="EUROSPORT 2.hr" tvg-name="EUROSPORT 2" group-title="CROATIA",EUROSPORT 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1410219029
-#EXTINF:-1 tvg-id="FEDERALNA TELEVIZIJA.hr" tvg-name="FEDERALNA TELEVIZIJA" group-title="BALKAN",FEDERALNA TELEVIZIJA
+#EXTINF:-1 tvg-id="FEDERALNA TELEVIZIJA.hr" tvg-name="FEDERALNA TELEVIZIJA" group-title="CROATIA",FEDERALNA TELEVIZIJA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F106979797
-#EXTINF:-1 tvg-id="FIGHTBOX.hr" tvg-name="FIGHTBOX" group-title="BALKAN",FIGHTBOX
+#EXTINF:-1 tvg-id="FIGHTBOX.hr" tvg-name="FIGHTBOX" group-title="CROATIA",FIGHTBOX
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2237874125
-#EXTINF:-1 tvg-id="FILMBOX.hr" tvg-name="FILMBOX" group-title="BALKAN",FILMBOX
+#EXTINF:-1 tvg-id="FILMBOX.hr" tvg-name="FILMBOX" group-title="CROATIA",FILMBOX
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1045294698
-#EXTINF:-1 tvg-id="FILMBOX EXTRA.hr" tvg-name="FILMBOX EXTRA" group-title="BALKAN",FILMBOX EXTRA
+#EXTINF:-1 tvg-id="FILMBOX EXTRA.hr" tvg-name="FILMBOX EXTRA" group-title="CROATIA",FILMBOX EXTRA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2174124399
-#EXTINF:-1 tvg-id="FILMBOX PLUS.hr" tvg-name="FILMBOX PLUS" group-title="BALKAN",FILMBOX PLUS
+#EXTINF:-1 tvg-id="FILMBOX PLUS.hr" tvg-name="FILMBOX PLUS" group-title="CROATIA",FILMBOX PLUS
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3436666239
-#EXTINF:-1 tvg-id="FOOD NETWORK.hr" tvg-name="FOOD NETWORK" group-title="BALKAN",FOOD NETWORK
+#EXTINF:-1 tvg-id="FOOD NETWORK.hr" tvg-name="FOOD NETWORK" group-title="CROATIA",FOOD NETWORK
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F429517847
-#EXTINF:-1 tvg-id="FOX.hr" tvg-name="FOX" group-title="BALKAN",FOX
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2934104722
-#EXTINF:-1 tvg-id="FOX.hr" tvg-name="FOX" group-title="BALKAN",FOX
+#EXTINF:-1 tvg-id="FOX.hr" tvg-name="FOX" group-title="CROATIA",FOX
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F445499990
-#EXTINF:-1 tvg-id="FOX CRIME.hr" tvg-name="FOX CRIME" group-title="BALKAN",FOX CRIME
+#EXTINF:-1 tvg-id="FOX.hr" tvg-name="FOX" group-title="CROATIA",FOX
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2934104722
+#EXTINF:-1 tvg-id="FOX CRIME.hr" tvg-name="FOX CRIME" group-title="CROATIA",FOX CRIME
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3060779131
-#EXTINF:-1 tvg-id="FOX CRIME.hr" tvg-name="FOX CRIME" group-title="BALKAN",FOX CRIME
+#EXTINF:-1 tvg-id="FOX CRIME.hr" tvg-name="FOX CRIME" group-title="CROATIA",FOX CRIME
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4236308356
-#EXTINF:-1 tvg-id="FOX LIFE.hr" tvg-name="FOX LIFE" group-title="BALKAN",FOX LIFE
+#EXTINF:-1 tvg-id="FOX LIFE.hr" tvg-name="FOX LIFE" group-title="CROATIA",FOX LIFE
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3243625503
-#EXTINF:-1 tvg-id="FOX LIFE.hr" tvg-name="FOX LIFE" group-title="BALKAN",FOX LIFE
+#EXTINF:-1 tvg-id="FOX LIFE.hr" tvg-name="FOX LIFE" group-title="CROATIA",FOX LIFE
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1324249288
-#EXTINF:-1 tvg-id="FOX MOVIES.hr" tvg-name="FOX MOVIES" group-title="BALKAN",FOX MOVIES
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2183237728
-#EXTINF:-1 tvg-id="FOX MOVIES.hr" tvg-name="FOX MOVIES" group-title="BALKAN",FOX MOVIES
+#EXTINF:-1 tvg-id="FOX MOVIES.hr" tvg-name="FOX MOVIES" group-title="CROATIA",FOX MOVIES
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4257106942
-#EXTINF:-1 tvg-id="GRAND 2.hr" tvg-name="GRAND 2" group-title="BALKAN",GRAND 2
+#EXTINF:-1 tvg-id="FOX MOVIES.hr" tvg-name="FOX MOVIES" group-title="CROATIA",FOX MOVIES
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2183237728
+#EXTINF:-1 tvg-id="GRAND 2.hr" tvg-name="GRAND 2" group-title="CROATIA",GRAND 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F381504600
-#EXTINF:-1 tvg-id="GRAND TV.hr" tvg-name="GRAND TV" group-title="BALKAN",GRAND TV
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1537612094
-#EXTINF:-1 tvg-id="HAHA.hr" tvg-name="HAHA" group-title="BALKAN",HAHA
+#EXTINF:-1 tvg-id="HAHA.hr" tvg-name="HAHA" group-title="CROATIA",HAHA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1788977439
-#EXTINF:-1 tvg-id="HAPPY TV.hr" tvg-name="HAPPY TV" group-title="BALKAN",HAPPY TV
+#EXTINF:-1 tvg-id="HAPPY TV.hr" tvg-name="HAPPY TV" group-title="CROATIA",HAPPY TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1442214730
-#EXTINF:-1 tvg-id="HAYAT.hr" tvg-name="HAYAT" group-title="BALKAN",HAYAT
+#EXTINF:-1 tvg-id="HAYAT.hr" tvg-name="HAYAT" group-title="CROATIA",HAYAT
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3601267133
-#EXTINF:-1 tvg-id="HAYAT FOLK.hr" tvg-name="HAYAT FOLK" group-title="BALKAN",HAYAT FOLK
+#EXTINF:-1 tvg-id="HAYAT FOLK.hr" tvg-name="HAYAT FOLK" group-title="CROATIA",HAYAT FOLK
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4138302100
-#EXTINF:-1 tvg-id="HAYAT MUSIC.hr" tvg-name="HAYAT MUSIC" group-title="BALKAN",HAYAT MUSIC
+#EXTINF:-1 tvg-id="HAYAT MUSIC.hr" tvg-name="HAYAT MUSIC" group-title="CROATIA",HAYAT MUSIC
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F206145844
-#EXTINF:-1 tvg-id="HAYAT PLUS.hr" tvg-name="HAYAT PLUS" group-title="BALKAN",HAYAT PLUS
+#EXTINF:-1 tvg-id="HAYAT PLUS.hr" tvg-name="HAYAT PLUS" group-title="CROATIA",HAYAT PLUS
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F165468085
-#EXTINF:-1 tvg-id="HAYATOVCI.hr" tvg-name="HAYATOVCI" group-title="BALKAN",HAYATOVCI
+#EXTINF:-1 tvg-id="HAYATOVCI.hr" tvg-name="HAYATOVCI" group-title="CROATIA",HAYATOVCI
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1368386480
-#EXTINF:-1 tvg-id="HAYATOVCI.hr" tvg-name="HAYATOVCI" group-title="BALKAN",HAYATOVCI
+#EXTINF:-1 tvg-id="HAYATOVCI.hr" tvg-name="HAYATOVCI" group-title="CROATIA",HAYATOVCI
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F459328591
-#EXTINF:-1 tvg-id="HBO.hr" tvg-name="HBO" group-title="BALKAN",HBO
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2424553859
-#EXTINF:-1 tvg-id="HBO 2.hr" tvg-name="HBO 2" group-title="BALKAN",HBO 2
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2315061688
-#EXTINF:-1 tvg-id="HBO 3.hr" tvg-name="HBO 3" group-title="BALKAN",HBO 3
+#EXTINF:-1 tvg-id="HBO 2 HD.hr" tvg-name="HBO 2 HD" group-title="CROATIA",HBO 2 HD
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2249984707
+#EXTINF:-1 tvg-id="HBO 3.hr" tvg-name="HBO 3" group-title="CROATIA",HBO 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3030196232
-#EXTINF:-1 tvg-id="HBO 3 HD.hr" tvg-name="HBO 3 HD" group-title="BALKAN",HBO 3 HD
+#EXTINF:-1 tvg-id="HBO 3 HD.hr" tvg-name="HBO 3 HD" group-title="CROATIA",HBO 3 HD
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1253444189
-#EXTINF:-1 tvg-id="HGTV.hr" tvg-name="HGTV" group-title="BALKAN",HGTV
+#EXTINF:-1 tvg-id="HBO HD.hr" tvg-name="HBO HD" group-title="CROATIA",HBO HD
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1525351276
+#EXTINF:-1 tvg-id="HGTV.hr" tvg-name="HGTV" group-title="CROATIA",HGTV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2946833751
-#EXTINF:-1 tvg-id="HISTORY 2.hr" tvg-name="HISTORY 2" group-title="BALKAN",HISTORY 2
+#EXTINF:-1 tvg-id="HISTORY 2.hr" tvg-name="HISTORY 2" group-title="CROATIA",HISTORY 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F21335052
-#EXTINF:-1 tvg-id="HISTORY CHANNEL.hr" tvg-name="HISTORY CHANNEL" group-title="BALKAN",HISTORY CHANNEL
+#EXTINF:-1 tvg-id="HISTORY CHANNEL.hr" tvg-name="HISTORY CHANNEL" group-title="CROATIA",HISTORY CHANNEL
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1761826370
-#EXTINF:-1 tvg-id="HISTORY HD.hr" tvg-name="HISTORY HD" group-title="BALKAN",HISTORY HD
+#EXTINF:-1 tvg-id="HISTORY HD.hr" tvg-name="HISTORY HD" group-title="CROATIA",HISTORY HD
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F639412623
-#EXTINF:-1 tvg-id="HIT BRCKO.hr" tvg-name="HIT BRCKO" group-title="BALKAN",HIT BRCKO
+#EXTINF:-1 tvg-id="HIT BRCKO.hr" tvg-name="HIT BRCKO" group-title="CROATIA",HIT BRCKO
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2253144925
-#EXTINF:-1 tvg-id="HNTV.hr" tvg-name="HNTV" group-title="BALKAN",HNTV
+#EXTINF:-1 tvg-id="HNTV.hr" tvg-name="HNTV" group-title="CROATIA",HNTV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F977098884
-#EXTINF:-1 tvg-id="HRT 1.hr" tvg-name="HRT 1" group-title="BALKAN",HRT 1
+#EXTINF:-1 tvg-id="HRT 1.hr" tvg-name="HRT 1" group-title="CROATIA",HRT 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3611265655
-#EXTINF:-1 tvg-id="HRT 2.hr" tvg-name="HRT 2" group-title="BALKAN",HRT 2
+#EXTINF:-1 tvg-id="HRT 2.hr" tvg-name="HRT 2" group-title="CROATIA",HRT 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2426400935
-#EXTINF:-1 tvg-id="HRT 3.hr" tvg-name="HRT 3" group-title="BALKAN",HRT 3
+#EXTINF:-1 tvg-id="HRT 3.hr" tvg-name="HRT 3" group-title="CROATIA",HRT 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2919225623
-#EXTINF:-1 tvg-id="HRT 4.hr" tvg-name="HRT 4" group-title="BALKAN",HRT 4
+#EXTINF:-1 tvg-id="HRT 4.hr" tvg-name="HRT 4" group-title="CROATIA",HRT 4
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F534709511
-#EXTINF:-1 tvg-id="IDJ TV.hr" tvg-name="IDJ TV" group-title="BALKAN",IDJ TV
+#EXTINF:-1 tvg-id="IDJ TV.hr" tvg-name="IDJ TV" group-title="CROATIA",IDJ TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F789293011
-#EXTINF:-1 tvg-id="IZVORNA TV.hr" tvg-name="IZVORNA TV" group-title="BALKAN",IZVORNA TV
+#EXTINF:-1 tvg-id="IZVORNA TV.hr" tvg-name="IZVORNA TV" group-title="CROATIA",IZVORNA TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2180774477
-#EXTINF:-1 tvg-id="JUGOTON TV.hr" tvg-name="JUGOTON TV" group-title="BALKAN",JUGOTON TV
+#EXTINF:-1 tvg-id="JUGOTON TV.hr" tvg-name="JUGOTON TV" group-title="CROATIA",JUGOTON TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2383601048
-#EXTINF:-1 tvg-id="KCN 1.hr" tvg-name="KCN 1" group-title="BALKAN",KCN 1
+#EXTINF:-1 tvg-id="KCN 1.hr" tvg-name="KCN 1" group-title="CROATIA",KCN 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2634892423
-#EXTINF:-1 tvg-id="KCN 2.hr" tvg-name="KCN 2" group-title="BALKAN",KCN 2
+#EXTINF:-1 tvg-id="KCN 2.hr" tvg-name="KCN 2" group-title="CROATIA",KCN 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3668786775
-#EXTINF:-1 tvg-id="KCN 3.hr" tvg-name="KCN 3" group-title="BALKAN",KCN 3
+#EXTINF:-1 tvg-id="KCN 3.hr" tvg-name="KCN 3" group-title="CROATIA",KCN 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3888977895
-#EXTINF:-1 tvg-id="KINO TV.hr" tvg-name="KINO TV" group-title="BALKAN",KINO TV
+#EXTINF:-1 tvg-id="KINO TV.hr" tvg-name="KINO TV" group-title="CROATIA",KINO TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1392680291
-#EXTINF:-1 tvg-id="KLAPE I TAMBURE.hr" tvg-name="KLAPE I TAMBURE" group-title="BALKAN",KLAPE I TAMBURE
+#EXTINF:-1 tvg-id="KLAPE I TAMBURE.hr" tvg-name="KLAPE I TAMBURE" group-title="CROATIA",KLAPE I TAMBURE
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1571019946
-#EXTINF:-1 tvg-id="KLASIK TV.hr" tvg-name="KLASIK TV" group-title="BALKAN",KLASIK TV
+#EXTINF:-1 tvg-id="KLASIK TV.hr" tvg-name="KLASIK TV" group-title="CROATIA",KLASIK TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4019883638
-#EXTINF:-1 tvg-id="LOONEY TUNES.hr" tvg-name="LOONEY TUNES" group-title="BALKAN",LOONEY TUNES
+#EXTINF:-1 tvg-id="LOONEY TUNES.hr" tvg-name="LOONEY TUNES" group-title="CROATIA",LOONEY TUNES
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2107037648
-#EXTINF:-1 tvg-id="LOV I RIBOLOV.hr" tvg-name="LOV I RIBOLOV" group-title="BALKAN",LOV I RIBOLOV
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2373884218
-#EXTINF:-1 tvg-id="LOV I RIBOLOV.hr" tvg-name="LOV I RIBOLOV" group-title="BALKAN",LOV I RIBOLOV
+#EXTINF:-1 tvg-id="LOV I RIBOLOV.hr" tvg-name="LOV I RIBOLOV" group-title="CROATIA",LOV I RIBOLOV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2710949016
-#EXTINF:-1 tvg-id="LUD ZBUNJEN NORMALAN.hr" tvg-name="LUD ZBUNJEN NORMALAN" group-title="BALKAN",LUD ZBUNJEN NORMALAN
+#EXTINF:-1 tvg-id="LOV I RIBOLOV.hr" tvg-name="LOV I RIBOLOV" group-title="CROATIA",LOV I RIBOLOV
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2373884218
+#EXTINF:-1 tvg-id="LUD ZBUNJEN NORMALAN.hr" tvg-name="LUD ZBUNJEN NORMALAN" group-title="CROATIA",LUD ZBUNJEN NORMALAN
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1205199104
-#EXTINF:-1 tvg-id="M1 FILM.hr" tvg-name="M1 FILM" group-title="BALKAN",M1 FILM
+#EXTINF:-1 tvg-id="M1 FILM.hr" tvg-name="M1 FILM" group-title="CROATIA",M1 FILM
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F861731842
-#EXTINF:-1 tvg-id="MASA I MEDO.hr" tvg-name="MASA I MEDO" group-title="BALKAN",MASA I MEDO
+#EXTINF:-1 tvg-id="MASA I MEDO.hr" tvg-name="MASA I MEDO" group-title="CROATIA",MASA I MEDO
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F428491796
-#EXTINF:-1 tvg-id="MAXCRO SELECT 3.hr" tvg-name="MAXCRO SELECT 3" group-title="BALKAN",MAXCRO SELECT 3
+#EXTINF:-1 tvg-id="MAXCRO SELECT 3.hr" tvg-name="MAXCRO SELECT 3" group-title="CROATIA",MAXCRO SELECT 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F784279434
-#EXTINF:-1 tvg-id="MAXCRO SELECT 6.hr" tvg-name="MAXCRO SELECT 6" group-title="BALKAN",MAXCRO SELECT 6
+#EXTINF:-1 tvg-id="MAXCRO SELECT 6.hr" tvg-name="MAXCRO SELECT 6" group-title="CROATIA",MAXCRO SELECT 6
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3865028858
-#EXTINF:-1 tvg-id="MAXCRO SELECT 8.hr" tvg-name="MAXCRO SELECT 8" group-title="BALKAN",MAXCRO SELECT 8
+#EXTINF:-1 tvg-id="MAXCRO SELECT 8.hr" tvg-name="MAXCRO SELECT 8" group-title="CROATIA",MAXCRO SELECT 8
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1500452507
-#EXTINF:-1 tvg-id="MAXCRO SELECT 9.hr" tvg-name="MAXCRO SELECT 9" group-title="BALKAN",MAXCRO SELECT 9
+#EXTINF:-1 tvg-id="MAXCRO SELECT 9.hr" tvg-name="MAXCRO SELECT 9" group-title="CROATIA",MAXCRO SELECT 9
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1678720811
-#EXTINF:-1 tvg-id="MINI TV.hr" tvg-name="MINI TV" group-title="BALKAN",MINI TV
+#EXTINF:-1 tvg-id="MINI TV.hr" tvg-name="MINI TV" group-title="CROATIA",MINI TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2111332007
-#EXTINF:-1 tvg-id="MTV.hr" tvg-name="MTV" group-title="BALKAN",MTV
+#EXTINF:-1 tvg-id="MTV.hr" tvg-name="MTV" group-title="CROATIA",MTV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2059729489
-#EXTINF:-1 tvg-id="MTV 00S.hr" tvg-name="MTV 00S" group-title="BALKAN",MTV 00S
+#EXTINF:-1 tvg-id="MTV 00S.hr" tvg-name="MTV 00S" group-title="CROATIA",MTV 00S
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1265586676
-#EXTINF:-1 tvg-id="MTV HITS.hr" tvg-name="MTV HITS" group-title="BALKAN",MTV HITS
+#EXTINF:-1 tvg-id="MTV HITS.hr" tvg-name="MTV HITS" group-title="CROATIA",MTV HITS
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2308335794
-#EXTINF:-1 tvg-id="N1 SRB.hr" tvg-name="N1 SRB" group-title="BALKAN",N1 SRB
+#EXTINF:-1 tvg-id="N1 SRB.hr" tvg-name="N1 SRB" group-title="CROATIA",N1 SRB
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2826018474
-#EXTINF:-1 tvg-id="NAT GEO.hr" tvg-name="NAT GEO" group-title="BALKAN",NAT GEO
+#EXTINF:-1 tvg-id="NAT GEO.hr" tvg-name="NAT GEO" group-title="CROATIA",NAT GEO
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3939261835
-#EXTINF:-1 tvg-id="NAT GEO WILD.hr" tvg-name="NAT GEO WILD" group-title="BALKAN",NAT GEO WILD
+#EXTINF:-1 tvg-id="NAT GEO WILD.hr" tvg-name="NAT GEO WILD" group-title="CROATIA",NAT GEO WILD
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2112036279
-#EXTINF:-1 tvg-id="NATIONAL GEO WILD HD.hr" tvg-name="NATIONAL GEO WILD HD" group-title="BALKAN",NATIONAL GEO WILD HD
+#EXTINF:-1 tvg-id="NATIONAL GEO WILD HD.hr" tvg-name="NATIONAL GEO WILD HD" group-title="CROATIA",NATIONAL GEO WILD HD
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1589024375
-#EXTINF:-1 tvg-id="NATIONAL GEOGRAPHIC HD.hr" tvg-name="NATIONAL GEOGRAPHIC HD" group-title="BALKAN",NATIONAL GEOGRAPHIC HD
+#EXTINF:-1 tvg-id="NATIONAL GEOGRAPHIC HD.hr" tvg-name="NATIONAL GEOGRAPHIC HD" group-title="CROATIA",NATIONAL GEOGRAPHIC HD
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1939231416
-#EXTINF:-1 tvg-id="NICKELODEON.hr" tvg-name="NICKELODEON" group-title="BALKAN",NICKELODEON
+#EXTINF:-1 tvg-id="NICKELODEON.hr" tvg-name="NICKELODEON" group-title="CROATIA",NICKELODEON
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1762001907
-#EXTINF:-1 tvg-id="NICKELODEON HR.hr" tvg-name="NICKELODEON HR" group-title="BALKAN",NICKELODEON HR
+#EXTINF:-1 tvg-id="NICKELODEON HR.hr" tvg-name="NICKELODEON HR" group-title="CROATIA",NICKELODEON HR
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F543917900
-#EXTINF:-1 tvg-id="NICKJR HR.hr" tvg-name="NICKJR HR" group-title="BALKAN",NICKJR HR
+#EXTINF:-1 tvg-id="NICKJR HR.hr" tvg-name="NICKJR HR" group-title="CROATIA",NICKJR HR
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3723378765
-#EXTINF:-1 tvg-id="NICKTOONS.hr" tvg-name="NICKTOONS" group-title="BALKAN",NICKTOONS
+#EXTINF:-1 tvg-id="NICKTOONS.hr" tvg-name="NICKTOONS" group-title="CROATIA",NICKTOONS
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2189044746
-#EXTINF:-1 tvg-id="NOVA BH.hr" tvg-name="NOVA BH" group-title="BALKAN",NOVA BH
+#EXTINF:-1 tvg-id="NOVA BH.hr" tvg-name="NOVA BH" group-title="CROATIA",NOVA BH
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F663124824
-#EXTINF:-1 tvg-id="NOVA M.hr" tvg-name="NOVA M" group-title="BALKAN",NOVA M
+#EXTINF:-1 tvg-id="NOVA M.hr" tvg-name="NOVA M" group-title="CROATIA",NOVA M
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3470043142
-#EXTINF:-1 tvg-id="O KANAL MUSIC.hr" tvg-name="O KANAL MUSIC" group-title="BALKAN",O KANAL MUSIC
+#EXTINF:-1 tvg-id="O KANAL MUSIC.hr" tvg-name="O KANAL MUSIC" group-title="CROATIA",O KANAL MUSIC
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F786558223
-#EXTINF:-1 tvg-id="OBN.hr" tvg-name="OBN" group-title="BALKAN",OBN
+#EXTINF:-1 tvg-id="OBN.hr" tvg-name="OBN" group-title="CROATIA",OBN
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1749341885
-#EXTINF:-1 tvg-id="OTV VALENTINO.hr" tvg-name="OTV VALENTINO" group-title="BALKAN",OTV VALENTINO
+#EXTINF:-1 tvg-id="OTV VALENTINO.hr" tvg-name="OTV VALENTINO" group-title="CROATIA",OTV VALENTINO
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3149793644
-#EXTINF:-1 tvg-id="PEPA PRAŠCIC.hr" tvg-name="PEPA PRAŠCIC" group-title="BALKAN",PEPA PRAŠCIC
+#EXTINF:-1 tvg-id="PEPA PRAŠCIC.hr" tvg-name="PEPA PRAŠCIC" group-title="CROATIA",PEPA PRAŠCIC
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2322202062
-#EXTINF:-1 tvg-id="PIKABOO.hr" tvg-name="PIKABOO" group-title="BALKAN",PIKABOO
+#EXTINF:-1 tvg-id="PIKABOO.hr" tvg-name="PIKABOO" group-title="CROATIA",PIKABOO
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4162582937
-#EXTINF:-1 tvg-id="PIKABOO.hr" tvg-name="PIKABOO" group-title="BALKAN",PIKABOO
+#EXTINF:-1 tvg-id="PIKABOO.hr" tvg-name="PIKABOO" group-title="CROATIA",PIKABOO
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2566968310
-#EXTINF:-1 tvg-id="PINK 1.hr" tvg-name="PINK 1" group-title="BALKAN",PINK 1
+#EXTINF:-1 tvg-id="PINK 1.hr" tvg-name="PINK 1" group-title="CROATIA",PINK 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2085201572
-#EXTINF:-1 tvg-id="PINK 1.hr" tvg-name="PINK 1" group-title="BALKAN",PINK 1
+#EXTINF:-1 tvg-id="PINK 1.hr" tvg-name="PINK 1" group-title="CROATIA",PINK 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3013941449
-#EXTINF:-1 tvg-id="PINK 2.hr" tvg-name="PINK 2" group-title="BALKAN",PINK 2
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4093993497
-#EXTINF:-1 tvg-id="PINK 2.hr" tvg-name="PINK 2" group-title="BALKAN",PINK 2
+#EXTINF:-1 tvg-id="PINK 2.hr" tvg-name="PINK 2" group-title="CROATIA",PINK 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1005182068
-#EXTINF:-1 tvg-id="PINK 3.hr" tvg-name="PINK 3" group-title="BALKAN",PINK 3
+#EXTINF:-1 tvg-id="PINK 2.hr" tvg-name="PINK 2" group-title="CROATIA",PINK 2
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4093993497
+#EXTINF:-1 tvg-id="PINK 3.hr" tvg-name="PINK 3" group-title="CROATIA",PINK 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F109704644
-#EXTINF:-1 tvg-id="PINK 3.hr" tvg-name="PINK 3" group-title="BALKAN",PINK 3
+#EXTINF:-1 tvg-id="PINK 3.hr" tvg-name="PINK 3" group-title="CROATIA",PINK 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3378858921
-#EXTINF:-1 tvg-id="PINK ACTION.hr" tvg-name="PINK ACTION" group-title="BALKAN",PINK ACTION
+#EXTINF:-1 tvg-id="PINK ACTION.hr" tvg-name="PINK ACTION" group-title="CROATIA",PINK ACTION
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1266026394
-#EXTINF:-1 tvg-id="PINK ACTION.hr" tvg-name="PINK ACTION" group-title="BALKAN",PINK ACTION
+#EXTINF:-1 tvg-id="PINK ACTION.hr" tvg-name="PINK ACTION" group-title="CROATIA",PINK ACTION
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F241827126
-#EXTINF:-1 tvg-id="PINK BH.hr" tvg-name="PINK BH" group-title="BALKAN",PINK BH
+#EXTINF:-1 tvg-id="PINK BH.hr" tvg-name="PINK BH" group-title="CROATIA",PINK BH
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1354766451
-#EXTINF:-1 tvg-id="PINK BRAVO.hr" tvg-name="PINK BRAVO" group-title="BALKAN",PINK BRAVO
+#EXTINF:-1 tvg-id="PINK BRAVO.hr" tvg-name="PINK BRAVO" group-title="CROATIA",PINK BRAVO
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1858421691
-#EXTINF:-1 tvg-id="PINK CLASSIC.hr" tvg-name="PINK CLASSIC" group-title="BALKAN",PINK CLASSIC
+#EXTINF:-1 tvg-id="PINK CLASSIC.hr" tvg-name="PINK CLASSIC" group-title="CROATIA",PINK CLASSIC
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F366694651
-#EXTINF:-1 tvg-id="PINK COMEDY.hr" tvg-name="PINK COMEDY" group-title="BALKAN",PINK COMEDY
+#EXTINF:-1 tvg-id="PINK COMEDY.hr" tvg-name="PINK COMEDY" group-title="CROATIA",PINK COMEDY
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3051675542
-#EXTINF:-1 tvg-id="PINK COMEDY.hr" tvg-name="PINK COMEDY" group-title="BALKAN",PINK COMEDY
+#EXTINF:-1 tvg-id="PINK COMEDY.hr" tvg-name="PINK COMEDY" group-title="CROATIA",PINK COMEDY
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4042990906
-#EXTINF:-1 tvg-id="PINK CRIME & MYSTERY.hr" tvg-name="PINK CRIME & MYSTERY" group-title="BALKAN",PINK CRIME & MYSTERY
+#EXTINF:-1 tvg-id="PINK CRIME & MYSTERY.hr" tvg-name="PINK CRIME & MYSTERY" group-title="CROATIA",PINK CRIME & MYSTERY
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398596310
-#EXTINF:-1 tvg-id="PINK CRIME & MYSTERY.hr" tvg-name="PINK CRIME & MYSTERY" group-title="BALKAN",PINK CRIME & MYSTERY
+#EXTINF:-1 tvg-id="PINK CRIME & MYSTERY.hr" tvg-name="PINK CRIME & MYSTERY" group-title="CROATIA",PINK CRIME & MYSTERY
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1334542737
-#EXTINF:-1 tvg-id="PINK EXTRA.hr" tvg-name="PINK EXTRA" group-title="BALKAN",PINK EXTRA
+#EXTINF:-1 tvg-id="PINK EXTRA.hr" tvg-name="PINK EXTRA" group-title="CROATIA",PINK EXTRA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2317581732
-#EXTINF:-1 tvg-id="PINK EXTRA.hr" tvg-name="PINK EXTRA" group-title="BALKAN",PINK EXTRA
+#EXTINF:-1 tvg-id="PINK EXTRA.hr" tvg-name="PINK EXTRA" group-title="CROATIA",PINK EXTRA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4122781242
-#EXTINF:-1 tvg-id="PINK FAMILY.hr" tvg-name="PINK FAMILY" group-title="BALKAN",PINK FAMILY
+#EXTINF:-1 tvg-id="PINK FAMILY.hr" tvg-name="PINK FAMILY" group-title="CROATIA",PINK FAMILY
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2969315161
-#EXTINF:-1 tvg-id="PINK FAMILY.hr" tvg-name="PINK FAMILY" group-title="BALKAN",PINK FAMILY
+#EXTINF:-1 tvg-id="PINK FAMILY.hr" tvg-name="PINK FAMILY" group-title="CROATIA",PINK FAMILY
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4125351413
-#EXTINF:-1 tvg-id="PINK FASHION.hr" tvg-name="PINK FASHION" group-title="BALKAN",PINK FASHION
+#EXTINF:-1 tvg-id="PINK FASHION.hr" tvg-name="PINK FASHION" group-title="CROATIA",PINK FASHION
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1375797154
-#EXTINF:-1 tvg-id="PINK FILM.hr" tvg-name="PINK FILM" group-title="BALKAN",PINK FILM
+#EXTINF:-1 tvg-id="PINK FILM.hr" tvg-name="PINK FILM" group-title="CROATIA",PINK FILM
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F237557944
-#EXTINF:-1 tvg-id="PINK FILM.hr" tvg-name="PINK FILM" group-title="BALKAN",PINK FILM
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1153957703
-#EXTINF:-1 tvg-id="PINK FOLK.hr" tvg-name="PINK FOLK" group-title="BALKAN",PINK FOLK
+#EXTINF:-1 tvg-id="PINK FOLK.hr" tvg-name="PINK FOLK" group-title="CROATIA",PINK FOLK
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2824290269
-#EXTINF:-1 tvg-id="PINK FOLK 1.hr" tvg-name="PINK FOLK 1" group-title="BALKAN",PINK FOLK 1
+#EXTINF:-1 tvg-id="PINK FOLK 1.hr" tvg-name="PINK FOLK 1" group-title="CROATIA",PINK FOLK 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4118748881
-#EXTINF:-1 tvg-id="PINK FOLK 1.hr" tvg-name="PINK FOLK 1" group-title="BALKAN",PINK FOLK 1
+#EXTINF:-1 tvg-id="PINK FOLK 1.hr" tvg-name="PINK FOLK 1" group-title="CROATIA",PINK FOLK 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2959139965
-#EXTINF:-1 tvg-id="PINK FOLK 2.hr" tvg-name="PINK FOLK 2" group-title="BALKAN",PINK FOLK 2
+#EXTINF:-1 tvg-id="PINK FOLK 2.hr" tvg-name="PINK FOLK 2" group-title="CROATIA",PINK FOLK 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3000984577
-#EXTINF:-1 tvg-id="PINK HAHA.hr" tvg-name="PINK HAHA" group-title="BALKAN",PINK HAHA
+#EXTINF:-1 tvg-id="PINK FOLK 2.hr" tvg-name="PINK FOLK 2" group-title="CROATIA",PINK FOLK 2
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4156595885
+#EXTINF:-1 tvg-id="PINK HAHA.hr" tvg-name="PINK HAHA" group-title="CROATIA",PINK HAHA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1982606330
-#EXTINF:-1 tvg-id="PINK HAHA.hr" tvg-name="PINK HAHA" group-title="BALKAN",PINK HAHA
+#EXTINF:-1 tvg-id="PINK HAHA.hr" tvg-name="PINK HAHA" group-title="CROATIA",PINK HAHA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1019415557
-#EXTINF:-1 tvg-id="PINK HITS.hr" tvg-name="PINK HITS" group-title="BALKAN",PINK HITS
+#EXTINF:-1 tvg-id="PINK HITS.hr" tvg-name="PINK HITS" group-title="CROATIA",PINK HITS
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1628980320
-#EXTINF:-1 tvg-id="PINK HITS 2.hr" tvg-name="PINK HITS 2" group-title="BALKAN",PINK HITS 2
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1635528611
-#EXTINF:-1 tvg-id="PINK HORROR.hr" tvg-name="PINK HORROR" group-title="BALKAN",PINK HORROR
+#EXTINF:-1 tvg-id="PINK HORROR.hr" tvg-name="PINK HORROR" group-title="CROATIA",PINK HORROR
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1475437684
-#EXTINF:-1 tvg-id="PINK KIDS.hr" tvg-name="PINK KIDS" group-title="BALKAN",PINK KIDS
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3963699480
-#EXTINF:-1 tvg-id="PINK KIDS.hr" tvg-name="PINK KIDS" group-title="BALKAN",PINK KIDS
+#EXTINF:-1 tvg-id="PINK HORROR.hr" tvg-name="PINK HORROR" group-title="CROATIA",PINK HORROR
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F317628120
+#EXTINF:-1 tvg-id="PINK KIDS.hr" tvg-name="PINK KIDS" group-title="CROATIA",PINK KIDS
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2796447463
-#EXTINF:-1 tvg-id="PINK KONCERT.hr" tvg-name="PINK KONCERT" group-title="BALKAN",PINK KONCERT
+#EXTINF:-1 tvg-id="PINK KIDS.hr" tvg-name="PINK KIDS" group-title="CROATIA",PINK KIDS
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3963699480
+#EXTINF:-1 tvg-id="PINK KONCERT.hr" tvg-name="PINK KONCERT" group-title="CROATIA",PINK KONCERT
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3573600116
-#EXTINF:-1 tvg-id="PINK KUVAR.hr" tvg-name="PINK KUVAR" group-title="BALKAN",PINK KUVAR
+#EXTINF:-1 tvg-id="PINK KUVAR.hr" tvg-name="PINK KUVAR" group-title="CROATIA",PINK KUVAR
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2481382455
-#EXTINF:-1 tvg-id="PINK LOL.hr" tvg-name="PINK LOL" group-title="BALKAN",PINK LOL
+#EXTINF:-1 tvg-id="PINK LOL.hr" tvg-name="PINK LOL" group-title="CROATIA",PINK LOL
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1318827435
-#EXTINF:-1 tvg-id="PINK M.hr" tvg-name="PINK M" group-title="BALKAN",PINK M
+#EXTINF:-1 tvg-id="PINK M.hr" tvg-name="PINK M" group-title="CROATIA",PINK M
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2407994631
-#EXTINF:-1 tvg-id="PINK MOVIES.hr" tvg-name="PINK MOVIES" group-title="BALKAN",PINK MOVIES
+#EXTINF:-1 tvg-id="PINK MOVIES.hr" tvg-name="PINK MOVIES" group-title="CROATIA",PINK MOVIES
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3434111784
-#EXTINF:-1 tvg-id="PINK MUSIC 1.hr" tvg-name="PINK MUSIC 1" group-title="BALKAN",PINK MUSIC 1
+#EXTINF:-1 tvg-id="PINK MUSIC 1.hr" tvg-name="PINK MUSIC 1" group-title="CROATIA",PINK MUSIC 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F946661176
-#EXTINF:-1 tvg-id="PINK MUSIC 2.hr" tvg-name="PINK MUSIC 2" group-title="BALKAN",PINK MUSIC 2
+#EXTINF:-1 tvg-id="PINK MUSIC 2.hr" tvg-name="PINK MUSIC 2" group-title="CROATIA",PINK MUSIC 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2144116200
-#EXTINF:-1 tvg-id="PINK N ROLL.hr" tvg-name="PINK N ROLL" group-title="BALKAN",PINK N ROLL
+#EXTINF:-1 tvg-id="PINK N ROLL.hr" tvg-name="PINK N ROLL" group-title="CROATIA",PINK N ROLL
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3278309033
-#EXTINF:-1 tvg-id="PINK PEDIA.hr" tvg-name="PINK PEDIA" group-title="BALKAN",PINK PEDIA
+#EXTINF:-1 tvg-id="PINK PEDIA.hr" tvg-name="PINK PEDIA" group-title="CROATIA",PINK PEDIA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2231709942
-#EXTINF:-1 tvg-id="PINK PLUS.hr" tvg-name="PINK PLUS" group-title="BALKAN",PINK PLUS
+#EXTINF:-1 tvg-id="PINK PLUS.hr" tvg-name="PINK PLUS" group-title="CROATIA",PINK PLUS
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F500020483
-#EXTINF:-1 tvg-id="PINK PLUS TV.hr" tvg-name="PINK PLUS TV" group-title="BALKAN",PINK PLUS TV
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2497251648
-#EXTINF:-1 tvg-id="PINK PREMIUM.hr" tvg-name="PINK PREMIUM" group-title="BALKAN",PINK PREMIUM
+#EXTINF:-1 tvg-id="PINK PREMIUM.hr" tvg-name="PINK PREMIUM" group-title="CROATIA",PINK PREMIUM
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F671059582
-#EXTINF:-1 tvg-id="PINK REALITY.hr" tvg-name="PINK REALITY" group-title="BALKAN",PINK REALITY
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1973100123
-#EXTINF:-1 tvg-id="PINK REALITY.hr" tvg-name="PINK REALITY" group-title="BALKAN",PINK REALITY
+#EXTINF:-1 tvg-id="PINK REALITY.hr" tvg-name="PINK REALITY" group-title="CROATIA",PINK REALITY
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4167644502
-#EXTINF:-1 tvg-id="PINK ROMANCE.hr" tvg-name="PINK ROMANCE" group-title="BALKAN",PINK ROMANCE
+#EXTINF:-1 tvg-id="PINK REALITY.hr" tvg-name="PINK REALITY" group-title="CROATIA",PINK REALITY
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1973100123
+#EXTINF:-1 tvg-id="PINK ROMANCE.hr" tvg-name="PINK ROMANCE" group-title="CROATIA",PINK ROMANCE
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3961402740
-#EXTINF:-1 tvg-id="PINK ROMANCE.hr" tvg-name="PINK ROMANCE" group-title="BALKAN",PINK ROMANCE
+#EXTINF:-1 tvg-id="PINK ROMANCE.hr" tvg-name="PINK ROMANCE" group-title="CROATIA",PINK ROMANCE
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1642864249
-#EXTINF:-1 tvg-id="PINK SCI FI & FANTASY.hr" tvg-name="PINK SCI FI & FANTASY" group-title="BALKAN",PINK SCI FI & FANTASY
+#EXTINF:-1 tvg-id="PINK SCI FI & FANTASY.hr" tvg-name="PINK SCI FI & FANTASY" group-title="CROATIA",PINK SCI FI & FANTASY
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2309828666
-#EXTINF:-1 tvg-id="PINK SCI-FI & FANTASY.hr" tvg-name="PINK SCI-FI & FANTASY" group-title="BALKAN",PINK SCI-FI & FANTASY
+#EXTINF:-1 tvg-id="PINK SCI-FI & FANTASY.hr" tvg-name="PINK SCI-FI & FANTASY" group-title="CROATIA",PINK SCI-FI & FANTASY
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F559958860
-#EXTINF:-1 tvg-id="PINK SERIJE.hr" tvg-name="PINK SERIJE" group-title="BALKAN",PINK SERIJE
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3210378316
-#EXTINF:-1 tvg-id="PINK SERIJE.hr" tvg-name="PINK SERIJE" group-title="BALKAN",PINK SERIJE
+#EXTINF:-1 tvg-id="PINK SERIJE.hr" tvg-name="PINK SERIJE" group-title="CROATIA",PINK SERIJE
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4198860512
-#EXTINF:-1 tvg-id="PINK SHOW.hr" tvg-name="PINK SHOW" group-title="BALKAN",PINK SHOW
+#EXTINF:-1 tvg-id="PINK SHOW.hr" tvg-name="PINK SHOW" group-title="CROATIA",PINK SHOW
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F817893838
-#EXTINF:-1 tvg-id="PINK STYLE.hr" tvg-name="PINK STYLE" group-title="BALKAN",PINK STYLE
+#EXTINF:-1 tvg-id="PINK SOAP.hr" tvg-name="PINK SOAP" group-title="CROATIA",PINK SOAP
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2102235680
+#EXTINF:-1 tvg-id="PINK STYLE.hr" tvg-name="PINK STYLE" group-title="CROATIA",PINK STYLE
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3493997669
-#EXTINF:-1 tvg-id="PINK SUPER KIDS.hr" tvg-name="PINK SUPER KIDS" group-title="BALKAN",PINK SUPER KIDS
+#EXTINF:-1 tvg-id="PINK SUPER KIDS.hr" tvg-name="PINK SUPER KIDS" group-title="CROATIA",PINK SUPER KIDS
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F469885336
-#EXTINF:-1 tvg-id="PINK SUPER KIDS.hr" tvg-name="PINK SUPER KIDS" group-title="BALKAN",PINK SUPER KIDS
+#EXTINF:-1 tvg-id="PINK SUPER KIDS.hr" tvg-name="PINK SUPER KIDS" group-title="CROATIA",PINK SUPER KIDS
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3892334137
-#EXTINF:-1 tvg-id="PINK THRILLER.hr" tvg-name="PINK THRILLER" group-title="BALKAN",PINK THRILLER
+#EXTINF:-1 tvg-id="PINK THRILLER.hr" tvg-name="PINK THRILLER" group-title="CROATIA",PINK THRILLER
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1901360651
-#EXTINF:-1 tvg-id="PINK THRILLER.hr" tvg-name="PINK THRILLER" group-title="BALKAN",PINK THRILLER
+#EXTINF:-1 tvg-id="PINK THRILLER.hr" tvg-name="PINK THRILLER" group-title="CROATIA",PINK THRILLER
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1572807593
-#EXTINF:-1 tvg-id="PINK WESTERN.hr" tvg-name="PINK WESTERN" group-title="BALKAN",PINK WESTERN
+#EXTINF:-1 tvg-id="PINK WESTERN.hr" tvg-name="PINK WESTERN" group-title="CROATIA",PINK WESTERN
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1735334790
-#EXTINF:-1 tvg-id="PINK WORLD CINEMA.hr" tvg-name="PINK WORLD CINEMA" group-title="BALKAN",PINK WORLD CINEMA
+#EXTINF:-1 tvg-id="PINK WORLD CINEMA.hr" tvg-name="PINK WORLD CINEMA" group-title="CROATIA",PINK WORLD CINEMA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3844486588
-#EXTINF:-1 tvg-id="PINK ZABAVA.hr" tvg-name="PINK ZABAVA" group-title="BALKAN",PINK ZABAVA
+#EXTINF:-1 tvg-id="PINK ZABAVA.hr" tvg-name="PINK ZABAVA" group-title="CROATIA",PINK ZABAVA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2507990858
-#EXTINF:-1 tvg-id="POSAVINA TV.hr" tvg-name="POSAVINA TV" group-title="BALKAN",POSAVINA TV
+#EXTINF:-1 tvg-id="POSAVINA TV.hr" tvg-name="POSAVINA TV" group-title="CROATIA",POSAVINA TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F139247412
-#EXTINF:-1 tvg-id="PRVA KICK.hr" tvg-name="PRVA KICK" group-title="BALKAN",PRVA KICK
+#EXTINF:-1 tvg-id="PRVA KICK.hr" tvg-name="PRVA KICK" group-title="CROATIA",PRVA KICK
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3746124118
-#EXTINF:-1 tvg-id="PRVA MAX.hr" tvg-name="PRVA MAX" group-title="BALKAN",PRVA MAX
+#EXTINF:-1 tvg-id="PRVA MAX.hr" tvg-name="PRVA MAX" group-title="CROATIA",PRVA MAX
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1795614240
-#EXTINF:-1 tvg-id="PRVA PLUS.hr" tvg-name="PRVA PLUS" group-title="BALKAN",PRVA PLUS
+#EXTINF:-1 tvg-id="PRVA PLUS.hr" tvg-name="PRVA PLUS" group-title="CROATIA",PRVA PLUS
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F700411465
-#EXTINF:-1 tvg-id="PRVA TV.hr" tvg-name="PRVA TV" group-title="BALKAN",PRVA TV
+#EXTINF:-1 tvg-id="PRVA TV.hr" tvg-name="PRVA TV" group-title="CROATIA",PRVA TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F50943656
-#EXTINF:-1 tvg-id="PRVA WORLD TV.hr" tvg-name="PRVA WORLD TV" group-title="BALKAN",PRVA WORLD TV
+#EXTINF:-1 tvg-id="PRVA WORLD TV.hr" tvg-name="PRVA WORLD TV" group-title="CROATIA",PRVA WORLD TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F240416575
-#EXTINF:-1 tvg-id="RED TV.hr" tvg-name="RED TV" group-title="BALKAN",RED TV
+#EXTINF:-1 tvg-id="RED TV.hr" tvg-name="RED TV" group-title="CROATIA",RED TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4071939005
-#EXTINF:-1 tvg-id="RTCG 1.hr" tvg-name="RTCG 1" group-title="BALKAN",RTCG 1
+#EXTINF:-1 tvg-id="RTCG 1.hr" tvg-name="RTCG 1" group-title="CROATIA",RTCG 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3061453431
-#EXTINF:-1 tvg-id="RTCG 2.hr" tvg-name="RTCG 2" group-title="BALKAN",RTCG 2
+#EXTINF:-1 tvg-id="RTCG 2.hr" tvg-name="RTCG 2" group-title="CROATIA",RTCG 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4057622695
-#EXTINF:-1 tvg-id="RTCG SAT.hr" tvg-name="RTCG SAT" group-title="BALKAN",RTCG SAT
+#EXTINF:-1 tvg-id="RTCG SAT.hr" tvg-name="RTCG SAT" group-title="CROATIA",RTCG SAT
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F788826952
-#EXTINF:-1 tvg-id="RTL.hr" tvg-name="RTL" group-title="BALKAN",RTL
+#EXTINF:-1 tvg-id="RTL.hr" tvg-name="RTL" group-title="CROATIA",RTL
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3238173013
-#EXTINF:-1 tvg-id="RTL 2.hr" tvg-name="RTL 2" group-title="BALKAN",RTL 2
+#EXTINF:-1 tvg-id="RTL 2.hr" tvg-name="RTL 2" group-title="CROATIA",RTL 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F992994150
-#EXTINF:-1 tvg-id="RTL CRIME.hr" tvg-name="RTL CRIME" group-title="BALKAN",RTL CRIME
+#EXTINF:-1 tvg-id="RTL CRIME.hr" tvg-name="RTL CRIME" group-title="CROATIA",RTL CRIME
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2708798092
-#EXTINF:-1 tvg-id="RTL KOCKICA.hr" tvg-name="RTL KOCKICA" group-title="BALKAN",RTL KOCKICA
+#EXTINF:-1 tvg-id="RTL KOCKICA.hr" tvg-name="RTL KOCKICA" group-title="CROATIA",RTL KOCKICA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1930307647
-#EXTINF:-1 tvg-id="RTL LIVING.hr" tvg-name="RTL LIVING" group-title="BALKAN",RTL LIVING
+#EXTINF:-1 tvg-id="RTL LIVING.hr" tvg-name="RTL LIVING" group-title="CROATIA",RTL LIVING
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3171935302
-#EXTINF:-1 tvg-id="RTL PASSION.hr" tvg-name="RTL PASSION" group-title="BALKAN",RTL PASSION
+#EXTINF:-1 tvg-id="RTL PASSION.hr" tvg-name="RTL PASSION" group-title="CROATIA",RTL PASSION
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F370959430
-#EXTINF:-1 tvg-id="RTRS.hr" tvg-name="RTRS" group-title="BALKAN",RTRS
+#EXTINF:-1 tvg-id="RTRS.hr" tvg-name="RTRS" group-title="CROATIA",RTRS
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F173136522
-#EXTINF:-1 tvg-id="RTS 1.hr" tvg-name="RTS 1" group-title="BALKAN",RTS 1
+#EXTINF:-1 tvg-id="RTS 1.hr" tvg-name="RTS 1" group-title="CROATIA",RTS 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3977868689
-#EXTINF:-1 tvg-id="RTS 2.hr" tvg-name="RTS 2" group-title="BALKAN",RTS 2
+#EXTINF:-1 tvg-id="RTS 2.hr" tvg-name="RTS 2" group-title="CROATIA",RTS 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2864254785
-#EXTINF:-1 tvg-id="RTS 3.hr" tvg-name="RTS 3" group-title="BALKAN",RTS 3
+#EXTINF:-1 tvg-id="RTS 3.hr" tvg-name="RTS 3" group-title="CROATIA",RTS 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2547590897
-#EXTINF:-1 tvg-id="RTS DRAMA.hr" tvg-name="RTS DRAMA" group-title="BALKAN",RTS DRAMA
+#EXTINF:-1 tvg-id="RTS DRAMA.hr" tvg-name="RTS DRAMA" group-title="CROATIA",RTS DRAMA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1047810031
-#EXTINF:-1 tvg-id="RTS SVET.hr" tvg-name="RTS SVET" group-title="BALKAN",RTS SVET
+#EXTINF:-1 tvg-id="RTS SVET.hr" tvg-name="RTS SVET" group-title="CROATIA",RTS SVET
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3688766735
-#EXTINF:-1 tvg-id="RTS TREZOR.hr" tvg-name="RTS TREZOR" group-title="BALKAN",RTS TREZOR
+#EXTINF:-1 tvg-id="RTS TREZOR.hr" tvg-name="RTS TREZOR" group-title="CROATIA",RTS TREZOR
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F506589367
-#EXTINF:-1 tvg-id="RTS ZIVOT.hr" tvg-name="RTS ZIVOT" group-title="BALKAN",RTS ZIVOT
+#EXTINF:-1 tvg-id="RTS ZIVOT.hr" tvg-name="RTS ZIVOT" group-title="CROATIA",RTS ZIVOT
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1008132296
-#EXTINF:-1 tvg-id="RTV 1.hr" tvg-name="RTV 1" group-title="BALKAN",RTV 1
+#EXTINF:-1 tvg-id="RTV 1.hr" tvg-name="RTV 1" group-title="CROATIA",RTV 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3206634038
-#EXTINF:-1 tvg-id="SANDZAK TV.hr" tvg-name="SANDZAK TV" group-title="BALKAN",SANDZAK TV
+#EXTINF:-1 tvg-id="SANDZAK TV.hr" tvg-name="SANDZAK TV" group-title="CROATIA",SANDZAK TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F304843368
-#EXTINF:-1 tvg-id="SCIFI.hr" tvg-name="SCIFI" group-title="BALKAN",SCIFI
+#EXTINF:-1 tvg-id="SCIFI.hr" tvg-name="SCIFI" group-title="CROATIA",SCIFI
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1488837929
-#EXTINF:-1 tvg-id="SCIFI.hr" tvg-name="SCIFI" group-title="BALKAN",SCIFI
+#EXTINF:-1 tvg-id="SCIFI.hr" tvg-name="SCIFI" group-title="CROATIA",SCIFI
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2981047212
-#EXTINF:-1 tvg-id="SEVDAH TV.hr" tvg-name="SEVDAH TV" group-title="BALKAN",SEVDAH TV
+#EXTINF:-1 tvg-id="SEVDAH TV.hr" tvg-name="SEVDAH TV" group-title="CROATIA",SEVDAH TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2704279693
-#EXTINF:-1 tvg-id="SOBRANISKI KANAL.hr" tvg-name="SOBRANISKI KANAL" group-title="BALKAN",SOBRANISKI KANAL
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4026229012
-#EXTINF:-1 tvg-id="SOS KANAL.hr" tvg-name="SOS KANAL" group-title="BALKAN",SOS KANAL
+#EXTINF:-1 tvg-id="SOS KANAL.hr" tvg-name="SOS KANAL" group-title="CROATIA",SOS KANAL
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3405730466
-#EXTINF:-1 tvg-id="SPORT KLUB 1.hr" tvg-name="SPORT KLUB 1" group-title="BALKAN",SPORT KLUB 1
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4133020721
-#EXTINF:-1 tvg-id="SPORT KLUB 1.hr" tvg-name="SPORT KLUB 1" group-title="BALKAN",SPORT KLUB 1
+#EXTINF:-1 tvg-id="SPORT KLUB 1.hr" tvg-name="SPORT KLUB 1" group-title="CROATIA",SPORT KLUB 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2074791740
-#EXTINF:-1 tvg-id="SPORT KLUB 2.hr" tvg-name="SPORT KLUB 2" group-title="BALKAN",SPORT KLUB 2
+#EXTINF:-1 tvg-id="SPORT KLUB 1.hr" tvg-name="SPORT KLUB 1" group-title="CROATIA",SPORT KLUB 1
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4133020721
+#EXTINF:-1 tvg-id="SPORT KLUB 2.hr" tvg-name="SPORT KLUB 2" group-title="CROATIA",SPORT KLUB 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2985860833
-#EXTINF:-1 tvg-id="SPORT KLUB 2 [LIVE DURING EVENTS ONLY].hr" tvg-name="SPORT KLUB 2 [LIVE DURING EVENTS ONLY]" group-title="BALKAN",SPORT KLUB 2 [LIVE DURING EVENTS ONLY]
+#EXTINF:-1 tvg-id="SPORT KLUB 2 [LIVE DURING EVENTS ONLY].hr" tvg-name="SPORT KLUB 2 [LIVE DURING EVENTS ONLY]" group-title="CROATIA",SPORT KLUB 2 [LIVE DURING EVENTS ONLY]
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2936483261
-#EXTINF:-1 tvg-id="SPORT KLUB 3.hr" tvg-name="SPORT KLUB 3" group-title="BALKAN",SPORT KLUB 3
+#EXTINF:-1 tvg-id="SPORT KLUB 3.hr" tvg-name="SPORT KLUB 3" group-title="CROATIA",SPORT KLUB 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F23764060
-#EXTINF:-1 tvg-id="SPORT KLUB 3.hr" tvg-name="SPORT KLUB 3" group-title="BALKAN",SPORT KLUB 3
+#EXTINF:-1 tvg-id="SPORT KLUB 3.hr" tvg-name="SPORT KLUB 3" group-title="CROATIA",SPORT KLUB 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2358818641
-#EXTINF:-1 tvg-id="SPORT KLUB 4.hr" tvg-name="SPORT KLUB 4" group-title="BALKAN",SPORT KLUB 4
+#EXTINF:-1 tvg-id="SPORT KLUB 4.hr" tvg-name="SPORT KLUB 4" group-title="CROATIA",SPORT KLUB 4
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1052273473
-#EXTINF:-1 tvg-id="SPORT KLUB GOLF.hr" tvg-name="SPORT KLUB GOLF" group-title="BALKAN",SPORT KLUB GOLF
+#EXTINF:-1 tvg-id="SPORT KLUB GOLF.hr" tvg-name="SPORT KLUB GOLF" group-title="CROATIA",SPORT KLUB GOLF
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1906574408
-#EXTINF:-1 tvg-id="SPORT TV 1.hr" tvg-name="SPORT TV 1" group-title="BALKAN",SPORT TV 1
+#EXTINF:-1 tvg-id="SPORT TV 1.hr" tvg-name="SPORT TV 1" group-title="CROATIA",SPORT TV 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1645162648
-#EXTINF:-1 tvg-id="SPORTSKA TV.hr" tvg-name="SPORTSKA TV" group-title="BALKAN",SPORTSKA TV
+#EXTINF:-1 tvg-id="SPORTSKA TV.hr" tvg-name="SPORTSKA TV" group-title="CROATIA",SPORTSKA TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1583059029
-#EXTINF:-1 tvg-id="STUDIO B.hr" tvg-name="STUDIO B" group-title="BALKAN",STUDIO B
+#EXTINF:-1 tvg-id="STUDIO B.hr" tvg-name="STUDIO B" group-title="CROATIA",STUDIO B
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3830380986
-#EXTINF:-1 tvg-id="SUPER STAR TV HD.hr" tvg-name="SUPER STAR TV HD" group-title="BALKAN",SUPER STAR TV HD
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1773133498
-#EXTINF:-1 tvg-id="TK TUZLA.hr" tvg-name="TK TUZLA" group-title="BALKAN",TK TUZLA
+#EXTINF:-1 tvg-id="TK TUZLA.hr" tvg-name="TK TUZLA" group-title="CROATIA",TK TUZLA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F924585577
-#EXTINF:-1 tvg-id="TK TUZLA BH.hr" tvg-name="TK TUZLA BH" group-title="BALKAN",TK TUZLA BH
+#EXTINF:-1 tvg-id="TK TUZLA BH.hr" tvg-name="TK TUZLA BH" group-title="CROATIA",TK TUZLA BH
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2043372515
-#EXTINF:-1 tvg-id="TLC.hr" tvg-name="TLC" group-title="BALKAN",TLC
+#EXTINF:-1 tvg-id="TLC.hr" tvg-name="TLC" group-title="CROATIA",TLC
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3473390408
-#EXTINF:-1 tvg-id="TLC.hr" tvg-name="TLC" group-title="BALKAN",TLC
+#EXTINF:-1 tvg-id="TLC.hr" tvg-name="TLC" group-title="CROATIA",TLC
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2070451084
-#EXTINF:-1 tvg-id="TNT KIDS.hr" tvg-name="TNT KIDS" group-title="BALKAN",TNT KIDS
+#EXTINF:-1 tvg-id="TNT KIDS.hr" tvg-name="TNT KIDS" group-title="CROATIA",TNT KIDS
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3721590485
-#EXTINF:-1 tvg-id="TOM AND JERRY.hr" tvg-name="TOM AND JERRY" group-title="BALKAN",TOM AND JERRY
+#EXTINF:-1 tvg-id="TOM AND JERRY.hr" tvg-name="TOM AND JERRY" group-title="CROATIA",TOM AND JERRY
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F443724116
-#EXTINF:-1 tvg-id="TRAVEL CHANNEL.hr" tvg-name="TRAVEL CHANNEL" group-title="BALKAN",TRAVEL CHANNEL
+#EXTINF:-1 tvg-id="TRAVEL CHANNEL.hr" tvg-name="TRAVEL CHANNEL" group-title="CROATIA",TRAVEL CHANNEL
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F494867044
-#EXTINF:-1 tvg-id="TV 1.hr" tvg-name="TV 1" group-title="BALKAN",TV 1
+#EXTINF:-1 tvg-id="TV 1.hr" tvg-name="TV 1" group-title="CROATIA",TV 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4273556163
-#EXTINF:-1 tvg-id="TV 5.hr" tvg-name="TV 5" group-title="BALKAN",TV 5
+#EXTINF:-1 tvg-id="TV 5.hr" tvg-name="TV 5" group-title="CROATIA",TV 5
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F188345347
-#EXTINF:-1 tvg-id="TV GLAS DRINE.hr" tvg-name="TV GLAS DRINE" group-title="BALKAN",TV GLAS DRINE
+#EXTINF:-1 tvg-id="TV GLAS DRINE.hr" tvg-name="TV GLAS DRINE" group-title="CROATIA",TV GLAS DRINE
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3457822370
-#EXTINF:-1 tvg-id="TV NASHA.hr" tvg-name="TV NASHA" group-title="BALKAN",TV NASHA
+#EXTINF:-1 tvg-id="TV NASHA.hr" tvg-name="TV NASHA" group-title="CROATIA",TV NASHA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2640869214
-#EXTINF:-1 tvg-id="TV NOVI PAZAR.hr" tvg-name="TV NOVI PAZAR" group-title="BALKAN",TV NOVI PAZAR
+#EXTINF:-1 tvg-id="TV NOVI PAZAR.hr" tvg-name="TV NOVI PAZAR" group-title="CROATIA",TV NOVI PAZAR
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2682748849
-#EXTINF:-1 tvg-id="TV SEHARA.hr" tvg-name="TV SEHARA" group-title="BALKAN",TV SEHARA
+#EXTINF:-1 tvg-id="TV SEHARA.hr" tvg-name="TV SEHARA" group-title="CROATIA",TV SEHARA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F9735466
-#EXTINF:-1 tvg-id="TV SEVDAH.hr" tvg-name="TV SEVDAH" group-title="BALKAN",TV SEVDAH
+#EXTINF:-1 tvg-id="TV SEVDAH.hr" tvg-name="TV SEVDAH" group-title="CROATIA",TV SEVDAH
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3016725456
-#EXTINF:-1 tvg-id="TV SLON.hr" tvg-name="TV SLON" group-title="BALKAN",TV SLON
+#EXTINF:-1 tvg-id="TV SLON.hr" tvg-name="TV SLON" group-title="CROATIA",TV SLON
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1921712595
-#EXTINF:-1 tvg-id="TV VIJESTI CG.hr" tvg-name="TV VIJESTI CG" group-title="BALKAN",TV VIJESTI CG
+#EXTINF:-1 tvg-id="TV VIJESTI CG.hr" tvg-name="TV VIJESTI CG" group-title="CROATIA",TV VIJESTI CG
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1464267314
-#EXTINF:-1 tvg-id="TV1000.hr" tvg-name="TV1000" group-title="BALKAN",TV1000
+#EXTINF:-1 tvg-id="TV1000.hr" tvg-name="TV1000" group-title="CROATIA",TV1000
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2742200248
-#EXTINF:-1 tvg-id="TVSA SARAJEVO.hr" tvg-name="TVSA SARAJEVO" group-title="BALKAN",TVSA SARAJEVO
+#EXTINF:-1 tvg-id="TVSA SARAJEVO.hr" tvg-name="TVSA SARAJEVO" group-title="CROATIA",TVSA SARAJEVO
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3605622874
-#EXTINF:-1 tvg-id="VALENTINO MUSIC.hr" tvg-name="VALENTINO MUSIC" group-title="BALKAN",VALENTINO MUSIC
+#EXTINF:-1 tvg-id="VALENTINO MUSIC.hr" tvg-name="VALENTINO MUSIC" group-title="CROATIA",VALENTINO MUSIC
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2834889577
-#EXTINF:-1 tvg-id="VAVOOM.hr" tvg-name="VAVOOM" group-title="BALKAN",VAVOOM
+#EXTINF:-1 tvg-id="VAVOOM.hr" tvg-name="VAVOOM" group-title="CROATIA",VAVOOM
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1411303991
-#EXTINF:-1 tvg-id="VIASAT EXPLORE.hr" tvg-name="VIASAT EXPLORE" group-title="BALKAN",VIASAT EXPLORE
+#EXTINF:-1 tvg-id="VIASAT EXPLORE.hr" tvg-name="VIASAT EXPLORE" group-title="CROATIA",VIASAT EXPLORE
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4251906469
-#EXTINF:-1 tvg-id="VIASAT EXPLORE.hr" tvg-name="VIASAT EXPLORE" group-title="BALKAN",VIASAT EXPLORE
+#EXTINF:-1 tvg-id="VIASAT EXPLORE.hr" tvg-name="VIASAT EXPLORE" group-title="CROATIA",VIASAT EXPLORE
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2538406656
-#EXTINF:-1 tvg-id="VIASAT HISTORY.hr" tvg-name="VIASAT HISTORY" group-title="BALKAN",VIASAT HISTORY
+#EXTINF:-1 tvg-id="VIASAT HISTORY.hr" tvg-name="VIASAT HISTORY" group-title="CROATIA",VIASAT HISTORY
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2809579529
-#EXTINF:-1 tvg-id="VIASAT HISTORY.hr" tvg-name="VIASAT HISTORY" group-title="BALKAN",VIASAT HISTORY
+#EXTINF:-1 tvg-id="VIASAT HISTORY.hr" tvg-name="VIASAT HISTORY" group-title="CROATIA",VIASAT HISTORY
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3444914860
-#EXTINF:-1 tvg-id="VIASAT NATURE.hr" tvg-name="VIASAT NATURE" group-title="BALKAN",VIASAT NATURE
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4180679982
-#EXTINF:-1 tvg-id="VIASAT NATURE.hr" tvg-name="VIASAT NATURE" group-title="BALKAN",VIASAT NATURE
+#EXTINF:-1 tvg-id="VIASAT NATURE.hr" tvg-name="VIASAT NATURE" group-title="CROATIA",VIASAT NATURE
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3587917964
-#EXTINF:-1 tvg-id="X-TOXIC.hr" tvg-name="X-TOXIC" group-title="BALKAN",X-TOXIC
+#EXTINF:-1 tvg-id="VIASAT NATURE.hr" tvg-name="VIASAT NATURE" group-title="CROATIA",VIASAT NATURE
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4180679982
+#EXTINF:-1 tvg-id="X-TOXIC.hr" tvg-name="X-TOXIC" group-title="CROATIA",X-TOXIC
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1295762615
-#EXTINF:-1 tvg-id="ZADRUGA 1.hr" tvg-name="ZADRUGA 1" group-title="BALKAN",ZADRUGA 1
+#EXTINF:-1 tvg-id="ZADRUGA 1.hr" tvg-name="ZADRUGA 1" group-title="CROATIA",ZADRUGA 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1206196149
-#EXTINF:-1 tvg-id="ZADRUGA 2.hr" tvg-name="ZADRUGA 2" group-title="BALKAN",ZADRUGA 2
+#EXTINF:-1 tvg-id="ZADRUGA 2.hr" tvg-name="ZADRUGA 2" group-title="CROATIA",ZADRUGA 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4549989
-#EXTINF:-1 tvg-id="ZADRUGA 3.hr" tvg-name="ZADRUGA 3" group-title="BALKAN",ZADRUGA 3
+#EXTINF:-1 tvg-id="ZADRUGA 3.hr" tvg-name="ZADRUGA 3" group-title="CROATIA",ZADRUGA 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1025852629
-#EXTINF:-1 tvg-id="ZADRUGA 4.hr" tvg-name="ZADRUGA 4" group-title="BALKAN",ZADRUGA 4
+#EXTINF:-1 tvg-id="ZADRUGA 4.hr" tvg-name="ZADRUGA 4" group-title="CROATIA",ZADRUGA 4
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2399508677
