@@ -61,6 +61,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F115056047
 #EXTINF:-1 tvg-id="CRO MAX SELECT 3.hr" tvg-name="CRO MAX SELECT 3" group-title="CROATIA",CRO MAX SELECT 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2043497956
+#EXTINF:-1 tvg-id="CRO MAX SELECT 5.hr" tvg-name="CRO MAX SELECT 5" group-title="CROATIA",CRO MAX SELECT 5
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4136482884
 #EXTINF:-1 tvg-id="DA VINCI.hr" tvg-name="DA VINCI" group-title="CROATIA",DA VINCI
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F73167267
 #EXTINF:-1 tvg-id="DALMACIJA.hr" tvg-name="DALMACIJA" group-title="CROATIA",DALMACIJA
@@ -79,8 +81,6 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F669981290
 #EXTINF:-1 tvg-id="FOX LIFE.hr" tvg-name="FOX LIFE" group-title="CROATIA",FOX LIFE
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3293378385
-#EXTINF:-1 tvg-id="FOX MOVIES.hr" tvg-name="FOX MOVIES" group-title="CROATIA",FOX MOVIES
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2403774632
 #EXTINF:-1 tvg-id="HAJDUK TV.hr" tvg-name="HAJDUK TV" group-title="CROATIA",HAJDUK TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3140991496
 #EXTINF:-1 tvg-id="HBO.hr" tvg-name="HBO" group-title="CROATIA",HBO
@@ -171,8 +171,6 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1164533478
 #EXTINF:-1 tvg-id="PLAVA VINKOVAČKA.hr" tvg-name="PLAVA VINKOVAČKA" group-title="CROATIA",PLAVA VINKOVAČKA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4087602151
-#EXTINF:-1 tvg-id="POLJOPRIVREDNA TV.hr" tvg-name="POLJOPRIVREDNA TV" group-title="CROATIA",POLJOPRIVREDNA TV
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2536349902
 #EXTINF:-1 tvg-id="POSAVINA TV.hr" tvg-name="POSAVINA TV" group-title="CROATIA",POSAVINA TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2465196152
 #EXTINF:-1 tvg-id="RTL.hr" tvg-name="RTL" group-title="CROATIA",RTL
@@ -217,8 +215,6 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F294869207
 #EXTINF:-1 tvg-id="SPORT KLUB 9.hr" tvg-name="SPORT KLUB 9" group-title="CROATIA",SPORT KLUB 9
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F754151783
-#EXTINF:-1 tvg-id="SPORT KLUB FIGHT.hr" tvg-name="SPORT KLUB FIGHT" group-title="CROATIA",SPORT KLUB FIGHT
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F791133812
 #EXTINF:-1 tvg-id="SPORTSKA.hr" tvg-name="SPORTSKA" group-title="CROATIA",SPORTSKA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1395683442
 #EXTINF:-1 tvg-id="TLC.hr" tvg-name="TLC" group-title="CROATIA",TLC
