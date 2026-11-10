@@ -1,33 +1,37 @@
-name: Update Vavoo Croatia Playlist
+name: Auto-Update M3U Lists
 
 on:
   schedule:
-    - cron: '0 */6 * * *'   # svakih 6 sati
-  workflow_dispatch:        # ručno pokretanje preko GitHub UI
+    - cron: '0 0 * * *' # Svaki dan u ponoć
+  workflow_dispatch: # Ručno pokretanje
+
+# OVO JE KLJUČNO: Dozvola da Action menja fajlove u repozitorijumu
+permissions:
+  contents: write
 
 jobs:
   update:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Checkout repository
+      - name: Preuzmi kod
         uses: actions/checkout@v4
 
-      - name: Setup Python
+      - name: Postavi Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-      - name: Install dependencies
+      - name: Instaliraj biblioteke
         run: pip install requests
 
-      - name: Run fetch script
-        run: python fetch_croatia.py
+      - name: Pokreni generator
+        run: python fetch_croatia.py  # <-- Proveri da li se tvoj fajl zove tačno ovako
 
-      - name: Commit and push if changed
+      - name: Sačuvaj nove liste na GitHub
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add vavoo_croatia.m3u
-          git diff --staged --quiet || git commit -m "Update Vavoo Croatia playlist [skip ci]"
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add *.m3u
+          git commit -m "Automatsko ažuriranje M3U lista" || exit 0
           git push
