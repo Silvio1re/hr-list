@@ -1,6 +1,6 @@
 /**
- * Cloudflare Worker v3.0 - Geil + Vavoo
- * Ključno: geil.to koristi region=AT, language=de, mobilni UA, X-Requested-With
+ * Cloudflare Worker v4.0 - Geil + Vavoo + Oha
+ * Dodata podrška za oha.to (GET /live/resolve) uz IP spoofing.
  */
 
 const CORS_HEADERS = {
@@ -34,6 +34,41 @@ class ExtractorError extends Error {
   constructor(m) { super(m); this.name = 'ExtractorError'; }
 }
 
+// --- OHA.TO RESOLVER ---
+async function resolveOhaPlayUrl(playUrl, clientIp) {
+  const resolveUrl = `https://oha.to/live/resolve?region=US&language=en&url=${encodeURIComponent(playUrl)}`;
+  const headers = {
+    'User-Agent': 'MediaHubMX/2',
+    'Accept': '*/*'
+  };
+  
+  // Trik: Prosleđujemo IP klijenta serveru
+  if (clientIp) {
+    headers['X-Forwarded-For'] = clientIp;
+    headers['CF-Connecting-IP'] = clientIp;
+    headers['True-Client-IP'] = clientIp;
+  }
+
+  try {
+    const resp = await fetch(resolveUrl, { headers });
+    if (!resp.ok) {
+      console.warn(`[Oha] Resolve HTTP ${resp.status}`);
+      return null;
+    }
+    const data = await resp.json();
+    const streamUrl = data.url;
+    if (streamUrl) {
+      console.log(`[Oha] Resolved for IP ${clientIp}: ${streamUrl.substring(0, 80)}`);
+      return streamUrl;
+    }
+    return null;
+  } catch (e) {
+    console.warn(`[Oha] Exception: ${e.message}`);
+    return null;
+  }
+}
+
+// --- GEIL RESOLVER ---
 async function resolveGeilPlayUrl(playUrl) {
   const resolveUrl = `https://geil.to/live/resolve?region=${GEIL_REGION}&language=${GEIL_LANGUAGE}&url=${encodeURIComponent(playUrl)}`;
 
@@ -64,75 +99,7 @@ async function resolveGeilPlayUrl(playUrl) {
   }
 }
 
-async function debugFetch(urlParam) {
-  const url = decodeURIComponent(urlParam);
-  const results = { target_url: url, geil_headers: GEIL_HEADERS, steps: [] };
-  let streamUrl = null;
-
-  if (url.includes('/live/play/')) {
-    const resolveUrl = `https://geil.to/live/resolve?region=${GEIL_REGION}&language=${GEIL_LANGUAGE}&url=${encodeURIComponent(url)}`;
-    try {
-      const r = await fetch(resolveUrl, { headers: GEIL_HEADERS });
-      const body = await r.text();
-      results.steps.push({
-        step: 'kodi_style_AT',
-        url: resolveUrl,
-        status: r.status,
-        body_preview: body.substring(0, 500)
-      });
-      if (r.ok) {
-        try {
-          const data = JSON.parse(body);
-          streamUrl = data.url || (Array.isArray(data) ? data[0]?.url : null);
-          if (streamUrl) results.resolved_stream_url = streamUrl;
-        } catch {}
-      }
-    } catch (e) {
-      results.steps.push({ step: 'kodi_style_AT', error: e.message });
-    }
-
-    if (!streamUrl) {
-      const headers2 = { ...GEIL_HEADERS };
-      delete headers2['X-Requested-With'];
-      try {
-        const r = await fetch(resolveUrl, { headers: headers2 });
-        const body = await r.text();
-        results.steps.push({
-          step: 'no_X_Requested_With',
-          status: r.status,
-          body_preview: body.substring(0, 300)
-        });
-      } catch (e) {
-        results.steps.push({ step: 'no_X_Requested_With', error: e.message });
-      }
-    }
-
-    if (!streamUrl) {
-      try {
-        const r = await fetch(resolveUrl);
-        const body = await r.text();
-        results.steps.push({
-          step: 'no_headers',
-          status: r.status,
-          body_preview: body.substring(0, 300)
-        });
-      } catch (e) {
-        results.steps.push({ step: 'no_headers', error: e.message });
-      }
-    }
-  } else {
-    streamUrl = url;
-  }
-
-  if (streamUrl) {
-    results.summary = '✅ Resolve uspio! Worker će vratiti 302 redirect.';
-    results.location = streamUrl;
-  } else {
-    results.summary = '❌ Nijedna varijanta nije prošla.';
-  }
-  return results;
-}
-
+// --- HLS PROXY (za Vavoo i kao fallback) ---
 async function proxyHLS(streamUrl, request, workerOrigin) {
   const fetchHeaders = {
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
@@ -185,6 +152,7 @@ async function proxyHLS(streamUrl, request, workerOrigin) {
   return new Response(rewritten.join('\n'), { headers: { ...CORS_HEADERS, 'Content-Type': 'application/vnd.apple.mpegurl; charset=utf-8' } });
 }
 
+// --- VAVOO EXTRACTOR ---
 const PING_URLS = ["https://www.vavoo.tv/api/app/ping", "https://www.vypn.net/api/app/ping"];
 const VAVOO_BASES = ["https://vavoo.to", "https://kool.to"];
 
@@ -262,45 +230,7 @@ class VavooExtractor {
   }
 }
 
-async function handlePlaylistProxy(request) {
-  const url = new URL(request.url);
-  const p = url.searchParams.get('url');
-  if (!p) return new Response('Missing url', { status: 400, headers: CORS_HEADERS });
-  const urls = p.split(';').filter(x => x.trim());
-  let out = '';
-  for (const u of urls) {
-    try { const r = await fetch(u, { headers: { 'User-Agent': 'Mozilla/5.0' } }); if (r.ok) out += await r.text() + '\n'; } catch {}
-  }
-  const re = out.split('\n').map(line => {
-    const t = line.trim();
-    if (!t || t.startsWith('#')) return line;
-    return `${url.origin}/manifest.m3u8?url=${encodeURIComponent(t)}`;
-  }).join('\n');
-  return new Response(re.startsWith('#EXTM3U') ? re : '#EXTM3U\n' + re, { headers: { ...CORS_HEADERS, 'Content-Type': 'application/vnd.apple.mpegurl; charset=utf-8' } });
-}
-
-function handleInfoPage(request) {
-  const o = new URL(request.url).origin;
-  return new Response(`<!DOCTYPE html><html><body style="font-family:sans-serif;background:#0a0a0b;color:#fff;padding:2rem;max-width:900px;margin:auto">
-  <h1>Stream Extractor v3.0</h1>
-  <p><b>Geil play URL (302 redirect, AT regija):</b> <code>${o}/manifest.m3u8?url=https://geil.to/live/play/ID</code></p>
-  <p><b>Vavoo (proxy):</b> <code>${o}/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/ID</code></p>
-  <p><b>Debug:</b> <code>${o}/debug?url=&lt;URL&gt;</code></p>
-  <p><a href="${o}/status" style="color:#3b82f6">Status</a></p></body></html>`,
-  { headers: { ...CORS_HEADERS, 'Content-Type': 'text/html; charset=utf-8' } });
-}
-
-function handleStatus(request) {
-  return new Response(JSON.stringify({
-    status: "operational", version: "3.0", timestamp: new Date().toISOString(),
-    supported_services: {
-      geil_play_url: { mode: "resolve+302 (region=AT, language=de, X-Requested-With)", path: "/manifest.m3u8?url=https://geil.to/live/play/ID" },
-      vavoo: { mode: "proxy (s addonSig)" },
-      debug: { path: "/debug?url=<URL>" },
-    },
-  }, null, 2), { headers: { ...CORS_HEADERS, 'Content-Type': 'application/json' } });
-}
-
+// --- MAIN WORKER ---
 export default {
   async fetch(request) {
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS_HEADERS });
@@ -308,33 +238,36 @@ export default {
     const workerOrigin = url.origin;
 
     try {
-      if (url.pathname === '/' || url.pathname === '') return handleInfoPage(request);
-      if (url.pathname === '/status') return handleStatus(request);
-      if (url.pathname === '/playlist') return await handlePlaylistProxy(request);
-
-      if (url.pathname === '/debug') {
-        const u = url.searchParams.get('url');
-        if (!u) return new Response('Missing url', { status: 400, headers: CORS_HEADERS });
-        const r = await debugFetch(u);
-        return new Response(JSON.stringify(r, null, 2), { headers: { ...CORS_HEADERS, 'Content-Type': 'application/json' } });
+      if (url.pathname === '/' || url.pathname === '') {
+        return new Response("Worker v4.0 radi. Podržava Geil, Vavoo i Oha.", { headers: CORS_HEADERS });
       }
 
       if (url.pathname === '/manifest.m3u8') {
         const targetUrl = url.searchParams.get('url');
         if (!targetUrl) return new Response(JSON.stringify({ error: 'Missing url' }), { status: 400, headers: { ...CORS_HEADERS, 'Content-Type': 'application/json' } });
 
-        if (targetUrl.includes('/live/play/')) {
-          const streamUrl = await resolveGeilPlayUrl(targetUrl);
-          if (!streamUrl) return new Response(`Geil resolve failed for: ${targetUrl}`, { status: 502, headers: CORS_HEADERS });
-          console.log(`[Geil] 302 → ${streamUrl.substring(0, 100)}`);
+        // 1. OHA.TO (IP Spoofing + 302 Redirect)
+        if (targetUrl.includes('oha.to/live/play/')) {
+          const clientIp = getClientIP(request);
+          const streamUrl = await resolveOhaPlayUrl(targetUrl, clientIp);
+          if (!streamUrl) return new Response(`Oha resolve failed for: ${targetUrl}`, { status: 502, headers: CORS_HEADERS });
           return new Response(null, { status: 302, headers: { ...CORS_HEADERS, 'Location': streamUrl } });
         }
 
+        // 2. GEIL.TO (302 Redirect)
+        if (targetUrl.includes('geil.to/live/play/')) {
+          const streamUrl = await resolveGeilPlayUrl(targetUrl);
+          if (!streamUrl) return new Response(`Geil resolve failed for: ${targetUrl}`, { status: 502, headers: CORS_HEADERS });
+          return new Response(null, { status: 302, headers: { ...CORS_HEADERS, 'Location': streamUrl } });
+        }
+
+        // 3. VAVOO (Proxy)
         if ((targetUrl.includes('vavoo.to') || targetUrl.includes('kool.to')) && !targetUrl.split('?')[0].endsWith('.m3u8')) {
           const ex = new VavooExtractor();
           return await ex.handle(targetUrl, request, workerOrigin);
         }
 
+        // 4. Fallback (Proxy za sve ostalo)
         return await proxyHLS(targetUrl, request, workerOrigin);
       }
 
