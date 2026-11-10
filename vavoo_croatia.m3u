@@ -61,8 +61,6 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F115056047
 #EXTINF:-1 tvg-id="CRO MAX SELECT 3.hr" tvg-name="CRO MAX SELECT 3" group-title="CROATIA",CRO MAX SELECT 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2043497956
-#EXTINF:-1 tvg-id="CRO MAX SELECT 5.hr" tvg-name="CRO MAX SELECT 5" group-title="CROATIA",CRO MAX SELECT 5
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4136482884
 #EXTINF:-1 tvg-id="DA VINCI.hr" tvg-name="DA VINCI" group-title="CROATIA",DA VINCI
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F73167267
 #EXTINF:-1 tvg-id="DALMACIJA.hr" tvg-name="DALMACIJA" group-title="CROATIA",DALMACIJA
@@ -241,5 +239,7 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F700126473
 #EXTINF:-1 tvg-id="Z1.hr" tvg-name="Z1" group-title="CROATIA",Z1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1386759650
+#EXTINF:-1 tvg-id="ZAPAD.hr" tvg-name="ZAPAD" group-title="CROATIA",ZAPAD
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1812836441
 #EXTINF:-1 tvg-id="ZDRAVA TV 7 HRVATSKA.hr" tvg-name="ZDRAVA TV 7 HRVATSKA" group-title="CROATIA",ZDRAVA TV 7 HRVATSKA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2945780087
