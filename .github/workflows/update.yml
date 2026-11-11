@@ -5,7 +5,6 @@ on:
     - cron: '0 0 * * *' # Svaki dan u ponoć
   workflow_dispatch: # Ručno pokretanje
 
-# OVO JE KLJUČNO: Dozvola da Action menja fajlove u repozitorijumu
 permissions:
   contents: write
 
@@ -23,15 +22,19 @@ jobs:
           python-version: '3.11'
 
       - name: Instaliraj biblioteke
-        run: pip install requests
+        run: pip install requests python-dotenv
 
       - name: Pokreni generator
-        run: python fetch_croatia.py  # <-- Proveri da li se tvoj fajl zove tačno ovako
+        run: python fetch_croatia.py
 
       - name: Sačuvaj nove liste na GitHub
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add *.m3u
-          git commit -m "Automatsko ažuriranje M3U lista" || exit 0
-          git push
+          if git diff --staged --quiet; then
+            echo "Nema promjena, preskačem commit"
+          else
+            git commit -m "Automatsko ažuriranje M3U lista"
+            git push
+          fi
