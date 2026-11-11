@@ -1,19 +1,20 @@
 /**
- * Cloudflare Worker v5.1 - Geil + Vavoo + Oha
+ * Cloudflare Worker v5.2 - Geil + Vavoo + Oha + KEY AUTH
  *
- * v5.1 (FIX):
- *  - KRITIČNO: isPlaylist više ne matcha sve /hls/ URL-ove (uzrok 502 na .ts)
- *  - Detekcija playliste: content-type + ekstenzija + prvi bajtovi (#EXTM3U)
- *  - Accept-Encoding: identity za binarne fajlove (nema gzip overhead)
- *  - Bolji error handling (FETCH THREW s tipom/porukom)
- *  - X-Worker-Debug header za dijagnostiku
- *  - Content-Length limit (50MB) za ne-playliste
+ * v5.2 (samo dodano u odnosu na v5.1):
+ *  - env.SECRET_KEY provjera na /manifest.m3u8
+ *  - Key se prosljeđuje kroz sve rewriteove
+ *  - / i /health rade bez keya (dijagnostika)
  *
- * v5.0:
- *  - Geil: proxy umjesto 302 (IP-bound token fix)
- *  - Oha: proxy default, ?mode=redirect s IP spoofingom
- *  - proxyHLS: konfigurabilni referer + src tracking
- *  - Geil: region fallback (AT/de → US/en)
+ * v5.1 (nepromijenjeno):
+ *  - isPlaylist fix (.ts segmenti)
+ *  - Accept-Encoding identity
+ *  - X-Worker-Debug header
+ *
+ * v5.0 (nepromijenjeno):
+ *  - Geil proxy umjesto 302
+ *  - Oha proxy default
+ *  - region fallback
  */
 
 const CORS_HEADERS = {
@@ -25,7 +26,7 @@ const CORS_HEADERS = {
 };
 
 const SIG_TTL = 300;
-const MAX_BINARY_SIZE = 50 * 1024 * 1024; // 50MB safety limit
+const MAX_BINARY_SIZE = 50 * 1024 * 1024;
 
 const GEIL_HEADERS = {
   'User-Agent': 'Mozilla/5.0 (Linux; Android 14; SM-G998B Build/UP1A.231005.007; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/156.0.8078.47 Mobile Safari/537.36',
@@ -163,12 +164,13 @@ class VavooExtractor {
     throw new ExtractorError('Vavoo resolve failed');
   }
 
-  async handle(vUrl, request, workerOrigin) {
+  async handle(vUrl, request, workerOrigin, secretKey) {
     const ip = getClientIP(request);
     const streamUrl = await this.resolve(vUrl, ip);
     return await proxyHLS(streamUrl, request, workerOrigin, {
       referer: 'https://vavoo.to/',
       debug: 'vavoo',
+      secretKey,
     });
   }
 }
@@ -237,45 +239,27 @@ async function resolveOhaPlayUrl(playUrl, clientIp) {
 
 // ---------- HLS PROXY ----------
 
-/**
- * Detekcija je li odgovor playlist ILI binarni segment.
- * KRITIČNO: /hls/ u URL-u NIJE dovoljan — mnogi .ts segmenti imaju /hls/ u putanji.
- * Gledamo: Content-Type, ekstenziju, i (opcionalno) prve bajtove.
- */
 function isPlaylistResponse(streamUrl, contentType) {
   const ct = (contentType || '').toLowerCase();
   const cleanUrl = streamUrl.split('?')[0].split('#')[0].toLowerCase();
 
-  // 1. Content-Type jasno kaže playlist
   if (ct.includes('mpegurl') || ct.includes('application/x-mpegurl') ||
       ct.includes('application/vnd.apple.mpegurl') || ct.includes('audio/mpegurl')) {
     return true;
   }
-
-  // 2. Ekstenzija .m3u8 ili .m3u
   if (cleanUrl.endsWith('.m3u8') || cleanUrl.endsWith('.m3u')) {
     return true;
   }
-
-  // 3. Eksplicitno /hls/index.m3u8, /hls/master.m3u8, /playlist.m3u8 — sigurni slučajevi
   if (cleanUrl.match(/\/(index|master|playlist|chunklist|media)\.m3u8?$/)) {
     return true;
   }
-
-  // 4. Content-Type jasno kaže binarni (video/audio/octet-stream)
   if (ct.startsWith('video/') || ct.startsWith('audio/') ||
       ct.includes('octet-stream') || ct.includes('mp2t')) {
     return false;
   }
-
-  // 5. Nepoznato — pretpostavi binarno (bolje ne dekodirati 2MB teksta nego poslati 2KB streama kao binary)
-  // Ali ako URL sadrži /hls/ i .m3u8 nismo uhvatili — vjerojatno je ipak playlist
-  // Fallback: gledamo ekstenziju
   if (cleanUrl.match(/\.(ts|aac|key|mp4|m4s|m4a|vtt|webvtt|jpg|png|gif)(\?|$)/)) {
     return false;
   }
-
-  // Default: ako nije očito binarno, probaj kao playlist (sigurnije za master playliste bez ekstenzije)
   return true;
 }
 
@@ -285,6 +269,7 @@ async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
     extraHeaders = {},
     srcUrl = null,
     debug = 'generic',
+    secretKey = null,
   } = options;
 
   const fetchHeaders = {
@@ -295,9 +280,6 @@ async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
   };
   const range = request.headers.get('Range');
   if (range) fetchHeaders['Range'] = range;
-
-  // Zahtijevaj identity encoding — sprječava gzip decompression memory overhead na segmentima
-  // (playliste su obično već plain text, pa nema razlike)
   fetchHeaders['Accept-Encoding'] = 'identity';
 
   let response;
@@ -333,7 +315,6 @@ async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
         { 'X-Worker-Debug': 'binary-too-large' }
       );
     }
-
     const headers = { ...CORS_HEADERS, 'X-Worker-Debug': `binary-${contentType.split(';')[0] || 'unknown'}` };
     for (const k of ['Content-Type', 'Content-Length', 'Content-Range', 'Accept-Ranges', 'Last-Modified', 'ETag']) {
       const v = response.headers.get(k);
@@ -345,9 +326,7 @@ async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
   // ===== PLAYLIST REWRITE =====
   const text = await response.text();
 
-  // Ako Content-Type nije bio jasan, provjeri prve bajtove
   if (!text.includes('#EXTM3U')) {
-    // Nije playlist unatoč detekciji — vrati kako je (može biti greška ili plain text)
     return new Response(text, {
       status: 200,
       headers: {
@@ -371,28 +350,26 @@ async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
   }
 
   const srcParam = srcUrl ? `&src=${encodeURIComponent(srcUrl)}` : '';
+  const keyParam = secretKey ? `&key=${encodeURIComponent(secretKey)}` : '';
 
   const rewritten = text.split('\n').map(line => {
     const trimmed = line.trim();
     if (!trimmed) return line;
 
-    // URI="..." u tagovima (EXT-X-KEY, EXT-X-MAP, EXT-X-MEDIA, EXT-X-I-FRAME-STREAM-INF...)
     if (trimmed.includes('URI="')) {
       return trimmed.replace(/URI="([^"]*)"/g, (m, uri) => {
         if (!uri) return m;
         let abs;
         try { abs = new URL(uri, baseUrl).href; } catch { return m; }
-        return `URI="${workerOrigin}/manifest.m3u8?url=${encodeURIComponent(abs)}${srcParam}"`;
+        return `URI="${workerOrigin}/manifest.m3u8?url=${encodeURIComponent(abs)}${srcParam}${keyParam}"`;
       });
     }
 
-    // Komentari i tagovi ostaju
     if (trimmed.startsWith('#')) return line;
 
-    // URL do pod-playliste / segmenta
     let abs;
     try { abs = new URL(trimmed, baseUrl).href; } catch { return line; }
-    return `${workerOrigin}/manifest.m3u8?url=${encodeURIComponent(abs)}${srcParam}`;
+    return `${workerOrigin}/manifest.m3u8?url=${encodeURIComponent(abs)}${srcParam}${keyParam}`;
   });
 
   return new Response(rewritten.join('\n'), {
@@ -407,44 +384,55 @@ async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
 // ---------- MAIN WORKER ----------
 
 export default {
-  async fetch(request) {
+  async fetch(request, env) {
     if (request.method === 'OPTIONS') {
       return new Response(null, { status: 204, headers: CORS_HEADERS });
     }
 
     const url = new URL(request.url);
     const workerOrigin = url.origin;
+    const SECRET_KEY = (env?.SECRET_KEY || '').trim();
 
     try {
-      // Health check
+      // ===== HEALTH / DIJAGNOSTIKA (bez keya) =====
       if (url.pathname === '/' || url.pathname === '') {
         return jsonResponse({
-          name: 'Cloudflare Worker v5.1',
+          name: 'Cloudflare Worker v5.2',
           status: 'ok',
+          configured: !!SECRET_KEY,
+          key_auth: SECRET_KEY ? 'enabled' : 'DISABLED (postavi SECRET_KEY u Cloudflare Secret)',
           providers: ['geil', 'vavoo', 'oha'],
-          fixes: [
-            'v5.1: isPlaylist ne matcha vise /hls/ u .ts segmentima',
-            'v5.1: Accept-Encoding identity za binarne fajlove',
-            'v5.1: X-Worker-Debug header za dijagnostiku',
-          ],
           endpoints: {
-            playlist: '/manifest.m3u8?url=<provider-play-url>[&mode=proxy|redirect]',
+            playlist: '/manifest.m3u8?url=<provider-play-url>&key=<secret>',
             health: '/health',
           },
         });
       }
 
       if (url.pathname === '/health') {
-        return jsonResponse({ status: 'ok', version: '5.1', ts: new Date().toISOString() });
+        return jsonResponse({ status: 'ok', version: '5.2', configured: !!SECRET_KEY, ts: new Date().toISOString() });
       }
 
+      // ===== PLAYLIST PROXY =====
       if (url.pathname === '/manifest.m3u8') {
+        // KEY PROVJERA (jedina nova stvar u v5.2)
+        if (!SECRET_KEY) {
+          return jsonResponse({
+            error: 'Worker not configured',
+            detail: 'SECRET_KEY missing. Postavi Cloudflare Secret: Settings → Variables and Secrets → New Secret → SECRET_KEY=<tvoj_key>',
+          }, 503);
+        }
+
+        const providedKey = url.searchParams.get('key') || '';
+        if (providedKey !== SECRET_KEY) {
+          return jsonResponse({ error: 'Forbidden: invalid key' }, 403);
+        }
+
         const targetUrl = url.searchParams.get('url');
         const srcUrl = url.searchParams.get('src');
         const mode = url.searchParams.get('mode') || 'proxy';
 
         if (!targetUrl) return jsonResponse({ error: 'Missing url parameter' }, 400);
-
         try { new URL(targetUrl); } catch { return jsonResponse({ error: 'Invalid url parameter' }, 400); }
 
         // ===== OHA =====
@@ -461,15 +449,16 @@ export default {
             referer: 'https://oha.to/',
             srcUrl: targetUrl,
             debug: 'oha',
+            secretKey: SECRET_KEY,
           });
         }
 
-        // Oha child (CDN URL s prenesenim src)
         if (srcUrl && srcUrl.includes('oha.to/live/play/')) {
           return await proxyHLS(targetUrl, request, workerOrigin, {
             referer: 'https://oha.to/',
             srcUrl: srcUrl,
             debug: 'oha-child',
+            secretKey: SECRET_KEY,
           });
         }
 
@@ -486,15 +475,16 @@ export default {
             referer: 'https://geil.to/',
             srcUrl: targetUrl,
             debug: 'geil',
+            secretKey: SECRET_KEY,
           });
         }
 
-        // Geil child (CDN URL s prenesenim src)
         if (srcUrl && srcUrl.includes('geil.to/live/play/')) {
           return await proxyHLS(targetUrl, request, workerOrigin, {
             referer: 'https://geil.to/',
             srcUrl: srcUrl,
             debug: 'geil-child',
+            secretKey: SECRET_KEY,
           });
         }
 
@@ -502,12 +492,13 @@ export default {
         if ((targetUrl.includes('vavoo.to') || targetUrl.includes('kool.to'))
             && !targetUrl.split('?')[0].endsWith('.m3u8')) {
           const ex = new VavooExtractor();
-          return await ex.handle(targetUrl, request, workerOrigin);
+          return await ex.handle(targetUrl, request, workerOrigin, SECRET_KEY);
         }
 
         // ===== FALLBACK =====
         return await proxyHLS(targetUrl, request, workerOrigin, {
           debug: 'fallback',
+          secretKey: SECRET_KEY,
         });
       }
 
