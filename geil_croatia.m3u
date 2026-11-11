@@ -61,6 +61,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F115056047&key=nWhv0Oy2oV1wdik7RPZ5tGUJeCarqpuLEXDFcN3SYjQAH4ff
 #EXTINF:-1 tvg-id="CroMaxSelect3.hr" tvg-name="CRO MAX SELECT 3" tvg-logo="https://geil.to/live2/logo/2043497956.png" group-title="CROATIA (GEIL)",CRO MAX SELECT 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2043497956&key=nWhv0Oy2oV1wdik7RPZ5tGUJeCarqpuLEXDFcN3SYjQAH4ff
+#EXTINF:-1 tvg-id="CroMaxSelect5.hr" tvg-name="CRO MAX SELECT 5" tvg-logo="https://geil.to/live2/logo/4136482884.png" group-title="CROATIA (GEIL)",CRO MAX SELECT 5
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4136482884&key=nWhv0Oy2oV1wdik7RPZ5tGUJeCarqpuLEXDFcN3SYjQAH4ff
 #EXTINF:-1 tvg-id="DaVinci.hr" tvg-name="DA VINCI" tvg-logo="https://geil.to/live2/logo/73167267.png" group-title="CROATIA (GEIL)",DA VINCI
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F73167267&key=nWhv0Oy2oV1wdik7RPZ5tGUJeCarqpuLEXDFcN3SYjQAH4ff
 #EXTINF:-1 tvg-id="Dalmacija.hr" tvg-name="DALMACIJA" group-title="CROATIA (GEIL)",DALMACIJA
