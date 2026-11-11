@@ -1,20 +1,5 @@
 /**
- * Cloudflare Worker v5.2 - Geil + Vavoo + Oha + KEY AUTH
- *
- * v5.2 (samo dodano u odnosu na v5.1):
- *  - env.SECRET_KEY provjera na /manifest.m3u8
- *  - Key se prosljeđuje kroz sve rewriteove
- *  - / i /health rade bez keya (dijagnostika)
- *
- * v5.1 (nepromijenjeno):
- *  - isPlaylist fix (.ts segmenti)
- *  - Accept-Encoding identity
- *  - X-Worker-Debug header
- *
- * v5.0 (nepromijenjeno):
- *  - Geil proxy umjesto 302
- *  - Oha proxy default
- *  - region fallback
+ * Cloudflare Worker v5.1 - Geil + Vavoo + Oha (BEZ KLJUČA)
  */
 
 const CORS_HEADERS = {
@@ -41,8 +26,6 @@ const GEIL_REGION = 'AT';
 const GEIL_LANGUAGE = 'de';
 const GEIL_FALLBACK_REGION = 'US';
 const GEIL_FALLBACK_LANGUAGE = 'en';
-
-// ---------- UTIL ----------
 
 function jsonResponse(obj, status = 200, extraHeaders = {}) {
   return new Response(JSON.stringify(obj, null, 2), {
@@ -71,7 +54,6 @@ class ExtractorError extends Error {
 }
 
 // ---------- VAVOO ----------
-
 const PING_URLS = ["https://www.vavoo.tv/api/app/ping", "https://www.vypn.net/api/app/ping"];
 const VAVOO_BASES = ["https://vavoo.to", "https://kool.to"];
 
@@ -164,19 +146,17 @@ class VavooExtractor {
     throw new ExtractorError('Vavoo resolve failed');
   }
 
-  async handle(vUrl, request, workerOrigin, secretKey) {
+  async handle(vUrl, request, workerOrigin) {
     const ip = getClientIP(request);
     const streamUrl = await this.resolve(vUrl, ip);
     return await proxyHLS(streamUrl, request, workerOrigin, {
       referer: 'https://vavoo.to/',
       debug: 'vavoo',
-      secretKey,
     });
   }
 }
 
 // ---------- GEIL RESOLVER ----------
-
 async function resolveGeilPlayUrl(playUrl) {
   const tryResolve = async (region, language) => {
     const resolveUrl = `https://geil.to/live/resolve?region=${region}&language=${language}&url=${encodeURIComponent(playUrl)}`;
@@ -193,22 +173,18 @@ async function resolveGeilPlayUrl(playUrl) {
         const data2 = await resp2.json();
         return data2.url || (Array.isArray(data2) ? data2[0]?.url : null);
       }
-      console.warn(`[Geil] resolve ${region}/${language} → ${resp.status}/${resp2.status}`);
       return null;
     } catch (e) {
-      console.warn(`[Geil] exception ${region}/${language}: ${e.message}`);
       return null;
     }
   };
 
   let url = await tryResolve(GEIL_REGION, GEIL_LANGUAGE);
   if (!url) url = await tryResolve(GEIL_FALLBACK_REGION, GEIL_FALLBACK_LANGUAGE);
-  if (url) console.log(`[Geil] Resolved: ${url.substring(0, 100)}`);
   return url;
 }
 
 // ---------- OHA RESOLVER ----------
-
 async function resolveOhaPlayUrl(playUrl, clientIp) {
   const resolveUrl = `https://oha.to/live/resolve?region=US&language=en&url=${encodeURIComponent(playUrl)}`;
   const headers = {
@@ -224,42 +200,24 @@ async function resolveOhaPlayUrl(playUrl, clientIp) {
   }
   try {
     const resp = await fetch(resolveUrl, { headers });
-    if (!resp.ok) {
-      console.warn(`[Oha] Resolve HTTP ${resp.status}`);
-      return null;
-    }
+    if (!resp.ok) return null;
     const data = await resp.json();
-    if (data.url) console.log(`[Oha] Resolved (ip=${clientIp || 'worker'}): ${data.url.substring(0, 80)}`);
     return data.url || null;
   } catch (e) {
-    console.warn(`[Oha] Exception: ${e.message}`);
     return null;
   }
 }
 
 // ---------- HLS PROXY ----------
-
 function isPlaylistResponse(streamUrl, contentType) {
   const ct = (contentType || '').toLowerCase();
   const cleanUrl = streamUrl.split('?')[0].split('#')[0].toLowerCase();
 
-  if (ct.includes('mpegurl') || ct.includes('application/x-mpegurl') ||
-      ct.includes('application/vnd.apple.mpegurl') || ct.includes('audio/mpegurl')) {
-    return true;
-  }
-  if (cleanUrl.endsWith('.m3u8') || cleanUrl.endsWith('.m3u')) {
-    return true;
-  }
-  if (cleanUrl.match(/\/(index|master|playlist|chunklist|media)\.m3u8?$/)) {
-    return true;
-  }
-  if (ct.startsWith('video/') || ct.startsWith('audio/') ||
-      ct.includes('octet-stream') || ct.includes('mp2t')) {
-    return false;
-  }
-  if (cleanUrl.match(/\.(ts|aac|key|mp4|m4s|m4a|vtt|webvtt|jpg|png|gif)(\?|$)/)) {
-    return false;
-  }
+  if (ct.includes('mpegurl') || ct.includes('application/x-mpegurl') || ct.includes('application/vnd.apple.mpegurl') || ct.includes('audio/mpegurl')) return true;
+  if (cleanUrl.endsWith('.m3u8') || cleanUrl.endsWith('.m3u')) return true;
+  if (cleanUrl.match(/\/(index|master|playlist|chunklist|media)\.m3u8?$/)) return true;
+  if (ct.startsWith('video/') || ct.startsWith('audio/') || ct.includes('octet-stream') || ct.includes('mp2t')) return false;
+  if (cleanUrl.match(/\.(ts|aac|key|mp4|m4s|m4a|vtt|webvtt|jpg|png|gif)(\?|$)/)) return false;
   return true;
 }
 
@@ -269,7 +227,6 @@ async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
     extraHeaders = {},
     srcUrl = null,
     debug = 'generic',
-    secretKey = null,
   } = options;
 
   const fetchHeaders = {
@@ -286,34 +243,21 @@ async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
   try {
     response = await fetch(streamUrl, { headers: fetchHeaders });
   } catch (e) {
-    return textResponse(
-      `FETCH THREW [${debug}]\nError: ${e.name}: ${e.message}\nURL: ${streamUrl.substring(0, 300)}`,
-      502,
-      { 'X-Worker-Debug': 'fetch-threw' }
-    );
+    return textResponse(`FETCH THREW [${debug}]\nError: ${e.name}: ${e.message}\nURL: ${streamUrl.substring(0, 300)}`, 502, { 'X-Worker-Debug': 'fetch-threw' });
   }
 
   if (!response.ok) {
     const errText = await response.text().catch(() => '');
-    return textResponse(
-      `UPSTREAM ${response.status} [${debug}]\nURL: ${streamUrl.substring(0, 300)}\nBody: ${errText.substring(0, 500)}`,
-      response.status,
-      { 'X-Worker-Debug': `upstream-${response.status}` }
-    );
+    return textResponse(`UPSTREAM ${response.status} [${debug}]\nURL: ${streamUrl.substring(0, 300)}\nBody: ${errText.substring(0, 500)}`, response.status, { 'X-Worker-Debug': `upstream-${response.status}` });
   }
 
   const contentType = (response.headers.get('Content-Type') || '').toLowerCase();
   const isPlaylist = isPlaylistResponse(streamUrl, contentType);
 
-  // ===== BINARY PASSTHROUGH =====
   if (!isPlaylist) {
     const contentLength = parseInt(response.headers.get('Content-Length') || '0', 10);
     if (contentLength > MAX_BINARY_SIZE) {
-      return textResponse(
-        `BINARY TOO LARGE [${debug}]: ${contentLength} bytes (limit ${MAX_BINARY_SIZE})`,
-        413,
-        { 'X-Worker-Debug': 'binary-too-large' }
-      );
+      return textResponse(`BINARY TOO LARGE [${debug}]: ${contentLength} bytes`, 413, { 'X-Worker-Debug': 'binary-too-large' });
     }
     const headers = { ...CORS_HEADERS, 'X-Worker-Debug': `binary-${contentType.split(';')[0] || 'unknown'}` };
     for (const k of ['Content-Type', 'Content-Length', 'Content-Range', 'Accept-Ranges', 'Last-Modified', 'ETag']) {
@@ -323,34 +267,18 @@ async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
     return new Response(response.body, { status: response.status, headers });
   }
 
-  // ===== PLAYLIST REWRITE =====
   const text = await response.text();
 
   if (!text.includes('#EXTM3U')) {
-    return new Response(text, {
-      status: 200,
-      headers: {
-        ...CORS_HEADERS,
-        'Content-Type': contentType || 'text/plain',
-        'X-Worker-Debug': 'not-m3u8-content',
-      },
-    });
+    return new Response(text, { status: 200, headers: { ...CORS_HEADERS, 'Content-Type': contentType || 'text/plain', 'X-Worker-Debug': 'not-m3u8-content' } });
   }
 
   let baseUrl;
   try { baseUrl = new URL(streamUrl); } catch {
-    return new Response(text, {
-      status: 200,
-      headers: {
-        ...CORS_HEADERS,
-        'Content-Type': 'application/vnd.apple.mpegurl; charset=utf-8',
-        'X-Worker-Debug': 'bad-base-url',
-      },
-    });
+    return new Response(text, { status: 200, headers: { ...CORS_HEADERS, 'Content-Type': 'application/vnd.apple.mpegurl; charset=utf-8', 'X-Worker-Debug': 'bad-base-url' } });
   }
 
   const srcParam = srcUrl ? `&src=${encodeURIComponent(srcUrl)}` : '';
-  const keyParam = secretKey ? `&key=${encodeURIComponent(secretKey)}` : '';
 
   const rewritten = text.split('\n').map(line => {
     const trimmed = line.trim();
@@ -361,7 +289,7 @@ async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
         if (!uri) return m;
         let abs;
         try { abs = new URL(uri, baseUrl).href; } catch { return m; }
-        return `URI="${workerOrigin}/manifest.m3u8?url=${encodeURIComponent(abs)}${srcParam}${keyParam}"`;
+        return `URI="${workerOrigin}/manifest.m3u8?url=${encodeURIComponent(abs)}${srcParam}"`;
       });
     }
 
@@ -369,65 +297,35 @@ async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
 
     let abs;
     try { abs = new URL(trimmed, baseUrl).href; } catch { return line; }
-    return `${workerOrigin}/manifest.m3u8?url=${encodeURIComponent(abs)}${srcParam}${keyParam}`;
+    return `${workerOrigin}/manifest.m3u8?url=${encodeURIComponent(abs)}${srcParam}`;
   });
 
   return new Response(rewritten.join('\n'), {
-    headers: {
-      ...CORS_HEADERS,
-      'Content-Type': 'application/vnd.apple.mpegurl; charset=utf-8',
-      'X-Worker-Debug': `playlist-${rewritten.length}-lines`,
-    },
+    headers: { ...CORS_HEADERS, 'Content-Type': 'application/vnd.apple.mpegurl; charset=utf-8', 'X-Worker-Debug': `playlist-${rewritten.length}-lines` },
   });
 }
 
 // ---------- MAIN WORKER ----------
-
 export default {
-  async fetch(request, env) {
+  async fetch(request) {
     if (request.method === 'OPTIONS') {
       return new Response(null, { status: 204, headers: CORS_HEADERS });
     }
 
     const url = new URL(request.url);
     const workerOrigin = url.origin;
-    const SECRET_KEY = (env?.SECRET_KEY || '').trim();
 
     try {
-      // ===== HEALTH / DIJAGNOSTIKA (bez keya) =====
       if (url.pathname === '/' || url.pathname === '') {
         return jsonResponse({
-          name: 'Cloudflare Worker v5.2',
+          name: 'Cloudflare Worker v5.1 (No Key)',
           status: 'ok',
-          configured: !!SECRET_KEY,
-          key_auth: SECRET_KEY ? 'enabled' : 'DISABLED (postavi SECRET_KEY u Cloudflare Secret)',
           providers: ['geil', 'vavoo', 'oha'],
-          endpoints: {
-            playlist: '/manifest.m3u8?url=<provider-play-url>&key=<secret>',
-            health: '/health',
-          },
+          endpoints: { playlist: '/manifest.m3u8?url=<provider-play-url>[&mode=proxy|redirect]' },
         });
       }
 
-      if (url.pathname === '/health') {
-        return jsonResponse({ status: 'ok', version: '5.2', configured: !!SECRET_KEY, ts: new Date().toISOString() });
-      }
-
-      // ===== PLAYLIST PROXY =====
       if (url.pathname === '/manifest.m3u8') {
-        // KEY PROVJERA (jedina nova stvar u v5.2)
-        if (!SECRET_KEY) {
-          return jsonResponse({
-            error: 'Worker not configured',
-            detail: 'SECRET_KEY missing. Postavi Cloudflare Secret: Settings → Variables and Secrets → New Secret → SECRET_KEY=<tvoj_key>',
-          }, 503);
-        }
-
-        const providedKey = url.searchParams.get('key') || '';
-        if (providedKey !== SECRET_KEY) {
-          return jsonResponse({ error: 'Forbidden: invalid key' }, 403);
-        }
-
         const targetUrl = url.searchParams.get('url');
         const srcUrl = url.searchParams.get('src');
         const mode = url.searchParams.get('mode') || 'proxy';
@@ -435,7 +333,6 @@ export default {
         if (!targetUrl) return jsonResponse({ error: 'Missing url parameter' }, 400);
         try { new URL(targetUrl); } catch { return jsonResponse({ error: 'Invalid url parameter' }, 400); }
 
-        // ===== OHA =====
         if (targetUrl.includes('oha.to/live/play/')) {
           const clientIp = getClientIP(request);
           if (mode === 'redirect') {
@@ -445,24 +342,13 @@ export default {
           }
           const streamUrl = await resolveOhaPlayUrl(targetUrl, null);
           if (!streamUrl) return textResponse(`Oha resolve failed for: ${targetUrl}`, 502);
-          return await proxyHLS(streamUrl, request, workerOrigin, {
-            referer: 'https://oha.to/',
-            srcUrl: targetUrl,
-            debug: 'oha',
-            secretKey: SECRET_KEY,
-          });
+          return await proxyHLS(streamUrl, request, workerOrigin, { referer: 'https://oha.to/', srcUrl: targetUrl, debug: 'oha' });
         }
 
         if (srcUrl && srcUrl.includes('oha.to/live/play/')) {
-          return await proxyHLS(targetUrl, request, workerOrigin, {
-            referer: 'https://oha.to/',
-            srcUrl: srcUrl,
-            debug: 'oha-child',
-            secretKey: SECRET_KEY,
-          });
+          return await proxyHLS(targetUrl, request, workerOrigin, { referer: 'https://oha.to/', srcUrl, debug: 'oha-child' });
         }
 
-        // ===== GEIL =====
         if (targetUrl.includes('geil.to/live/play/')) {
           const streamUrl = await resolveGeilPlayUrl(targetUrl);
           if (!streamUrl) return textResponse(`Geil resolve failed for: ${targetUrl}`, 502);
@@ -471,35 +357,19 @@ export default {
             return new Response(null, { status: 302, headers: { ...CORS_HEADERS, 'Location': streamUrl } });
           }
 
-          return await proxyHLS(streamUrl, request, workerOrigin, {
-            referer: 'https://geil.to/',
-            srcUrl: targetUrl,
-            debug: 'geil',
-            secretKey: SECRET_KEY,
-          });
+          return await proxyHLS(streamUrl, request, workerOrigin, { referer: 'https://geil.to/', srcUrl: targetUrl, debug: 'geil' });
         }
 
         if (srcUrl && srcUrl.includes('geil.to/live/play/')) {
-          return await proxyHLS(targetUrl, request, workerOrigin, {
-            referer: 'https://geil.to/',
-            srcUrl: srcUrl,
-            debug: 'geil-child',
-            secretKey: SECRET_KEY,
-          });
+          return await proxyHLS(targetUrl, request, workerOrigin, { referer: 'https://geil.to/', srcUrl, debug: 'geil-child' });
         }
 
-        // ===== VAVOO =====
-        if ((targetUrl.includes('vavoo.to') || targetUrl.includes('kool.to'))
-            && !targetUrl.split('?')[0].endsWith('.m3u8')) {
+        if ((targetUrl.includes('vavoo.to') || targetUrl.includes('kool.to')) && !targetUrl.split('?')[0].endsWith('.m3u8')) {
           const ex = new VavooExtractor();
-          return await ex.handle(targetUrl, request, workerOrigin, SECRET_KEY);
+          return await ex.handle(targetUrl, request, workerOrigin);
         }
 
-        // ===== FALLBACK =====
-        return await proxyHLS(targetUrl, request, workerOrigin, {
-          debug: 'fallback',
-          secretKey: SECRET_KEY,
-        });
+        return await proxyHLS(targetUrl, request, workerOrigin, { debug: 'fallback' });
       }
 
       return jsonResponse({ error: 'Not found', path: url.pathname }, 404);
