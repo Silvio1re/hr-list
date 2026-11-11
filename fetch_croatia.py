@@ -3,6 +3,12 @@
 """
 Multi-Provider M3U Generator (Geil.to + Oha.to)
 Generiše odvojene M3U liste za svakog provajdera.
+
+v2.0 popravke:
+  - tvg-id iz ids.tvg (API) umjesto sintetiziranog "{name}.hr"
+  - tvg-logo iz images.logo (apsolutni URL)
+  - EPG XML lookup ostaje kao fallback
+  - Sintetizirani "{name}.hr" je tek zadnji fallback
 """
 
 import requests
@@ -25,23 +31,25 @@ TARGET_GROUPS = ["Croatia"]
 FALLBACK_GROUPS = ["Balkans"]
 OUTPUT_GROUP_NAME = "CROATIA"
 
-# Ovde definišemo provajdere
 PROVIDERS = {
     "geil": {
         "catalog": "https://geil.to/live/catalog/live/channels.json",
         "play": "https://geil.to/live/play/",
         "referer": "https://geil.to/",
-        "output": "geil_croatia.m3u"
+        "base": "https://geil.to",
+        "output": "geil_croatia.m3u",
     },
     "oha": {
         "catalog": "https://oha.to/live/catalog/live/channels.json",
         "play": "https://oha.to/live/play/",
         "referer": "https://oha.to/",
-        "output": "oha_croatia.m3u"
+        "base": "https://oha.to",
+        "output": "oha_croatia.m3u",
     }
 }
 
 # -----------------------------------
+
 
 def fetch_channels_for_group(provider, group):
     headers = {
@@ -73,6 +81,7 @@ def fetch_channels_for_group(provider, group):
         print(f"   ⚠️ Greška za grupu '{group}': {e}", file=sys.stderr)
         return []
 
+
 def extract_channel_id(item):
     if "id" in item:
         return str(item["id"])
@@ -83,11 +92,39 @@ def extract_channel_id(item):
         return url.split("/play/")[-1].split("?")[0].split("/")[0]
     return None
 
+
 def extract_channel_name(item):
     return item.get("name") or item.get("title") or item.get("channel_name") or "Unknown"
 
+
+def extract_tvg_id(item):
+    """API daje savršen EPG ID u ids.tvg — prioritet nad svime."""
+    ids = item.get("ids")
+    if isinstance(ids, dict):
+        tvg = ids.get("tvg")
+        if tvg and isinstance(tvg, str):
+            return tvg.strip()
+    return None
+
+
+def extract_logo(item, base_url):
+    """Pretvori relativni /live2/logo/... u apsolutni https://geil.to/live2/logo/..."""
+    images = item.get("images")
+    if not isinstance(images, dict):
+        return ""
+    logo = images.get("logo") or images.get("poster") or ""
+    if not logo:
+        return ""
+    if logo.startswith("http://") or logo.startswith("https://"):
+        return logo
+    if logo.startswith("/"):
+        return base_url.rstrip("/") + logo
+    return base_url.rstrip("/") + "/" + logo
+
+
 def clean_display_name(name):
     return re.sub(r"\s*\(\d+\)\s*$", "", name).strip()
+
 
 def fetch_epg_data():
     try:
@@ -109,20 +146,45 @@ def fetch_epg_data():
         print(f"❌ EPG greška: {e}", file=sys.stderr)
         return {}
 
+
 def get_epg_id(channel_name, epg_data):
+    """Fallback: pokušaj naći EPG ID u XML-u po imenu kanala."""
     if not epg_data or not channel_name:
         return None
     clean = re.sub(r"\s*\(.*?\)\s*", "", channel_name).strip()
-    if clean in epg_data: return epg_data[clean]
-    if clean.lower() in epg_data: return epg_data[clean.lower()]
+    if clean in epg_data:
+        return epg_data[clean]
+    if clean.lower() in epg_data:
+        return epg_data[clean.lower()]
     if len(clean) >= 3:
         matches = get_close_matches(clean.lower(), epg_data.keys(), n=1, cutoff=0.7)
-        if matches: return epg_data[matches[0]]
+        if matches:
+            return epg_data[matches[0]]
     return None
+
 
 def build_proxy_url(provider, channel_id):
     play_url = f"{provider['play']}{channel_id}"
     return f"{WORKER_BASE}{PROXY_PATH}?url={quote(play_url, safe='')}"
+
+
+def resolve_tvg_id(item, channel_name, epg_data):
+    """
+    Prioritet:
+      1. ids.tvg iz API-ja (najprecizniji — Geil ga sam daje)
+      2. EPG XML lookup po imenu (fallback)
+      3. Sintetizirano "{name}.hr" (zadnji izbor)
+    """
+    tvg = extract_tvg_id(item)
+    if tvg:
+        return tvg
+    epg = get_epg_id(channel_name, epg_data)
+    if epg:
+        return epg
+    # Sintetiziraj — skini razmake i specijalne znakove
+    synth = re.sub(r"[^A-Za-z0-9]", "", channel_name)
+    return f"{synth}.hr" if synth else ""
+
 
 def process_provider(provider_name, provider, epg_data):
     print(f"\n📡 Obrađujem provajdera: {provider_name.upper()}", file=sys.stderr)
@@ -140,6 +202,8 @@ def process_provider(provider_name, provider, epg_data):
                     all_channels.append({
                         "id": cid,
                         "name": clean_display_name(extract_channel_name(item)),
+                        "tvg": extract_tvg_id(item),
+                        "logo": extract_logo(item, provider["base"]),
                     })
             used_group = group
             break
@@ -159,6 +223,8 @@ def process_provider(provider_name, provider, epg_data):
                         all_channels.append({
                             "id": cid,
                             "name": clean_display_name(extract_channel_name(item)),
+                            "tvg": extract_tvg_id(item),
+                            "logo": extract_logo(item, provider["base"]),
                         })
                 used_group = group
                 break
@@ -177,13 +243,14 @@ def process_provider(provider_name, provider, epg_data):
     lines = [f'#EXTM3U url-tvg="{EPG_URL}" x-tvg-url="{EPG_URL}"']
     for ch in unique:
         final_url = build_proxy_url(provider, ch["id"])
-        epg_id = get_epg_id(ch["name"], epg_data) or ""
-        tvg_id = f"{ch['name']}.hr"
-        tvg_id_attr = f' tvg-id="{tvg_id or epg_id}"' if (tvg_id or epg_id) else ' tvg-id=""'
-        
-        # Dodajemo ime provajdera u group-title da znaš odakle je kanal
+        tvg_id = resolve_tvg_id_by_name(ch["name"], ch["tvg"], epg_data)
+        logo_attr = f' tvg-logo="{ch["logo"]}"' if ch["logo"] else ""
         group_title = f"{OUTPUT_GROUP_NAME} ({provider_name.upper()})"
-        lines.append(f'#EXTINF:-1{tvg_id_attr} tvg-name="{ch["name"]}" group-title="{group_title}",{ch["name"]}')
+
+        lines.append(
+            f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{ch["name"]}"'
+            f'{logo_attr} group-title="{group_title}",{ch["name"]}'
+        )
         lines.append(final_url)
 
     with open(provider["output"], "w", encoding="utf-8") as f:
@@ -191,10 +258,23 @@ def process_provider(provider_name, provider, epg_data):
 
     print(f"   🎉 Gotovo! {len(unique)} kanala → {provider['output']}", file=sys.stderr)
 
+
+def resolve_tvg_id_by_name(channel_name, api_tvg, epg_data):
+    """Wrapper za resolve_tvg_id koji prima već izvučene vrijednosti."""
+    if api_tvg:
+        return api_tvg
+    epg = get_epg_id(channel_name, epg_data)
+    if epg:
+        return epg
+    synth = re.sub(r"[^A-Za-z0-9]", "", channel_name)
+    return f"{synth}.hr" if synth else ""
+
+
 def main():
     epg_data = fetch_epg_data()
     for provider_name, provider in PROVIDERS.items():
         process_provider(provider_name, provider, epg_data)
+
 
 if __name__ == "__main__":
     main()
