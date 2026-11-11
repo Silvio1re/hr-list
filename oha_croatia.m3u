@@ -61,6 +61,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Fl
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F115056047&key=nWhv0Oy2oV1wdik7RPZ5tGUJeCarqpuLEXDFcN3SYjQAH4ff
 #EXTINF:-1 tvg-id="CroMaxSelect3.hr" tvg-name="CRO MAX SELECT 3" tvg-logo="https://oha.to/live2/logo/2043497956.png" group-title="CROATIA (OHA)",CRO MAX SELECT 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2043497956&key=nWhv0Oy2oV1wdik7RPZ5tGUJeCarqpuLEXDFcN3SYjQAH4ff
+#EXTINF:-1 tvg-id="CroMaxSelect5.hr" tvg-name="CRO MAX SELECT 5" tvg-logo="https://oha.to/live2/logo/4136482884.png" group-title="CROATIA (OHA)",CRO MAX SELECT 5
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F4136482884&key=nWhv0Oy2oV1wdik7RPZ5tGUJeCarqpuLEXDFcN3SYjQAH4ff
 #EXTINF:-1 tvg-id="DaVinci.hr" tvg-name="DA VINCI" tvg-logo="https://oha.to/live2/logo/73167267.png" group-title="CROATIA (OHA)",DA VINCI
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F73167267&key=nWhv0Oy2oV1wdik7RPZ5tGUJeCarqpuLEXDFcN3SYjQAH4ff
 #EXTINF:-1 tvg-id="Dalmacija.hr" tvg-name="DALMACIJA" group-title="CROATIA (OHA)",DALMACIJA
@@ -197,6 +199,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Fl
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1719659925&key=nWhv0Oy2oV1wdik7RPZ5tGUJeCarqpuLEXDFcN3SYjQAH4ff
 #EXTINF:-1 tvg-id="SportKlub1.hr" tvg-name="SPORT KLUB 1" tvg-logo="https://oha.to/live2/logo/478362278.png" group-title="CROATIA (OHA)",SPORT KLUB 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F478362278&key=nWhv0Oy2oV1wdik7RPZ5tGUJeCarqpuLEXDFcN3SYjQAH4ff
+#EXTINF:-1 tvg-id="SportKlub10.hr" tvg-name="SPORT KLUB 10" group-title="CROATIA (OHA)",SPORT KLUB 10
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3517959567&key=nWhv0Oy2oV1wdik7RPZ5tGUJeCarqpuLEXDFcN3SYjQAH4ff
 #EXTINF:-1 tvg-id="SportKlub2.hr" tvg-name="SPORT KLUB 2" tvg-logo="https://oha.to/live2/logo/1529036918.png" group-title="CROATIA (OHA)",SPORT KLUB 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1529036918&key=nWhv0Oy2oV1wdik7RPZ5tGUJeCarqpuLEXDFcN3SYjQAH4ff
 #EXTINF:-1 tvg-id="SportKlub3.hr" tvg-name="SPORT KLUB 3" tvg-logo="https://oha.to/live2/logo/1715694022.png" group-title="CROATIA (OHA)",SPORT KLUB 3
@@ -213,8 +217,6 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Fl
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F294869207&key=nWhv0Oy2oV1wdik7RPZ5tGUJeCarqpuLEXDFcN3SYjQAH4ff
 #EXTINF:-1 tvg-id="SportKlub9.hr" tvg-name="SPORT KLUB 9" group-title="CROATIA (OHA)",SPORT KLUB 9
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F754151783&key=nWhv0Oy2oV1wdik7RPZ5tGUJeCarqpuLEXDFcN3SYjQAH4ff
-#EXTINF:-1 tvg-id="SportKlubFight.hr" tvg-name="SPORT KLUB FIGHT" tvg-logo="https://oha.to/live2/logo/791133812.png" group-title="CROATIA (OHA)",SPORT KLUB FIGHT
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F791133812&key=nWhv0Oy2oV1wdik7RPZ5tGUJeCarqpuLEXDFcN3SYjQAH4ff
 #EXTINF:-1 tvg-id="Sportska.hr" tvg-name="SPORTSKA" tvg-logo="https://oha.to/live2/logo/1395683442.png" group-title="CROATIA (OHA)",SPORTSKA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1395683442&key=nWhv0Oy2oV1wdik7RPZ5tGUJeCarqpuLEXDFcN3SYjQAH4ff
 #EXTINF:-1 tvg-id="Tlc.hr" tvg-name="TLC" tvg-logo="https://oha.to/live2/logo/4188118052.png" group-title="CROATIA (OHA)",TLC
