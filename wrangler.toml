@@ -1,3 +1,5 @@
 name = "hr-list"
 main = "worker.js"
 compatibility_date = "2024-04-03"
+
+vars = { SECRET_KEY = "tvoj-novi-kljuc-ovdje" }
