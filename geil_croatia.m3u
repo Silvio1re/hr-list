@@ -61,8 +61,6 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F115056047
 #EXTINF:-1 tvg-id="CRO MAX SELECT 3.hr" tvg-name="CRO MAX SELECT 3" group-title="CROATIA (GEIL)",CRO MAX SELECT 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2043497956
-#EXTINF:-1 tvg-id="CRO MAX SELECT 5.hr" tvg-name="CRO MAX SELECT 5" group-title="CROATIA (GEIL)",CRO MAX SELECT 5
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4136482884
 #EXTINF:-1 tvg-id="DA VINCI.hr" tvg-name="DA VINCI" group-title="CROATIA (GEIL)",DA VINCI
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F73167267
 #EXTINF:-1 tvg-id="DALMACIJA.hr" tvg-name="DALMACIJA" group-title="CROATIA (GEIL)",DALMACIJA
@@ -137,8 +135,6 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3781789209
 #EXTINF:-1 tvg-id="MAX SPORT 1.hr" tvg-name="MAX SPORT 1" group-title="CROATIA (GEIL)",MAX SPORT 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1493433126
-#EXTINF:-1 tvg-id="MAX SPORT 2.hr" tvg-name="MAX SPORT 2" group-title="CROATIA (GEIL)",MAX SPORT 2
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F514032118
 #EXTINF:-1 tvg-id="MINI TV.hr" tvg-name="MINI TV" group-title="CROATIA (GEIL)",MINI TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3565824619
 #EXTINF:-1 tvg-id="MINIMAX.hr" tvg-name="MINIMAX" group-title="CROATIA (GEIL)",MINIMAX
@@ -165,8 +161,6 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F77046719
 #EXTINF:-1 tvg-id="OSJECKA TV.hr" tvg-name="OSJECKA TV" group-title="CROATIA (GEIL)",OSJECKA TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3843168037
-#EXTINF:-1 tvg-id="OTV.hr" tvg-name="OTV" group-title="CROATIA (GEIL)",OTV
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3690843156
 #EXTINF:-1 tvg-id="OTV VALENTINO.hr" tvg-name="OTV VALENTINO" group-title="CROATIA (GEIL)",OTV VALENTINO
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3017408949
 #EXTINF:-1 tvg-id="PICKBOX TV.hr" tvg-name="PICKBOX TV" group-title="CROATIA (GEIL)",PICKBOX TV
