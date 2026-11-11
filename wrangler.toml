@@ -1,3 +1,6 @@
 name = "hr-list"
-main = "worker.js"          # ili kako si nazvao datoteku
-compatibility_date = "2024-12-18"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+[vars]
+SECRET_KEY = "nWhv0Oy2oV1wdik7RPZ5tGUJeCarqpuLEXDFcN3SYjQAH4ff"
