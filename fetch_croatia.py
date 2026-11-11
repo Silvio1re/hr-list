@@ -4,25 +4,58 @@
 Multi-Provider M3U Generator (Geil.to + Oha.to)
 Generiše odvojene M3U liste za svakog provajdera.
 
-v2.0 popravke:
-  - tvg-id iz ids.tvg (API) umjesto sintetiziranog "{name}.hr"
-  - tvg-logo iz images.logo (apsolutni URL)
-  - EPG XML lookup ostaje kao fallback
-  - Sintetizirani "{name}.hr" je tek zadnji fallback
+v2.1 popravke (u odnosu na v2.0):
+  - WORKER_BASE i SECRET_KEY iz .env fajla (nikad u kodu!)
+  - Ako SECRET_KEY nije postavljen, radi bez keya (kompatibilno s workerom v5.1)
+  - Uklonjena dupla funkcija resolve_tvg_id / resolve_tvg_id_by_name
+  - Bolje poruke o greškama pri pokretanju
 """
 
-import requests
+import os
 import sys
 import re
 import time
 import xml.etree.ElementTree as ET
 from difflib import get_close_matches
+from pathlib import Path
 from urllib.parse import quote
 
-# ---------- KONFIGURACIJA ----------
-WORKER_BASE = "https://hr-list.hallgrunt.workers.dev"
-PROXY_PATH = "/manifest.m3u8"
+import requests
 
+# ---------- .ENV UČITAVANJE ----------
+try:
+    from dotenv import load_dotenv
+    _env_file = Path(__file__).parent / '.env'
+    if _env_file.exists():
+        load_dotenv(_env_file)
+        print(f"✅ Učitan .env iz {_env_file}", file=sys.stderr)
+    else:
+        print(f"⚠️ .env nije nađen u {_env_file.parent}", file=sys.stderr)
+        print(f"   Napravi .env pored ove skripte s linijom:", file=sys.stderr)
+        print(f"   WORKER_BASE=https://tvoj-worker.workers.dev", file=sys.stderr)
+except ImportError:
+    print("⚠️ python-dotenv nije instaliran (pip install python-dotenv)", file=sys.stderr)
+    print("   Pokušavam čitati iz sistemskih env varijabli...", file=sys.stderr)
+
+
+# ---------- KONFIGURACIJA IZ .ENV ----------
+WORKER_BASE = os.environ.get('WORKER_BASE', '').strip().rstrip('/')
+SECRET_KEY = os.environ.get('SECRET_KEY', '').strip()
+PROXY_PATH = os.environ.get('PROXY_PATH', '/manifest.m3u8').strip() or '/manifest.m3u8'
+
+if not WORKER_BASE:
+    print("", file=sys.stderr)
+    print("❌ WORKER_BASE nije postavljen!", file=sys.stderr)
+    print("", file=sys.stderr)
+    print("   Napravi fajl '.env' u istom folderu gdje je ova skripta,", file=sys.stderr)
+    print("   i u njega upiši:", file=sys.stderr)
+    print("", file=sys.stderr)
+    print("   WORKER_BASE=https://hr-list.hallgrunt.workers.dev", file=sys.stderr)
+    print("", file=sys.stderr)
+    sys.exit(1)
+
+
+# ---------- OSTALA KONFIGURACIJA ----------
 EPG_URL = "https://iptv-epg.org/files/epg-hr.xml"
 REGION = "US"
 LANGUAGE = "en"
@@ -48,8 +81,8 @@ PROVIDERS = {
     }
 }
 
-# -----------------------------------
 
+# ---------- FETCH & EXTRACT ----------
 
 def fetch_channels_for_group(provider, group):
     headers = {
@@ -126,6 +159,8 @@ def clean_display_name(name):
     return re.sub(r"\s*\(\d+\)\s*$", "", name).strip()
 
 
+# ---------- EPG ----------
+
 def fetch_epg_data():
     try:
         print("📅 Dohvaćam EPG...", file=sys.stderr)
@@ -163,28 +198,34 @@ def get_epg_id(channel_name, epg_data):
     return None
 
 
-def build_proxy_url(provider, channel_id):
-    play_url = f"{provider['play']}{channel_id}"
-    return f"{WORKER_BASE}{PROXY_PATH}?url={quote(play_url, safe='')}"
-
-
-def resolve_tvg_id(item, channel_name, epg_data):
+def resolve_tvg_id(channel_name, api_tvg, epg_data):
     """
     Prioritet:
       1. ids.tvg iz API-ja (najprecizniji — Geil ga sam daje)
       2. EPG XML lookup po imenu (fallback)
       3. Sintetizirano "{name}.hr" (zadnji izbor)
     """
-    tvg = extract_tvg_id(item)
-    if tvg:
-        return tvg
+    if api_tvg:
+        return api_tvg
     epg = get_epg_id(channel_name, epg_data)
     if epg:
         return epg
-    # Sintetiziraj — skini razmake i specijalne znakove
     synth = re.sub(r"[^A-Za-z0-9]", "", channel_name)
     return f"{synth}.hr" if synth else ""
 
+
+# ---------- URL BUILDING ----------
+
+def build_proxy_url(provider, channel_id):
+    """Gradi URL do workera. Ako je SECRET_KEY postavljen, dodaje ga u URL."""
+    play_url = f"{provider['play']}{channel_id}"
+    base = f"{WORKER_BASE}{PROXY_PATH}?url={quote(play_url, safe='')}"
+    if SECRET_KEY:
+        base += f"&key={quote(SECRET_KEY, safe='')}"
+    return base
+
+
+# ---------- PROCESSING ----------
 
 def process_provider(provider_name, provider, epg_data):
     print(f"\n📡 Obrađujem provajdera: {provider_name.upper()}", file=sys.stderr)
@@ -243,7 +284,7 @@ def process_provider(provider_name, provider, epg_data):
     lines = [f'#EXTM3U url-tvg="{EPG_URL}" x-tvg-url="{EPG_URL}"']
     for ch in unique:
         final_url = build_proxy_url(provider, ch["id"])
-        tvg_id = resolve_tvg_id_by_name(ch["name"], ch["tvg"], epg_data)
+        tvg_id = resolve_tvg_id(ch["name"], ch["tvg"], epg_data)
         logo_attr = f' tvg-logo="{ch["logo"]}"' if ch["logo"] else ""
         group_title = f"{OUTPUT_GROUP_NAME} ({provider_name.upper()})"
 
@@ -253,24 +294,19 @@ def process_provider(provider_name, provider, epg_data):
         )
         lines.append(final_url)
 
-    with open(provider["output"], "w", encoding="utf-8") as f:
+    output_path = Path(__file__).parent / provider["output"]
+    with open(output_path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
 
-    print(f"   🎉 Gotovo! {len(unique)} kanala → {provider['output']}", file=sys.stderr)
-
-
-def resolve_tvg_id_by_name(channel_name, api_tvg, epg_data):
-    """Wrapper za resolve_tvg_id koji prima već izvučene vrijednosti."""
-    if api_tvg:
-        return api_tvg
-    epg = get_epg_id(channel_name, epg_data)
-    if epg:
-        return epg
-    synth = re.sub(r"[^A-Za-z0-9]", "", channel_name)
-    return f"{synth}.hr" if synth else ""
+    print(f"   🎉 Gotovo! {len(unique)} kanala → {output_path}", file=sys.stderr)
 
 
 def main():
+    print("=" * 60, file=sys.stderr)
+    print(f"🔧 Worker: {WORKER_BASE}", file=sys.stderr)
+    print(f"🔑 Key: {'da (' + str(len(SECRET_KEY)) + ' znakova)' if SECRET_KEY else 'ne (worker ne provjerava)'}", file=sys.stderr)
+    print("=" * 60, file=sys.stderr)
+
     epg_data = fetch_epg_data()
     for provider_name, provider in PROVIDERS.items():
         process_provider(provider_name, provider, epg_data)
