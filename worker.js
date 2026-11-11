@@ -1,20 +1,19 @@
 /**
- * Cloudflare Worker v5.0 - Geil + Vavoo + Oha
+ * Cloudflare Worker v5.1 - Geil + Vavoo + Oha
  *
- * v5.0 promjene:
- *  - GEIL: proxy mode umjesto 302 (fix za IP-bound token)
- *  - OHA: proxy default + ?mode=redirect fallback s IP spoofingom
- *  - proxyHLS: konfigurabilni referer/headers + src tracking
- *  - GEIL: region/language fallback (AT/de → US/en)
- *  - Bolja M3U8 detekcija (content-type + path + #EXTM3U u tijelu)
- *  - Detaljnije greške s URL-om i statusom
+ * v5.1 (FIX):
+ *  - KRITIČNO: isPlaylist više ne matcha sve /hls/ URL-ove (uzrok 502 na .ts)
+ *  - Detekcija playliste: content-type + ekstenzija + prvi bajtovi (#EXTM3U)
+ *  - Accept-Encoding: identity za binarne fajlove (nema gzip overhead)
+ *  - Bolji error handling (FETCH THREW s tipom/porukom)
+ *  - X-Worker-Debug header za dijagnostiku
+ *  - Content-Length limit (50MB) za ne-playliste
  *
- * Kako radi (Geil):
- *  1. Player → /manifest.m3u8?url=<geil-play>
- *  2. Worker → resolveGeilPlayUrl → CDN URL s tokenom (IP-bound na worker)
- *  3. Worker → fetch CDN URL (isti IP) → 200 M3U8
- *  4. Worker → prepiše URL-ove u M3U8 → /manifest.m3u8?url=<cdn-child>&src=<geil-play>
- *  5. Player → fetch prepisane URL-ove → worker proxy → 200 M3U8/segment
+ * v5.0:
+ *  - Geil: proxy umjesto 302 (IP-bound token fix)
+ *  - Oha: proxy default, ?mode=redirect s IP spoofingom
+ *  - proxyHLS: konfigurabilni referer + src tracking
+ *  - Geil: region fallback (AT/de → US/en)
  */
 
 const CORS_HEADERS = {
@@ -22,10 +21,11 @@ const CORS_HEADERS = {
   'Access-Control-Allow-Methods': 'GET, POST, OPTIONS, HEAD',
   'Access-Control-Allow-Headers': 'Content-Type, Range, User-Agent, Accept, Authorization, X-Requested-With',
   'Access-Control-Max-Age': '86400',
-  'Access-Control-Expose-Headers': 'Content-Length, Content-Range, Accept-Ranges, Location',
+  'Access-Control-Expose-Headers': 'Content-Length, Content-Range, Accept-Ranges, Location, X-Worker-Debug',
 };
 
 const SIG_TTL = 300;
+const MAX_BINARY_SIZE = 50 * 1024 * 1024; // 50MB safety limit
 
 const GEIL_HEADERS = {
   'User-Agent': 'Mozilla/5.0 (Linux; Android 14; SM-G998B Build/UP1A.231005.007; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/156.0.8078.47 Mobile Safari/537.36',
@@ -43,17 +43,17 @@ const GEIL_FALLBACK_LANGUAGE = 'en';
 
 // ---------- UTIL ----------
 
-function jsonResponse(obj, status = 200) {
+function jsonResponse(obj, status = 200, extraHeaders = {}) {
   return new Response(JSON.stringify(obj, null, 2), {
     status,
-    headers: { ...CORS_HEADERS, 'Content-Type': 'application/json; charset=utf-8' },
+    headers: { ...CORS_HEADERS, 'Content-Type': 'application/json; charset=utf-8', ...extraHeaders },
   });
 }
 
-function textResponse(msg, status = 200) {
+function textResponse(msg, status = 200, extraHeaders = {}) {
   return new Response(msg, {
     status,
-    headers: { ...CORS_HEADERS, 'Content-Type': 'text/plain; charset=utf-8' },
+    headers: { ...CORS_HEADERS, 'Content-Type': 'text/plain; charset=utf-8', ...extraHeaders },
   });
 }
 
@@ -168,6 +168,7 @@ class VavooExtractor {
     const streamUrl = await this.resolve(vUrl, ip);
     return await proxyHLS(streamUrl, request, workerOrigin, {
       referer: 'https://vavoo.to/',
+      debug: 'vavoo',
     });
   }
 }
@@ -183,7 +184,6 @@ async function resolveGeilPlayUrl(playUrl) {
         const data = await resp.json();
         return data.url || (Array.isArray(data) ? data[0]?.url : null);
       }
-      // Pokušaj bez X-Requested-With
       const fallbackHeaders = { ...GEIL_HEADERS };
       delete fallbackHeaders['X-Requested-With'];
       const resp2 = await fetch(resolveUrl, { headers: fallbackHeaders });
@@ -215,7 +215,6 @@ async function resolveOhaPlayUrl(playUrl, clientIp) {
     'Referer': 'https://oha.to/',
     'Origin': 'https://oha.to',
   };
-  // Opcionalno IP spoofing (korisno samo u redirect modu)
   if (clientIp) {
     headers['X-Forwarded-For'] = clientIp;
     headers['CF-Connecting-IP'] = clientIp;
@@ -238,15 +237,58 @@ async function resolveOhaPlayUrl(playUrl, clientIp) {
 
 // ---------- HLS PROXY ----------
 
+/**
+ * Detekcija je li odgovor playlist ILI binarni segment.
+ * KRITIČNO: /hls/ u URL-u NIJE dovoljan — mnogi .ts segmenti imaju /hls/ u putanji.
+ * Gledamo: Content-Type, ekstenziju, i (opcionalno) prve bajtove.
+ */
+function isPlaylistResponse(streamUrl, contentType) {
+  const ct = (contentType || '').toLowerCase();
+  const cleanUrl = streamUrl.split('?')[0].split('#')[0].toLowerCase();
+
+  // 1. Content-Type jasno kaže playlist
+  if (ct.includes('mpegurl') || ct.includes('application/x-mpegurl') ||
+      ct.includes('application/vnd.apple.mpegurl') || ct.includes('audio/mpegurl')) {
+    return true;
+  }
+
+  // 2. Ekstenzija .m3u8 ili .m3u
+  if (cleanUrl.endsWith('.m3u8') || cleanUrl.endsWith('.m3u')) {
+    return true;
+  }
+
+  // 3. Eksplicitno /hls/index.m3u8, /hls/master.m3u8, /playlist.m3u8 — sigurni slučajevi
+  if (cleanUrl.match(/\/(index|master|playlist|chunklist|media)\.m3u8?$/)) {
+    return true;
+  }
+
+  // 4. Content-Type jasno kaže binarni (video/audio/octet-stream)
+  if (ct.startsWith('video/') || ct.startsWith('audio/') ||
+      ct.includes('octet-stream') || ct.includes('mp2t')) {
+    return false;
+  }
+
+  // 5. Nepoznato — pretpostavi binarno (bolje ne dekodirati 2MB teksta nego poslati 2KB streama kao binary)
+  // Ali ako URL sadrži /hls/ i .m3u8 nismo uhvatili — vjerojatno je ipak playlist
+  // Fallback: gledamo ekstenziju
+  if (cleanUrl.match(/\.(ts|aac|key|mp4|m4s|m4a|vtt|webvtt|jpg|png|gif)(\?|$)/)) {
+    return false;
+  }
+
+  // Default: ako nije očito binarno, probaj kao playlist (sigurnije za master playliste bez ekstenzije)
+  return true;
+}
+
 async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
   const {
     referer = 'https://vavoo.to/',
     extraHeaders = {},
     srcUrl = null,
+    debug = 'generic',
   } = options;
 
   const fetchHeaders = {
-    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36',
+    'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
     'Accept': '*/*',
     'Referer': referer,
     ...extraHeaders,
@@ -254,48 +296,65 @@ async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
   const range = request.headers.get('Range');
   if (range) fetchHeaders['Range'] = range;
 
+  // Zahtijevaj identity encoding — sprječava gzip decompression memory overhead na segmentima
+  // (playliste su obično već plain text, pa nema razlike)
+  fetchHeaders['Accept-Encoding'] = 'identity';
+
   let response;
   try {
     response = await fetch(streamUrl, { headers: fetchHeaders });
   } catch (e) {
-    return textResponse(`Upstream fetch error: ${e.message}`, 502);
+    return textResponse(
+      `FETCH THREW [${debug}]\nError: ${e.name}: ${e.message}\nURL: ${streamUrl.substring(0, 300)}`,
+      502,
+      { 'X-Worker-Debug': 'fetch-threw' }
+    );
   }
 
   if (!response.ok) {
     const errText = await response.text().catch(() => '');
     return textResponse(
-      `Upstream returned ${response.status}\nURL: ${streamUrl}\nBody: ${errText.substring(0, 500)}`,
-      response.status
+      `UPSTREAM ${response.status} [${debug}]\nURL: ${streamUrl.substring(0, 300)}\nBody: ${errText.substring(0, 500)}`,
+      response.status,
+      { 'X-Worker-Debug': `upstream-${response.status}` }
     );
   }
 
   const contentType = (response.headers.get('Content-Type') || '').toLowerCase();
-  const cleanUrl = streamUrl.split('?')[0].toLowerCase();
-  const isPlaylist =
-    contentType.includes('mpegurl') ||
-    contentType.includes('m3u') ||
-    cleanUrl.endsWith('.m3u8') ||
-    cleanUrl.includes('/hls/') ||
-    cleanUrl.includes('/playlist');
+  const isPlaylist = isPlaylistResponse(streamUrl, contentType);
 
-  // Binary (segment, key, init.mp4...) → proslijedi bytes
+  // ===== BINARY PASSTHROUGH =====
   if (!isPlaylist) {
-    const headers = { ...CORS_HEADERS };
-    for (const k of ['Content-Type', 'Content-Length', 'Content-Range', 'Accept-Ranges']) {
+    const contentLength = parseInt(response.headers.get('Content-Length') || '0', 10);
+    if (contentLength > MAX_BINARY_SIZE) {
+      return textResponse(
+        `BINARY TOO LARGE [${debug}]: ${contentLength} bytes (limit ${MAX_BINARY_SIZE})`,
+        413,
+        { 'X-Worker-Debug': 'binary-too-large' }
+      );
+    }
+
+    const headers = { ...CORS_HEADERS, 'X-Worker-Debug': `binary-${contentType.split(';')[0] || 'unknown'}` };
+    for (const k of ['Content-Type', 'Content-Length', 'Content-Range', 'Accept-Ranges', 'Last-Modified', 'ETag']) {
       const v = response.headers.get(k);
       if (v) headers[k] = v;
     }
     return new Response(response.body, { status: response.status, headers });
   }
 
-  // Playlist → prepiši URL-ove
+  // ===== PLAYLIST REWRITE =====
   const text = await response.text();
 
+  // Ako Content-Type nije bio jasan, provjeri prve bajtove
   if (!text.includes('#EXTM3U')) {
-    // Content-type je rekao playlist, ali sadržaj nije — vrati kako je
+    // Nije playlist unatoč detekciji — vrati kako je (može biti greška ili plain text)
     return new Response(text, {
       status: 200,
-      headers: { ...CORS_HEADERS, 'Content-Type': contentType || 'text/plain' },
+      headers: {
+        ...CORS_HEADERS,
+        'Content-Type': contentType || 'text/plain',
+        'X-Worker-Debug': 'not-m3u8-content',
+      },
     });
   }
 
@@ -303,7 +362,11 @@ async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
   try { baseUrl = new URL(streamUrl); } catch {
     return new Response(text, {
       status: 200,
-      headers: { ...CORS_HEADERS, 'Content-Type': 'application/vnd.apple.mpegurl; charset=utf-8' },
+      headers: {
+        ...CORS_HEADERS,
+        'Content-Type': 'application/vnd.apple.mpegurl; charset=utf-8',
+        'X-Worker-Debug': 'bad-base-url',
+      },
     });
   }
 
@@ -313,7 +376,7 @@ async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
     const trimmed = line.trim();
     if (!trimmed) return line;
 
-    // URI="..." u tagovima (EXT-X-KEY, EXT-X-MAP, EXT-X-MEDIA...)
+    // URI="..." u tagovima (EXT-X-KEY, EXT-X-MAP, EXT-X-MEDIA, EXT-X-I-FRAME-STREAM-INF...)
     if (trimmed.includes('URI="')) {
       return trimmed.replace(/URI="([^"]*)"/g, (m, uri) => {
         if (!uri) return m;
@@ -333,7 +396,11 @@ async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
   });
 
   return new Response(rewritten.join('\n'), {
-    headers: { ...CORS_HEADERS, 'Content-Type': 'application/vnd.apple.mpegurl; charset=utf-8' },
+    headers: {
+      ...CORS_HEADERS,
+      'Content-Type': 'application/vnd.apple.mpegurl; charset=utf-8',
+      'X-Worker-Debug': `playlist-${rewritten.length}-lines`,
+    },
   });
 }
 
@@ -352,13 +419,14 @@ export default {
       // Health check
       if (url.pathname === '/' || url.pathname === '') {
         return jsonResponse({
-          name: 'Cloudflare Worker v5.0',
+          name: 'Cloudflare Worker v5.1',
           status: 'ok',
           providers: ['geil', 'vavoo', 'oha'],
-          modes: {
-            default: 'proxy (IP-bound token se rješava kroz worker)',
-            '?mode=redirect': '302 (za debug — vraća CDN URL direktno)',
-          },
+          fixes: [
+            'v5.1: isPlaylist ne matcha vise /hls/ u .ts segmentima',
+            'v5.1: Accept-Encoding identity za binarne fajlove',
+            'v5.1: X-Worker-Debug header za dijagnostiku',
+          ],
           endpoints: {
             playlist: '/manifest.m3u8?url=<provider-play-url>[&mode=proxy|redirect]',
             health: '/health',
@@ -367,7 +435,7 @@ export default {
       }
 
       if (url.pathname === '/health') {
-        return jsonResponse({ status: 'ok', ts: new Date().toISOString() });
+        return jsonResponse({ status: 'ok', version: '5.1', ts: new Date().toISOString() });
       }
 
       if (url.pathname === '/manifest.m3u8') {
@@ -377,7 +445,6 @@ export default {
 
         if (!targetUrl) return jsonResponse({ error: 'Missing url parameter' }, 400);
 
-        // Validacija da nije očiti SSRF
         try { new URL(targetUrl); } catch { return jsonResponse({ error: 'Invalid url parameter' }, 400); }
 
         // ===== OHA =====
@@ -388,12 +455,12 @@ export default {
             if (!streamUrl) return textResponse(`Oha resolve failed for: ${targetUrl}`, 502);
             return new Response(null, { status: 302, headers: { ...CORS_HEADERS, 'Location': streamUrl } });
           }
-          // proxy mode (bez spoofinga — token vezan na worker)
           const streamUrl = await resolveOhaPlayUrl(targetUrl, null);
           if (!streamUrl) return textResponse(`Oha resolve failed for: ${targetUrl}`, 502);
           return await proxyHLS(streamUrl, request, workerOrigin, {
             referer: 'https://oha.to/',
             srcUrl: targetUrl,
+            debug: 'oha',
           });
         }
 
@@ -402,6 +469,7 @@ export default {
           return await proxyHLS(targetUrl, request, workerOrigin, {
             referer: 'https://oha.to/',
             srcUrl: srcUrl,
+            debug: 'oha-child',
           });
         }
 
@@ -417,6 +485,7 @@ export default {
           return await proxyHLS(streamUrl, request, workerOrigin, {
             referer: 'https://geil.to/',
             srcUrl: targetUrl,
+            debug: 'geil',
           });
         }
 
@@ -425,6 +494,7 @@ export default {
           return await proxyHLS(targetUrl, request, workerOrigin, {
             referer: 'https://geil.to/',
             srcUrl: srcUrl,
+            debug: 'geil-child',
           });
         }
 
@@ -436,7 +506,9 @@ export default {
         }
 
         // ===== FALLBACK =====
-        return await proxyHLS(targetUrl, request, workerOrigin);
+        return await proxyHLS(targetUrl, request, workerOrigin, {
+          debug: 'fallback',
+        });
       }
 
       return jsonResponse({ error: 'Not found', path: url.pathname }, 404);
