@@ -3,7 +3,7 @@ name: Auto-Update M3U Lists
 on:
   schedule:
     - cron: '0 */6 * * *' # Svaki dan u ponoć
-  workflow_dispatch: # Ručno pokretanje
+  workflow_dispatch: # 4 puta dnevno
 
 permissions:
   contents: write
