@@ -59,12 +59,18 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F184747089
 #EXTINF:-1 tvg-id="CrimeInvestigation.hr" tvg-name="CRIME+ INVESTIGATION" tvg-logo="https://geil.to/live2/logo/115056047.png" group-title="CROATIA (GEIL)",CRIME+ INVESTIGATION
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F115056047
+#EXTINF:-1 tvg-id="CroMaxSelect3.hr" tvg-name="CRO MAX SELECT 3" tvg-logo="https://geil.to/live2/logo/2043497956.png" group-title="CROATIA (GEIL)",CRO MAX SELECT 3
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2043497956
 #EXTINF:-1 tvg-id="CroMaxSelect5.hr" tvg-name="CRO MAX SELECT 5" tvg-logo="https://geil.to/live2/logo/4136482884.png" group-title="CROATIA (GEIL)",CRO MAX SELECT 5
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4136482884
 #EXTINF:-1 tvg-id="DaVinci.hr" tvg-name="DA VINCI" tvg-logo="https://geil.to/live2/logo/73167267.png" group-title="CROATIA (GEIL)",DA VINCI
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F73167267
 #EXTINF:-1 tvg-id="Dalmacija.hr" tvg-name="DALMACIJA" group-title="CROATIA (GEIL)",DALMACIJA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3805727741
+#EXTINF:-1 tvg-id="DiscoveryWorld.hr" tvg-name="DISCOVERY WORLD" tvg-logo="https://geil.to/live2/logo/3102386342.png" group-title="CROATIA (GEIL)",DISCOVERY WORLD
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3102386342
+#EXTINF:-1 tvg-id="Docubox.hr" tvg-name="DOCUBOX" tvg-logo="https://geil.to/live2/logo/2995435119.png" group-title="CROATIA (GEIL)",DOCUBOX
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2995435119
 #EXTINF:-1 tvg-id="DokuTV.hr" tvg-name="DOKU TV" tvg-logo="https://geil.to/live2/logo/3277456770.png" group-title="CROATIA (GEIL)",DOKU TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3277456770
 #EXTINF:-1 tvg-id="Doma.hr" tvg-name="DOMA" tvg-logo="https://geil.to/live2/logo/1628933788.png" group-title="CROATIA (GEIL)",DOMA
@@ -193,10 +199,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1719659925
 #EXTINF:-1 tvg-id="SportKlub1.hr" tvg-name="SPORT KLUB 1" tvg-logo="https://geil.to/live2/logo/478362278.png" group-title="CROATIA (GEIL)",SPORT KLUB 1
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F478362278
-#EXTINF:-1 tvg-id="SportKlub11.hr" tvg-name="SPORT KLUB 11" group-title="CROATIA (GEIL)",SPORT KLUB 11
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3973047359
-#EXTINF:-1 tvg-id="SportKlub12.hr" tvg-name="SPORT KLUB 12" group-title="CROATIA (GEIL)",SPORT KLUB 12
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2876219119
+#EXTINF:-1 tvg-id="SportKlub10.hr" tvg-name="SPORT KLUB 10" group-title="CROATIA (GEIL)",SPORT KLUB 10
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3517959567
 #EXTINF:-1 tvg-id="SportKlub2.hr" tvg-name="SPORT KLUB 2" tvg-logo="https://geil.to/live2/logo/1529036918.png" group-title="CROATIA (GEIL)",SPORT KLUB 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1529036918
 #EXTINF:-1 tvg-id="SportKlub3.hr" tvg-name="SPORT KLUB 3" tvg-logo="https://geil.to/live2/logo/1715694022.png" group-title="CROATIA (GEIL)",SPORT KLUB 3
@@ -207,6 +211,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3909327974
 #EXTINF:-1 tvg-id="SportKlub6.hr" tvg-name="SPORT KLUB 6" group-title="CROATIA (GEIL)",SPORT KLUB 6
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2929977014
+#EXTINF:-1 tvg-id="SportKlub7.hr" tvg-name="SPORT KLUB 7" group-title="CROATIA (GEIL)",SPORT KLUB 7
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2479083270
 #EXTINF:-1 tvg-id="SportKlub8.hr" tvg-name="SPORT KLUB 8" group-title="CROATIA (GEIL)",SPORT KLUB 8
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F294869207
 #EXTINF:-1 tvg-id="SportKlub9.hr" tvg-name="SPORT KLUB 9" group-title="CROATIA (GEIL)",SPORT KLUB 9
@@ -219,6 +225,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4188118052
 #EXTINF:-1 tvg-id="Trend.hr" tvg-name="TREND" group-title="CROATIA (GEIL)",TREND
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2454412479
+#EXTINF:-1 tvg-id="TvBanovina.hr" tvg-name="TV BANOVINA" tvg-logo="https://geil.to/live2/logo/3395291540.png" group-title="CROATIA (GEIL)",TV BANOVINA
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3395291540
 #EXTINF:-1 tvg-id="TvTrendKarlovac.hr" tvg-name="TV TREND KARLOVAC" tvg-logo="https://geil.to/live2/logo/1351555871.png" group-title="CROATIA (GEIL)",TV TREND KARLOVAC
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1351555871
 #EXTINF:-1 tvg-id="ViasatExplore.hr" tvg-name="VIASAT EXPLORE" tvg-logo="https://geil.to/live2/logo/447784107.png" group-title="CROATIA (GEIL)",VIASAT EXPLORE
