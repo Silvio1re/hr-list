@@ -21,8 +21,6 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Fl
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1673343890
 #EXTINF:-1 tvg-id="ArenaSport6.hr" tvg-name="ARENA SPORT 6" tvg-logo="https://oha.to/live2/logo/605899074.png" group-title="CROATIA (OHA)",ARENA SPORT 6
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F605899074
-#EXTINF:-1 tvg-id="ArenaSport7.hr" tvg-name="ARENA SPORT 7" tvg-logo="https://oha.to/live2/logo/427647218.png" group-title="CROATIA (OHA)",ARENA SPORT 7
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F427647218
 #EXTINF:-1 tvg-id="ArenaSport8.hr" tvg-name="ARENA SPORT 8" tvg-logo="https://oha.to/live2/logo/2603480867.png" group-title="CROATIA (OHA)",ARENA SPORT 8
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2603480867
 #EXTINF:-1 tvg-id="ArenaSport9.hr" tvg-name="ARENA SPORT 9" tvg-logo="https://oha.to/live2/logo/2790121107.png" group-title="CROATIA (OHA)",ARENA SPORT 9
@@ -69,6 +67,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Fl
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3805727741
 #EXTINF:-1 tvg-id="DiscoveryWorld.hr" tvg-name="DISCOVERY WORLD" tvg-logo="https://oha.to/live2/logo/3102386342.png" group-title="CROATIA (OHA)",DISCOVERY WORLD
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3102386342
+#EXTINF:-1 tvg-id="Docubox.hr" tvg-name="DOCUBOX" tvg-logo="https://oha.to/live2/logo/2995435119.png" group-title="CROATIA (OHA)",DOCUBOX
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2995435119
 #EXTINF:-1 tvg-id="DokuTV.hr" tvg-name="DOKU TV" tvg-logo="https://oha.to/live2/logo/3277456770.png" group-title="CROATIA (OHA)",DOKU TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3277456770
 #EXTINF:-1 tvg-id="Doma.hr" tvg-name="DOMA" tvg-logo="https://oha.to/live2/logo/1628933788.png" group-title="CROATIA (OHA)",DOMA
