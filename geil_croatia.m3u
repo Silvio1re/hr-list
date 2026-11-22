@@ -89,6 +89,10 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1142487290
 #EXTINF:-1 tvg-id="Hbo3.hr" tvg-name="HBO 3" tvg-logo="https://geil.to/live2/logo/2037961034.png" group-title="CROATIA (GEIL)",HBO 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2037961034
+#EXTINF:-1 tvg-id="HboAdria.hr" tvg-name="HBO ADRIA" tvg-logo="https://geil.to/live2/logo/1535244980.png" group-title="CROATIA (GEIL)",HBO ADRIA
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1535244980
+#EXTINF:-1 tvg-id="History.hr" tvg-name="HISTORY" tvg-logo="https://geil.to/live2/logo/907759413.png" group-title="CROATIA (GEIL)",HISTORY
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F907759413
 #EXTINF:-1 tvg-id="History2.hr" tvg-name="HISTORY 2" tvg-logo="https://geil.to/live2/logo/2428853789.png" group-title="CROATIA (GEIL)",HISTORY 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2428853789
 #EXTINF:-1 tvg-id="HRT1.hr" tvg-name="HRT 1" tvg-logo="https://geil.to/live2/logo/450526005.png" group-title="CROATIA (GEIL)",HRT 1
@@ -201,6 +205,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3909327974
 #EXTINF:-1 tvg-id="SportKlub6.hr" tvg-name="SPORT KLUB 6" group-title="CROATIA (GEIL)",SPORT KLUB 6
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2929977014
+#EXTINF:-1 tvg-id="SportKlub7.hr" tvg-name="SPORT KLUB 7" group-title="CROATIA (GEIL)",SPORT KLUB 7
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2479083270
 #EXTINF:-1 tvg-id="SportKlub8.hr" tvg-name="SPORT KLUB 8" group-title="CROATIA (GEIL)",SPORT KLUB 8
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F294869207
 #EXTINF:-1 tvg-id="SportKlub9.hr" tvg-name="SPORT KLUB 9" group-title="CROATIA (GEIL)",SPORT KLUB 9
