@@ -15,6 +15,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3516788610
 #EXTINF:-1 tvg-id="ArenaSport3.hr" tvg-name="ARENA SPORT 3" tvg-logo="https://geil.to/live2/logo/3976054322.png" group-title="CROATIA (GEIL)",ARENA SPORT 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3976054322
+#EXTINF:-1 tvg-id="ArenaSport4.hr" tvg-name="ARENA SPORT 4" tvg-logo="https://geil.to/live2/logo/1591548450.png" group-title="CROATIA (GEIL)",ARENA SPORT 4
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1591548450
 #EXTINF:-1 tvg-id="ArenaSport5.hr" tvg-name="ARENA SPORT 5" tvg-logo="https://geil.to/live2/logo/1673343890.png" group-title="CROATIA (GEIL)",ARENA SPORT 5
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1673343890
 #EXTINF:-1 tvg-id="ArenaSport6.hr" tvg-name="ARENA SPORT 6" tvg-logo="https://geil.to/live2/logo/605899074.png" group-title="CROATIA (GEIL)",ARENA SPORT 6
