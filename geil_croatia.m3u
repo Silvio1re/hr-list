@@ -173,6 +173,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1164533478
 #EXTINF:-1 tvg-id="PlavaVinkovacka.hr" tvg-name="PLAVA VINKOVAČKA" tvg-logo="https://geil.to/live2/logo/4087602151.png" group-title="CROATIA (GEIL)",PLAVA VINKOVAČKA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4087602151
+#EXTINF:-1 tvg-id="PoljoprivrednaTV.hr" tvg-name="POLJOPRIVREDNA TV" tvg-logo="https://geil.to/live2/logo/2536349902.png" group-title="CROATIA (GEIL)",POLJOPRIVREDNA TV
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2536349902
 #EXTINF:-1 tvg-id="RTL.hr" tvg-name="RTL" tvg-logo="https://geil.to/live2/logo/4154768953.png" group-title="CROATIA (GEIL)",RTL
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4154768953
 #EXTINF:-1 tvg-id="RTL2.hr" tvg-name="RTL 2" tvg-logo="https://geil.to/live2/logo/4140438052.png" group-title="CROATIA (GEIL)",RTL 2
@@ -209,6 +211,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3909327974
 #EXTINF:-1 tvg-id="SportKlub6.hr" tvg-name="SPORT KLUB 6" group-title="CROATIA (GEIL)",SPORT KLUB 6
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2929977014
+#EXTINF:-1 tvg-id="SportKlub7.hr" tvg-name="SPORT KLUB 7" group-title="CROATIA (GEIL)",SPORT KLUB 7
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2479083270
 #EXTINF:-1 tvg-id="SportKlub8.hr" tvg-name="SPORT KLUB 8" group-title="CROATIA (GEIL)",SPORT KLUB 8
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F294869207
 #EXTINF:-1 tvg-id="SportKlub9.hr" tvg-name="SPORT KLUB 9" group-title="CROATIA (GEIL)",SPORT KLUB 9
