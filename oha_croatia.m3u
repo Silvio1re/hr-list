@@ -65,6 +65,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Fl
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F4136482884
 #EXTINF:-1 tvg-id="DaVinci.hr" tvg-name="DA VINCI" tvg-logo="https://oha.to/live2/logo/73167267.png" group-title="CROATIA (OHA)",DA VINCI
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F73167267
+#EXTINF:-1 tvg-id="Dalmacija.hr" tvg-name="DALMACIJA" group-title="CROATIA (OHA)",DALMACIJA
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3805727741
 #EXTINF:-1 tvg-id="DiscoveryWorld.hr" tvg-name="DISCOVERY WORLD" tvg-logo="https://oha.to/live2/logo/3102386342.png" group-title="CROATIA (OHA)",DISCOVERY WORLD
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3102386342
 #EXTINF:-1 tvg-id="Docubox.hr" tvg-name="DOCUBOX" tvg-logo="https://oha.to/live2/logo/2995435119.png" group-title="CROATIA (OHA)",DOCUBOX
@@ -125,6 +127,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Fl
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F888503192
 #EXTINF:-1 tvg-id="KreatorTV.hr" tvg-name="KREATOR TV" group-title="CROATIA (OHA)",KREATOR TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2312065053
+#EXTINF:-1 tvg-id="LaudatoTV.hr" tvg-name="LAUDATO TV" tvg-logo="https://oha.to/live2/logo/2418852749.png" group-title="CROATIA (OHA)",LAUDATO TV
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2418852749
 #EXTINF:-1 tvg-id="LibertasTV.hr" tvg-name="LIBERTAS TV" group-title="CROATIA (OHA)",LIBERTAS TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2189644056
 #EXTINF:-1 tvg-id="Loviribolov.rs" tvg-name="LOV I RIBOLOV" tvg-logo="https://oha.to/live2/logo/2851193921.png" group-title="CROATIA (OHA)",LOV I RIBOLOV
@@ -175,6 +179,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Fl
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F4154768953
 #EXTINF:-1 tvg-id="RTL2.hr" tvg-name="RTL 2" tvg-logo="https://oha.to/live2/logo/4140438052.png" group-title="CROATIA (OHA)",RTL 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F4140438052
+#EXTINF:-1 tvg-id="RTLAdria.hr" tvg-name="RTL ADRIA" tvg-logo="https://oha.to/live2/logo/2937984085.png" group-title="CROATIA (OHA)",RTL ADRIA
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2937984085
 #EXTINF:-1 tvg-id="RTLCrime.hr" tvg-name="RTL CRIME" tvg-logo="https://oha.to/live2/logo/821307549.png" group-title="CROATIA (OHA)",RTL CRIME
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F821307549
 #EXTINF:-1 tvg-id="RTLCroatiaWorld.hr" tvg-name="RTL CROATIA WORLD" tvg-logo="https://oha.to/live2/logo/589720137.png" group-title="CROATIA (OHA)",RTL CROATIA WORLD
