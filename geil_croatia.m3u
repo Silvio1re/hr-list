@@ -33,6 +33,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2895162225
 #EXTINF:-1 tvg-id="AxnSpin.hr" tvg-name="AXN SPIN" tvg-logo="https://geil.to/live2/logo/3438430055.png" group-title="CROATIA (GEIL)",AXN SPIN
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3438430055
+#EXTINF:-1 tvg-id="BabyTv.hr" tvg-name="BABY TV" tvg-logo="https://geil.to/live2/logo/3458882662.png" group-title="CROATIA (GEIL)",BABY TV
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3458882662
 #EXTINF:-1 tvg-id="CbsReality.hr" tvg-name="CBS REALITY" tvg-logo="https://geil.to/live2/logo/2983893657.png" group-title="CROATIA (GEIL)",CBS REALITY
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2983893657
 #EXTINF:-1 tvg-id="Cinemax.hr" tvg-name="CINEMAX" tvg-logo="https://geil.to/live2/logo/3608745038.png" group-title="CROATIA (GEIL)",CINEMAX
@@ -57,6 +59,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F184747089
 #EXTINF:-1 tvg-id="CrimeInvestigation.hr" tvg-name="CRIME+ INVESTIGATION" tvg-logo="https://geil.to/live2/logo/115056047.png" group-title="CROATIA (GEIL)",CRIME+ INVESTIGATION
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F115056047
+#EXTINF:-1 tvg-id="CroMaxSelect3.hr" tvg-name="CRO MAX SELECT 3" tvg-logo="https://geil.to/live2/logo/2043497956.png" group-title="CROATIA (GEIL)",CRO MAX SELECT 3
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2043497956
 #EXTINF:-1 tvg-id="CroMaxSelect5.hr" tvg-name="CRO MAX SELECT 5" tvg-logo="https://geil.to/live2/logo/4136482884.png" group-title="CROATIA (GEIL)",CRO MAX SELECT 5
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4136482884
 #EXTINF:-1 tvg-id="DaVinci.hr" tvg-name="DA VINCI" tvg-logo="https://geil.to/live2/logo/73167267.png" group-title="CROATIA (GEIL)",DA VINCI
@@ -65,8 +69,6 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3805727741
 #EXTINF:-1 tvg-id="DiscoveryWorld.hr" tvg-name="DISCOVERY WORLD" tvg-logo="https://geil.to/live2/logo/3102386342.png" group-title="CROATIA (GEIL)",DISCOVERY WORLD
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3102386342
-#EXTINF:-1 tvg-id="Docubox.hr" tvg-name="DOCUBOX" tvg-logo="https://geil.to/live2/logo/2995435119.png" group-title="CROATIA (GEIL)",DOCUBOX
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2995435119
 #EXTINF:-1 tvg-id="DokuTV.hr" tvg-name="DOKU TV" tvg-logo="https://geil.to/live2/logo/3277456770.png" group-title="CROATIA (GEIL)",DOKU TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3277456770
 #EXTINF:-1 tvg-id="Doma.hr" tvg-name="DOMA" tvg-logo="https://geil.to/live2/logo/1628933788.png" group-title="CROATIA (GEIL)",DOMA
@@ -83,8 +85,6 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2403774632
 #EXTINF:-1 tvg-id="HajdukTv.hr" tvg-name="HAJDUK TV" group-title="CROATIA (GEIL)",HAJDUK TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3140991496
-#EXTINF:-1 tvg-id="Hbo.hr" tvg-name="HBO" tvg-logo="https://geil.to/live2/logo/2787501807.png" group-title="CROATIA (GEIL)",HBO
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2787501807
 #EXTINF:-1 tvg-id="Hbo2.hr" tvg-name="HBO 2" tvg-logo="https://geil.to/live2/logo/1142487290.png" group-title="CROATIA (GEIL)",HBO 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1142487290
 #EXTINF:-1 tvg-id="Hbo3.hr" tvg-name="HBO 3" tvg-logo="https://geil.to/live2/logo/2037961034.png" group-title="CROATIA (GEIL)",HBO 3
