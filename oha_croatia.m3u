@@ -35,8 +35,6 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Fl
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3438430055
 #EXTINF:-1 tvg-id="BabyTv.hr" tvg-name="BABY TV" tvg-logo="https://oha.to/live2/logo/3458882662.png" group-title="CROATIA (OHA)",BABY TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3458882662
-#EXTINF:-1 tvg-id="CbsReality.hr" tvg-name="CBS REALITY" tvg-logo="https://oha.to/live2/logo/2983893657.png" group-title="CROATIA (OHA)",CBS REALITY
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2983893657
 #EXTINF:-1 tvg-id="Cinemax.hr" tvg-name="CINEMAX" tvg-logo="https://oha.to/live2/logo/3608745038.png" group-title="CROATIA (OHA)",CINEMAX
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3608745038
 #EXTINF:-1 tvg-id="Cinemax2.hr" tvg-name="CINEMAX 2" tvg-logo="https://oha.to/live2/logo/2696386398.png" group-title="CROATIA (OHA)",CINEMAX 2
@@ -59,6 +57,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Fl
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F184747089
 #EXTINF:-1 tvg-id="CrimeInvestigation.hr" tvg-name="CRIME+ INVESTIGATION" tvg-logo="https://oha.to/live2/logo/115056047.png" group-title="CROATIA (OHA)",CRIME+ INVESTIGATION
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F115056047
+#EXTINF:-1 tvg-id="CroMaxSelect3.hr" tvg-name="CRO MAX SELECT 3" tvg-logo="https://oha.to/live2/logo/2043497956.png" group-title="CROATIA (OHA)",CRO MAX SELECT 3
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2043497956
 #EXTINF:-1 tvg-id="CroMaxSelect5.hr" tvg-name="CRO MAX SELECT 5" tvg-logo="https://oha.to/live2/logo/4136482884.png" group-title="CROATIA (OHA)",CRO MAX SELECT 5
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F4136482884
 #EXTINF:-1 tvg-id="DaVinci.hr" tvg-name="DA VINCI" tvg-logo="https://oha.to/live2/logo/73167267.png" group-title="CROATIA (OHA)",DA VINCI
@@ -225,6 +225,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Fl
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F4188118052
 #EXTINF:-1 tvg-id="TvBanovina.hr" tvg-name="TV BANOVINA" tvg-logo="https://oha.to/live2/logo/3395291540.png" group-title="CROATIA (OHA)",TV BANOVINA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3395291540
+#EXTINF:-1 tvg-id="TvTrendKarlovac.hr" tvg-name="TV TREND KARLOVAC" tvg-logo="https://oha.to/live2/logo/1351555871.png" group-title="CROATIA (OHA)",TV TREND KARLOVAC
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1351555871
 #EXTINF:-1 tvg-id="ViasatExplore.hr" tvg-name="VIASAT EXPLORE" tvg-logo="https://oha.to/live2/logo/447784107.png" group-title="CROATIA (OHA)",VIASAT EXPLORE
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F447784107
 #EXTINF:-1 tvg-id="ViasatKinoPremiere.hr" tvg-name="VIASAT KINO PREMIERE" tvg-logo="https://oha.to/live2/logo/1104725480.png" group-title="CROATIA (OHA)",VIASAT KINO PREMIERE
