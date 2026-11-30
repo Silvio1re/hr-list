@@ -231,6 +231,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Fl
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1351555871
 #EXTINF:-1 tvg-id="ViasatExplore.hr" tvg-name="VIASAT EXPLORE" tvg-logo="https://oha.to/live2/logo/447784107.png" group-title="CROATIA (OHA)",VIASAT EXPLORE
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F447784107
+#EXTINF:-1 tvg-id="ViasatHistory.hr" tvg-name="VIASAT HISTORY" tvg-logo="https://oha.to/live2/logo/713781154.png" group-title="CROATIA (OHA)",VIASAT HISTORY
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F713781154
 #EXTINF:-1 tvg-id="ViasatKinoPremiere.hr" tvg-name="VIASAT KINO PREMIERE" tvg-logo="https://oha.to/live2/logo/1104725480.png" group-title="CROATIA (OHA)",VIASAT KINO PREMIERE
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1104725480
 #EXTINF:-1 tvg-id="ViasatNature.hr" tvg-name="VIASAT NATURE" tvg-logo="https://oha.to/live2/logo/3720298581.png" group-title="CROATIA (OHA)",VIASAT NATURE
