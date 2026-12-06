@@ -73,6 +73,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Fl
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3277456770
 #EXTINF:-1 tvg-id="Doma.hr" tvg-name="DOMA" tvg-logo="https://oha.to/live2/logo/1628933788.png" group-title="CROATIA (OHA)",DOMA
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1628933788
+#EXTINF:-1 tvg-id="E.hr" tvg-name="E!" tvg-logo="https://oha.to/live2/logo/3234357806.png" group-title="CROATIA (OHA)",E!
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3234357806
 #EXTINF:-1 tvg-id="Ebs.hr" tvg-name="EBS+" group-title="CROATIA (OHA)",EBS+
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F641000389
 #EXTINF:-1 tvg-id="FoxChannel.hr" tvg-name="FOX CHANNEL" tvg-logo="https://oha.to/live2/logo/2950728558.png" group-title="CROATIA (OHA)",FOX CHANNEL
@@ -123,6 +125,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Fl
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1905749171
 #EXTINF:-1 tvg-id="Klasik.hr" tvg-name="KLASIK TV" tvg-logo="https://oha.to/live2/logo/888503192.png" group-title="CROATIA (OHA)",KLASIK TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F888503192
+#EXTINF:-1 tvg-id="KreatorTV.hr" tvg-name="KREATOR TV" group-title="CROATIA (OHA)",KREATOR TV
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2312065053
 #EXTINF:-1 tvg-id="LaudatoTV.hr" tvg-name="LAUDATO TV" tvg-logo="https://oha.to/live2/logo/2418852749.png" group-title="CROATIA (OHA)",LAUDATO TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2418852749
 #EXTINF:-1 tvg-id="LibertasTV.hr" tvg-name="LIBERTAS TV" group-title="CROATIA (OHA)",LIBERTAS TV
