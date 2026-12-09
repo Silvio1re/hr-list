@@ -59,8 +59,6 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Fl
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F115056047
 #EXTINF:-1 tvg-id="CroMaxSelect3.hr" tvg-name="CRO MAX SELECT 3" tvg-logo="https://oha.to/live2/logo/2043497956.png" group-title="CROATIA (OHA)",CRO MAX SELECT 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2043497956
-#EXTINF:-1 tvg-id="CroMaxSelect5.hr" tvg-name="CRO MAX SELECT 5" tvg-logo="https://oha.to/live2/logo/4136482884.png" group-title="CROATIA (OHA)",CRO MAX SELECT 5
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F4136482884
 #EXTINF:-1 tvg-id="DaVinci.hr" tvg-name="DA VINCI" tvg-logo="https://oha.to/live2/logo/73167267.png" group-title="CROATIA (OHA)",DA VINCI
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F73167267
 #EXTINF:-1 tvg-id="Dalmacija.hr" tvg-name="DALMACIJA" group-title="CROATIA (OHA)",DALMACIJA
