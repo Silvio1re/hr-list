@@ -13,8 +13,6 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Fl
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1811236133
 #EXTINF:-1 tvg-id="ArenaSport2.hr" tvg-name="ARENA SPORT 2" tvg-logo="https://oha.to/live2/logo/3516788610.png" group-title="CROATIA (OHA)",ARENA SPORT 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3516788610
-#EXTINF:-1 tvg-id="ArenaSport3.hr" tvg-name="ARENA SPORT 3" tvg-logo="https://oha.to/live2/logo/3976054322.png" group-title="CROATIA (OHA)",ARENA SPORT 3
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3976054322
 #EXTINF:-1 tvg-id="ArenaSport4.hr" tvg-name="ARENA SPORT 4" tvg-logo="https://oha.to/live2/logo/1591548450.png" group-title="CROATIA (OHA)",ARENA SPORT 4
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1591548450
 #EXTINF:-1 tvg-id="ArenaSport5.hr" tvg-name="ARENA SPORT 5" tvg-logo="https://oha.to/live2/logo/1673343890.png" group-title="CROATIA (OHA)",ARENA SPORT 5
@@ -75,8 +73,6 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Fl
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1628933788
 #EXTINF:-1 tvg-id="E.hr" tvg-name="E!" tvg-logo="https://oha.to/live2/logo/3234357806.png" group-title="CROATIA (OHA)",E!
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3234357806
-#EXTINF:-1 tvg-id="Ebs.hr" tvg-name="EBS+" group-title="CROATIA (OHA)",EBS+
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F641000389
 #EXTINF:-1 tvg-id="FoxChannel.hr" tvg-name="FOX CHANNEL" tvg-logo="https://oha.to/live2/logo/2950728558.png" group-title="CROATIA (OHA)",FOX CHANNEL
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2950728558
 #EXTINF:-1 tvg-id="FoxCrime.hr" tvg-name="FOX CRIME" tvg-logo="https://oha.to/live2/logo/669981290.png" group-title="CROATIA (OHA)",FOX CRIME
@@ -203,6 +199,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Fl
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F478362278
 #EXTINF:-1 tvg-id="SportKlub10.hr" tvg-name="SPORT KLUB 10" group-title="CROATIA (OHA)",SPORT KLUB 10
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3517959567
+#EXTINF:-1 tvg-id="SportKlub11.hr" tvg-name="SPORT KLUB 11" group-title="CROATIA (OHA)",SPORT KLUB 11
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3973047359
 #EXTINF:-1 tvg-id="SportKlub2.hr" tvg-name="SPORT KLUB 2" tvg-logo="https://oha.to/live2/logo/1529036918.png" group-title="CROATIA (OHA)",SPORT KLUB 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1529036918
 #EXTINF:-1 tvg-id="SportKlub3.hr" tvg-name="SPORT KLUB 3" tvg-logo="https://oha.to/live2/logo/1715694022.png" group-title="CROATIA (OHA)",SPORT KLUB 3
