@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Multi-Provider M3U Generator (Geil.to + Oha.to)
+Multi-Provider M3U Generator (Geil.to + Oha.to + Vuma)
 Generiše odvojene M3U liste za svakog provajdera.
 
-v2.1 popravke (u odnosu na v2.0):
-  - WORKER_BASE i SECRET_KEY iz .env fajla (nikad u kodu!)
-  - Ako SECRET_KEY nije postavljen, radi bez keya (kompatibilno s workerom v5.1)
-  - Uklonjena dupla funkcija resolve_tvg_id / resolve_tvg_id_by_name
-  - Bolje poruke o greškama pri pokretanju
+v2.2 popravke:
+  - Dodan Vuma provajder (131.123.43.89)
+  - Vuma koristi filter u Pythonu (katalog ne podržava filter[group])
+  - Per-provider groups / fallback_groups override
+  - provider_param za Worker (?provider=vuma)
+  - group-title koristi stvarnu grupu (npr. BALKANS)
 """
 
 import os
@@ -78,7 +79,18 @@ PROVIDERS = {
         "referer": "https://oha.to/",
         "base": "https://oha.to",
         "output": "oha_croatia.m3u",
-    }
+    },
+    "vuma": {
+        "catalog": "http://131.123.43.89/live/catalog/live/channels.json",
+        "play": "https://www.vavoo.to/live/play/",
+        "referer": "http://131.123.43.89/",
+        "base": "http://131.123.43.89",
+        "output": "vuma_balkans.m3u",
+        "filter_in_python": True,     # Vuma ne podržava filter[group]
+        "groups": ["Balkans"],        # override — Vuma nema Hrvatsku
+        "fallback_groups": [],        # ne treba fallback
+        "provider_param": "vuma",     # Worker hint (?provider=vuma)
+    },
 }
 
 
@@ -93,6 +105,22 @@ def fetch_channels_for_group(provider, group):
         "Referer": provider["referer"],
         "Origin": provider["referer"].rstrip("/"),
     }
+
+    # Vuma: dohvati sve, filtriraj po tags u Pythonu
+    if provider.get("filter_in_python"):
+        try:
+            r = requests.get(provider["catalog"], headers=headers, timeout=30)
+            if r.status_code != 200:
+                print(f"   ⚠️ HTTP {r.status_code} za '{group}'", file=sys.stderr)
+                return []
+            data = r.json()
+            items = data.get("items") if isinstance(data, dict) else data
+            return [it for it in (items or []) if group in (it.get("tags") or [])]
+        except Exception as e:
+            print(f"   ⚠️ Greška za '{group}': {e}", file=sys.stderr)
+            return []
+
+    # Geil / Oha — postojeća logika
     params = {
         "region": REGION,
         "language": LANGUAGE,
@@ -220,6 +248,8 @@ def build_proxy_url(provider, channel_id):
     """Gradi URL do workera. Ako je SECRET_KEY postavljen, dodaje ga u URL."""
     play_url = f"{provider['play']}{channel_id}"
     base = f"{WORKER_BASE}{PROXY_PATH}?url={quote(play_url, safe='')}"
+    if provider.get("provider_param"):
+        base += f"&provider={quote(provider['provider_param'], safe='')}"
     if SECRET_KEY:
         base += f"&key={quote(SECRET_KEY, safe='')}"
     return base
@@ -228,11 +258,14 @@ def build_proxy_url(provider, channel_id):
 # ---------- PROCESSING ----------
 
 def process_provider(provider_name, provider, epg_data):
+    target_groups = provider.get("groups", TARGET_GROUPS)
+    fallback_groups = provider.get("fallback_groups", FALLBACK_GROUPS)
+
     print(f"\n📡 Obrađujem provajdera: {provider_name.upper()}", file=sys.stderr)
     all_channels = []
     used_group = None
 
-    for group in TARGET_GROUPS:
+    for group in target_groups:
         print(f"   Dohvaćam grupu: {group}...", file=sys.stderr)
         items = fetch_channels_for_group(provider, group)
         if items:
@@ -252,8 +285,8 @@ def process_provider(provider_name, provider, epg_data):
             print(f"   ⚠️ Nema kanala za '{group}'", file=sys.stderr)
         time.sleep(0.3)
 
-    if not all_channels:
-        for group in FALLBACK_GROUPS:
+    if not all_channels and fallback_groups:
+        for group in fallback_groups:
             print(f"   Fallback: {group}...", file=sys.stderr)
             items = fetch_channels_for_group(provider, group)
             if items:
@@ -281,12 +314,15 @@ def process_provider(provider_name, provider, epg_data):
 
     print(f"   ✅ Ukupno: {len(unique)} kanala (grupa: {used_group})", file=sys.stderr)
 
+    # group-title koristi stvarnu grupu (npr. BALKANS za Vumu)
+    output_group = provider.get("output_group_name") or (used_group or OUTPUT_GROUP_NAME).upper()
+
     lines = [f'#EXTM3U url-tvg="{EPG_URL}" x-tvg-url="{EPG_URL}"']
     for ch in unique:
         final_url = build_proxy_url(provider, ch["id"])
         tvg_id = resolve_tvg_id(ch["name"], ch["tvg"], epg_data)
         logo_attr = f' tvg-logo="{ch["logo"]}"' if ch["logo"] else ""
-        group_title = f"{OUTPUT_GROUP_NAME} ({provider_name.upper()})"
+        group_title = f"{output_group} ({provider_name.upper()})"
 
         lines.append(
             f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{ch["name"]}"'
