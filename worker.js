@@ -1,7 +1,6 @@
 /**
- * Cloudflare Worker v5.1 - Geil + Vavoo + Oha (BEZ KLJUČA)
+ * Cloudflare Worker v5.2 - Geil + Vavoo + Oha + Vuma
  */
-
 const CORS_HEADERS = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'GET, POST, OPTIONS, HEAD',
@@ -9,109 +8,82 @@ const CORS_HEADERS = {
   'Access-Control-Max-Age': '86400',
   'Access-Control-Expose-Headers': 'Content-Length, Content-Range, Accept-Ranges, Location, X-Worker-Debug',
 };
-
 const SIG_TTL = 300;
 const MAX_BINARY_SIZE = 50 * 1024 * 1024;
 
 const GEIL_HEADERS = {
   'User-Agent': 'Mozilla/5.0 (Linux; Android 14; SM-G998B Build/UP1A.231005.007; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/156.0.8078.47 Mobile Safari/537.36',
-  'Accept': 'application/json',
-  'Accept-Encoding': 'gzip, deflate',
+  'Accept': 'application/json', 'Accept-Encoding': 'gzip, deflate',
   'Accept-Language': 'de-AT,de;q=0.9,en-US;q=0.8,en;q=0.7',
-  'X-Requested-With': 'net.vypn.app',
-  'Connection': 'keep-alive',
+  'X-Requested-With': 'net.vypn.app', 'Connection': 'keep-alive',
 };
+const GEIL_REGION = 'AT', GEIL_LANGUAGE = 'de';
+const GEIL_FALLBACK_REGION = 'US', GEIL_FALLBACK_LANGUAGE = 'en';
 
-const GEIL_REGION = 'AT';
-const GEIL_LANGUAGE = 'de';
-const GEIL_FALLBACK_REGION = 'US';
-const GEIL_FALLBACK_LANGUAGE = 'en';
+const VUMA_BASE = 'http://131.123.43.89';
 
 function jsonResponse(obj, status = 200, extraHeaders = {}) {
   return new Response(JSON.stringify(obj, null, 2), {
-    status,
-    headers: { ...CORS_HEADERS, 'Content-Type': 'application/json; charset=utf-8', ...extraHeaders },
+    status, headers: { ...CORS_HEADERS, 'Content-Type': 'application/json; charset=utf-8', ...extraHeaders },
   });
 }
-
 function textResponse(msg, status = 200, extraHeaders = {}) {
-  return new Response(msg, {
-    status,
-    headers: { ...CORS_HEADERS, 'Content-Type': 'text/plain; charset=utf-8', ...extraHeaders },
-  });
+  return new Response(msg, { status, headers: { ...CORS_HEADERS, 'Content-Type': 'text/plain; charset=utf-8', ...extraHeaders } });
 }
-
 function getClientIP(request) {
-  try {
-    const v = new URL(request.url).searchParams.get('ip');
-    if (v && v.trim()) return v.trim();
-  } catch {}
+  try { const v = new URL(request.url).searchParams.get('ip'); if (v && v.trim()) return v.trim(); } catch {}
   return request.headers.get('CF-Connecting-IP') || null;
 }
-
-class ExtractorError extends Error {
-  constructor(m) { super(m); this.name = 'ExtractorError'; }
-}
+class ExtractorError extends Error { constructor(m) { super(m); this.name = 'ExtractorError'; } }
 
 // ---------- VAVOO ----------
-const PING_URLS = ["https://www.vavoo.tv/api/app/ping", "https://www.vypn.net/api/app/ping"];
-const VAVOO_BASES = ["https://vavoo.to", "https://kool.to"];
+const PING_URLS = ['https://www.vavoo.tv/api/app/ping', 'https://www.vypn.net/api/app/ping'];
+const VAVOO_BASES = ['https://vavoo.to', 'https://kool.to'];
 
 function base64UrlDecode(s) {
-  const p = s.length % 4;
-  const t = s + (p ? '='.repeat(4 - p) : '');
+  const p = s.length % 4; const t = s + (p ? '='.repeat(4 - p) : '');
   const b = atob(t);
   return decodeURIComponent([...b].map(c => '%' + c.charCodeAt(0).toString(16).padStart(2, '0')).join(''));
 }
-function base64UrlEncode(s) {
-  return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
-}
+function base64UrlEncode(s) { return btoa(s).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); }
 function rewriteAddonSigIp(sig, ip) {
   try {
-    const o = JSON.parse(base64UrlDecode(sig));
-    if (!o?.data) return sig;
-    const d = JSON.parse(o.data);
-    const c = Array.isArray(d.ips) ? d.ips : [];
-    d.ips = [ip, ...c.filter(x => x && x !== ip)];
-    if (typeof d.ip === 'string') d.ip = ip;
-    o.data = JSON.stringify(d);
-    return base64UrlEncode(JSON.stringify(o));
+    const o = JSON.parse(base64UrlDecode(sig)); if (!o?.data) return sig;
+    const d = JSON.parse(o.data); const c = Array.isArray(d.ips) ? d.ips : [];
+    d.ips = [ip, ...c.filter(x => x && x !== ip)]; if (typeof d.ip === 'string') d.ip = ip;
+    o.data = JSON.stringify(d); return base64UrlEncode(JSON.stringify(o));
   } catch { return sig; }
 }
-
 function buildPingPayload() {
   const ts = Date.now();
   return JSON.stringify({
-    token: "", reason: "app-focus", locale: "de", theme: "dark",
+    token: '', reason: 'app-focus', locale: 'de', theme: 'dark',
     metadata: {
-      device: { type: "phone", uniqueId: crypto.randomUUID() },
-      os: { name: "android", version: "14", abis: ["arm64-v8a"], host: "android" },
-      app: { platform: "android" },
-      version: { package: "net.vypn.app", binary: "1.4.1", js: "1.4.1" },
+      device: { type: 'phone', uniqueId: crypto.randomUUID() },
+      os: { name: 'android', version: '14', abis: ['arm64-v8a'], host: 'android' },
+      app: { platform: 'android' },
+      version: { package: 'net.vypn.app', binary: '1.4.1', js: '1.4.1' },
     },
     appFocusTime: 0, playerActive: false, playDuration: 0, devMode: false,
-    hasAddon: true, castConnected: false, package: "net.vypn.app", version: "1.4.1",
-    process: "app", firstAppStart: ts - 86400000, lastAppStart: ts, ipLocation: null,
+    hasAddon: true, castConnected: false, package: 'net.vypn.app', version: '1.4.1',
+    process: 'app', firstAppStart: ts - 86400000, lastAppStart: ts, ipLocation: null,
     adblockEnabled: true, migrationApplied: false, migrationTargetInstalled: false,
-    proxy: { supported: ["ss"], engine: "Mu", ssVersion: "2022", enabled: false, autoServer: true, id: "" },
-    iap: { supported: false, error: "" },
+    proxy: { supported: ['ss'], engine: 'Mu', ssVersion: '2022', enabled: false, autoServer: true, id: '' },
+    iap: { supported: false, error: '' },
   });
 }
-
 async function fetchAddonSig(ip) {
-  const h = { "user-agent": "okhttp/4.11.0", "accept": "application/json", "content-type": "application/json; charset=utf-8" };
+  const h = { 'user-agent': 'okhttp/4.11.0', 'accept': 'application/json', 'content-type': 'application/json; charset=utf-8' };
   for (const u of PING_URLS) {
     try {
-      const r = await fetch(u, { method: "POST", headers: h, body: buildPingPayload() });
+      const r = await fetch(u, { method: 'POST', headers: h, body: buildPingPayload() });
       if (!r.ok) continue;
-      const d = await r.json();
-      const sig = d?.addonSig || d?.mhub;
+      const d = await r.json(); const sig = d?.addonSig || d?.mhub;
       if (sig) return ip ? rewriteAddonSigIp(sig, ip) : sig;
     } catch {}
   }
   return null;
 }
-
 async function fetchAddonSigWithCache(ip) {
   const cacheKey = `https://cache.internal/addonSig_${ip || 'global'}`;
   const cache = caches.default;
@@ -122,21 +94,17 @@ async function fetchAddonSigWithCache(ip) {
   }
   return sig;
 }
-
 class VavooExtractor {
   async resolve(vUrl, ip) {
     const m = vUrl.match(/\/play\/([^/?#]+)/);
     const n = m ? `https://vavoo.to/vavoo-iptv/play/${m[1]}` : vUrl;
     let sig = await fetchAddonSigWithCache(ip);
-    const body = JSON.stringify({ language: "de", region: "DE", url: n, clientVersion: "3.0.2" });
+    const body = JSON.stringify({ language: 'de', region: 'DE', url: n, clientVersion: '3.0.2' });
     for (let i = 0; i < 2; i++) {
-      const h = { "Origin": "https://vavoo.to", "Referer": "https://vavoo.to/", "User-Agent": "MediaHubMX/2", "Accept": "*/*", "Content-Type": "application/json; charset=utf-8" };
-      if (sig) h["mediahubmx-signature"] = sig;
-      const r = await fetch(`${VAVOO_BASES[i]}/mediahubmx-resolve.json`, { method: "POST", headers: h, body });
-      if ((r.status === 451 || r.status === 502) && i === 0) {
-        sig = (await fetchAddonSigWithCache(ip)) || sig;
-        continue;
-      }
+      const h = { 'Origin': 'https://vavoo.to', 'Referer': 'https://vavoo.to/', 'User-Agent': 'MediaHubMX/2', 'Accept': '*/*', 'Content-Type': 'application/json; charset=utf-8' };
+      if (sig) h['mediahubmx-signature'] = sig;
+      const r = await fetch(`${VAVOO_BASES[i]}/mediahubmx-resolve.json`, { method: 'POST', headers: h, body });
+      if ((r.status === 451 || r.status === 502) && i === 0) { sig = (await fetchAddonSigWithCache(ip)) || sig; continue; }
       if (!r.ok) throw new ExtractorError(`Vavoo resolve ${r.status}`);
       const d = await r.json();
       const url = Array.isArray(d) ? (d.find(x => x.url?.startsWith('https://'))?.url || d[0]?.url) : d?.url;
@@ -145,61 +113,20 @@ class VavooExtractor {
     }
     throw new ExtractorError('Vavoo resolve failed');
   }
-
   async handle(vUrl, request, workerOrigin) {
     const ip = getClientIP(request);
     const streamUrl = await this.resolve(vUrl, ip);
-    return await proxyHLS(streamUrl, request, workerOrigin, {
-      referer: 'https://vavoo.to/',
-      debug: 'vavoo',
-    });
+    return await proxyHLS(streamUrl, request, workerOrigin, { referer: 'https://vavoo.to/', debug: 'vavoo' });
   }
 }
 
-// ---------- GEIL RESOLVER ----------
-async function resolveGeilPlayUrl(playUrl) {
-  const tryResolve = async (region, language) => {
-    const resolveUrl = `https://geil.to/live/resolve?region=${region}&language=${language}&url=${encodeURIComponent(playUrl)}`;
-    try {
-      const resp = await fetch(resolveUrl, { headers: GEIL_HEADERS });
-      if (resp.ok) {
-        const data = await resp.json();
-        return data.url || (Array.isArray(data) ? data[0]?.url : null);
-      }
-      const fallbackHeaders = { ...GEIL_HEADERS };
-      delete fallbackHeaders['X-Requested-With'];
-      const resp2 = await fetch(resolveUrl, { headers: fallbackHeaders });
-      if (resp2.ok) {
-        const data2 = await resp2.json();
-        return data2.url || (Array.isArray(data2) ? data2[0]?.url : null);
-      }
-      return null;
-    } catch (e) {
-      return null;
-    }
-  };
-
-  let url = await tryResolve(GEIL_REGION, GEIL_LANGUAGE);
-  if (!url) url = await tryResolve(GEIL_FALLBACK_REGION, GEIL_FALLBACK_LANGUAGE);
-  return url;
-}
-
-// ---------- OHA RESOLVER ----------
-async function resolveOhaPlayUrl(playUrl, clientIp) {
-  const resolveUrl = `https://oha.to/live/resolve?region=US&language=en&url=${encodeURIComponent(playUrl)}`;
-  const headers = {
-    'User-Agent': 'MediaHubMX/2',
-    'Accept': '*/*',
-    'Referer': 'https://oha.to/',
-    'Origin': 'https://oha.to',
-  };
-  if (clientIp) {
-    headers['X-Forwarded-For'] = clientIp;
-    headers['CF-Connecting-IP'] = clientIp;
-    headers['True-Client-IP'] = clientIp;
-  }
+// ---------- VUMA RESOLVER ----------
+async function resolveVumaPlayUrl(playUrl) {
+  const resolveUrl = `${VUMA_BASE}/live/resolve?url=${encodeURIComponent(playUrl)}`;
   try {
-    const resp = await fetch(resolveUrl, { headers });
+    const resp = await fetch(resolveUrl, {
+      headers: { 'User-Agent': 'MediaHubMX/2', 'Accept': '*/*' },
+    });
     if (!resp.ok) return null;
     const data = await resp.json();
     return data.url || null;
@@ -208,11 +135,41 @@ async function resolveOhaPlayUrl(playUrl, clientIp) {
   }
 }
 
+// ---------- GEIL ----------
+async function resolveGeilPlayUrl(playUrl) {
+  const tryResolve = async (region, language) => {
+    const resolveUrl = `https://geil.to/live/resolve?region=${region}&language=${language}&url=${encodeURIComponent(playUrl)}`;
+    try {
+      const resp = await fetch(resolveUrl, { headers: GEIL_HEADERS });
+      if (resp.ok) { const data = await resp.json(); return data.url || (Array.isArray(data) ? data[0]?.url : null); }
+      const fallbackHeaders = { ...GEIL_HEADERS }; delete fallbackHeaders['X-Requested-With'];
+      const resp2 = await fetch(resolveUrl, { headers: fallbackHeaders });
+      if (resp2.ok) { const data2 = await resp2.json(); return data2.url || (Array.isArray(data2) ? data2[0]?.url : null); }
+      return null;
+    } catch (e) { return null; }
+  };
+  let url = await tryResolve(GEIL_REGION, GEIL_LANGUAGE);
+  if (!url) url = await tryResolve(GEIL_FALLBACK_REGION, GEIL_FALLBACK_LANGUAGE);
+  return url;
+}
+
+// ---------- OHA ----------
+async function resolveOhaPlayUrl(playUrl, clientIp) {
+  const resolveUrl = `https://oha.to/live/resolve?region=US&language=en&url=${encodeURIComponent(playUrl)}`;
+  const headers = { 'User-Agent': 'MediaHubMX/2', 'Accept': '*/*', 'Referer': 'https://oha.to/', 'Origin': 'https://oha.to' };
+  if (clientIp) { headers['X-Forwarded-For'] = clientIp; headers['CF-Connecting-IP'] = clientIp; headers['True-Client-IP'] = clientIp; }
+  try {
+    const resp = await fetch(resolveUrl, { headers });
+    if (!resp.ok) return null;
+    const data = await resp.json();
+    return data.url || null;
+  } catch (e) { return null; }
+}
+
 // ---------- HLS PROXY ----------
 function isPlaylistResponse(streamUrl, contentType) {
   const ct = (contentType || '').toLowerCase();
   const cleanUrl = streamUrl.split('?')[0].split('#')[0].toLowerCase();
-
   if (ct.includes('mpegurl') || ct.includes('application/x-mpegurl') || ct.includes('application/vnd.apple.mpegurl') || ct.includes('audio/mpegurl')) return true;
   if (cleanUrl.endsWith('.m3u8') || cleanUrl.endsWith('.m3u')) return true;
   if (cleanUrl.match(/\/(index|master|playlist|chunklist|media)\.m3u8?$/)) return true;
@@ -222,18 +179,10 @@ function isPlaylistResponse(streamUrl, contentType) {
 }
 
 async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
-  const {
-    referer = 'https://vavoo.to/',
-    extraHeaders = {},
-    srcUrl = null,
-    debug = 'generic',
-  } = options;
-
+  const { referer = 'https://vavoo.to/', extraHeaders = {}, srcUrl = null, debug = 'generic' } = options;
   const fetchHeaders = {
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
-    'Accept': '*/*',
-    'Referer': referer,
-    ...extraHeaders,
+    'Accept': '*/*', 'Referer': referer, ...extraHeaders,
   };
   const range = request.headers.get('Range');
   if (range) fetchHeaders['Range'] = range;
@@ -245,12 +194,10 @@ async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
   } catch (e) {
     return textResponse(`FETCH THREW [${debug}]\nError: ${e.name}: ${e.message}\nURL: ${streamUrl.substring(0, 300)}`, 502, { 'X-Worker-Debug': 'fetch-threw' });
   }
-
   if (!response.ok) {
     const errText = await response.text().catch(() => '');
     return textResponse(`UPSTREAM ${response.status} [${debug}]\nURL: ${streamUrl.substring(0, 300)}\nBody: ${errText.substring(0, 500)}`, response.status, { 'X-Worker-Debug': `upstream-${response.status}` });
   }
-
   const contentType = (response.headers.get('Content-Type') || '').toLowerCase();
   const isPlaylist = isPlaylistResponse(streamUrl, contentType);
 
@@ -261,14 +208,12 @@ async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
     }
     const headers = { ...CORS_HEADERS, 'X-Worker-Debug': `binary-${contentType.split(';')[0] || 'unknown'}` };
     for (const k of ['Content-Type', 'Content-Length', 'Content-Range', 'Accept-Ranges', 'Last-Modified', 'ETag']) {
-      const v = response.headers.get(k);
-      if (v) headers[k] = v;
+      const v = response.headers.get(k); if (v) headers[k] = v;
     }
     return new Response(response.body, { status: response.status, headers });
   }
 
   const text = await response.text();
-
   if (!text.includes('#EXTM3U')) {
     return new Response(text, { status: 200, headers: { ...CORS_HEADERS, 'Content-Type': contentType || 'text/plain', 'X-Worker-Debug': 'not-m3u8-content' } });
   }
@@ -277,26 +222,20 @@ async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
   try { baseUrl = new URL(streamUrl); } catch {
     return new Response(text, { status: 200, headers: { ...CORS_HEADERS, 'Content-Type': 'application/vnd.apple.mpegurl; charset=utf-8', 'X-Worker-Debug': 'bad-base-url' } });
   }
-
   const srcParam = srcUrl ? `&src=${encodeURIComponent(srcUrl)}` : '';
 
   const rewritten = text.split('\n').map(line => {
     const trimmed = line.trim();
     if (!trimmed) return line;
-
     if (trimmed.includes('URI="')) {
       return trimmed.replace(/URI="([^"]*)"/g, (m, uri) => {
         if (!uri) return m;
-        let abs;
-        try { abs = new URL(uri, baseUrl).href; } catch { return m; }
+        let abs; try { abs = new URL(uri, baseUrl).href; } catch { return m; }
         return `URI="${workerOrigin}/manifest.m3u8?url=${encodeURIComponent(abs)}${srcParam}"`;
       });
     }
-
     if (trimmed.startsWith('#')) return line;
-
-    let abs;
-    try { abs = new URL(trimmed, baseUrl).href; } catch { return line; }
+    let abs; try { abs = new URL(trimmed, baseUrl).href; } catch { return line; }
     return `${workerOrigin}/manifest.m3u8?url=${encodeURIComponent(abs)}${srcParam}`;
   });
 
@@ -305,34 +244,70 @@ async function proxyHLS(streamUrl, request, workerOrigin, options = {}) {
   });
 }
 
-// ---------- MAIN WORKER ----------
+// ---------- MAIN ----------
 export default {
   async fetch(request) {
-    if (request.method === 'OPTIONS') {
-      return new Response(null, { status: 204, headers: CORS_HEADERS });
-    }
-
+    if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS_HEADERS });
     const url = new URL(request.url);
     const workerOrigin = url.origin;
 
     try {
       if (url.pathname === '/' || url.pathname === '') {
         return jsonResponse({
-          name: 'Cloudflare Worker v5.1 (No Key)',
+          name: 'Cloudflare Worker v5.2',
           status: 'ok',
-          providers: ['geil', 'vavoo', 'oha'],
-          endpoints: { playlist: '/manifest.m3u8?url=<provider-play-url>[&mode=proxy|redirect]' },
+          providers: ['geil', 'vavoo', 'oha', 'vuma'],
+          endpoints: { playlist: '/manifest.m3u8?url=<provider-play-url>[&provider=vuma][&mode=proxy|redirect]' },
         });
       }
 
       if (url.pathname === '/manifest.m3u8') {
         const targetUrl = url.searchParams.get('url');
         const srcUrl = url.searchParams.get('src');
+        const provider = url.searchParams.get('provider') || '';
         const mode = url.searchParams.get('mode') || 'proxy';
 
         if (!targetUrl) return jsonResponse({ error: 'Missing url parameter' }, 400);
         try { new URL(targetUrl); } catch { return jsonResponse({ error: 'Invalid url parameter' }, 400); }
 
+        // VUMA child (segmenti / nested playlist)
+        if (srcUrl && srcUrl.startsWith('vuma:')) {
+          return await proxyHLS(targetUrl, request, workerOrigin, {
+            referer: 'https://www.vavoo.to/',
+            extraHeaders: { 'User-Agent': 'MediaHubMX/2' },
+            srcUrl, debug: 'vuma-child',
+          });
+        }
+
+        // OHA child
+        if (srcUrl && srcUrl.includes('oha.to/live/play/')) {
+          return await proxyHLS(targetUrl, request, workerOrigin, { referer: 'https://oha.to/', srcUrl, debug: 'oha-child' });
+        }
+        // GEIL child
+        if (srcUrl && srcUrl.includes('geil.to/live/play/')) {
+          return await proxyHLS(targetUrl, request, workerOrigin, { referer: 'https://geil.to/', srcUrl, debug: 'geil-child' });
+        }
+
+        // VUMA fresh (provider=vuma ILI URL sadrži 131.123.43.89/live/play/)
+        if (provider === 'vuma' || targetUrl.includes('131.123.43.89/live/play/')) {
+          let playUrl = targetUrl;
+          if (targetUrl.includes('131.123.43.89/live/play/')) {
+            const id = targetUrl.split('/play/').pop().split('?')[0].split('/')[0];
+            playUrl = `https://www.vavoo.to/live/play/${id}`;
+          }
+          const streamUrl = await resolveVumaPlayUrl(playUrl);
+          if (!streamUrl) return textResponse(`Vuma resolve failed for: ${playUrl}`, 502, { 'X-Worker-Debug': 'vuma-resolve-failed' });
+          if (mode === 'redirect') {
+            return new Response(null, { status: 302, headers: { ...CORS_HEADERS, 'Location': streamUrl } });
+          }
+          return await proxyHLS(streamUrl, request, workerOrigin, {
+            referer: 'https://www.vavoo.to/',
+            extraHeaders: { 'User-Agent': 'MediaHubMX/2' },
+            srcUrl: 'vuma:' + playUrl, debug: 'vuma',
+          });
+        }
+
+        // OHA fresh
         if (targetUrl.includes('oha.to/live/play/')) {
           const clientIp = getClientIP(request);
           if (mode === 'redirect') {
@@ -345,30 +320,23 @@ export default {
           return await proxyHLS(streamUrl, request, workerOrigin, { referer: 'https://oha.to/', srcUrl: targetUrl, debug: 'oha' });
         }
 
-        if (srcUrl && srcUrl.includes('oha.to/live/play/')) {
-          return await proxyHLS(targetUrl, request, workerOrigin, { referer: 'https://oha.to/', srcUrl, debug: 'oha-child' });
-        }
-
+        // GEIL fresh
         if (targetUrl.includes('geil.to/live/play/')) {
           const streamUrl = await resolveGeilPlayUrl(targetUrl);
           if (!streamUrl) return textResponse(`Geil resolve failed for: ${targetUrl}`, 502);
-
           if (mode === 'redirect') {
             return new Response(null, { status: 302, headers: { ...CORS_HEADERS, 'Location': streamUrl } });
           }
-
           return await proxyHLS(streamUrl, request, workerOrigin, { referer: 'https://geil.to/', srcUrl: targetUrl, debug: 'geil' });
         }
 
-        if (srcUrl && srcUrl.includes('geil.to/live/play/')) {
-          return await proxyHLS(targetUrl, request, workerOrigin, { referer: 'https://geil.to/', srcUrl, debug: 'geil-child' });
-        }
-
+        // VAVOO direct
         if ((targetUrl.includes('vavoo.to') || targetUrl.includes('kool.to')) && !targetUrl.split('?')[0].endsWith('.m3u8')) {
           const ex = new VavooExtractor();
           return await ex.handle(targetUrl, request, workerOrigin);
         }
 
+        // Fallback
         return await proxyHLS(targetUrl, request, workerOrigin, { debug: 'fallback' });
       }
 
