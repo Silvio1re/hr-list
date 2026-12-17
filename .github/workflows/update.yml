@@ -2,8 +2,8 @@ name: Auto-Update M3U Lists
 
 on:
   schedule:
-    - cron: '0 */6 * * *' # Svaki dan u ponoć
-  workflow_dispatch: # 4 puta dnevno
+    - cron: '0 */6 * * *' # svakih 6 sati
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -31,7 +31,7 @@ jobs:
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add *.m3u
+          git add -f *.m3u
           if git diff --staged --quiet; then
             echo "Nema promjena, preskačem commit"
           else
