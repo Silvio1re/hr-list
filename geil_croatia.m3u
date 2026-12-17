@@ -5,22 +5,28 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F865384730
 #EXTINF:-1 tvg-id="Amc.hr" tvg-name="AMC" tvg-logo="https://geil.to/live2/logo/119274728.png" group-title="CROATIA (GEIL)",AMC
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F119274728
-#EXTINF:-1 tvg-id="ArenaSport1.hr" tvg-name="ARENA SPORT 1" tvg-logo="https://geil.to/live2/logo/2520618322.png" group-title="CROATIA (GEIL)",ARENA SPORT 1
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2520618322
+#EXTINF:-1 tvg-id="AnimalPlanet.hr" tvg-name="ANIMAL PLANET" tvg-logo="https://geil.to/live2/logo/2781367833.png" group-title="CROATIA (GEIL)",ANIMAL PLANET
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2781367833
 #EXTINF:-1 tvg-id="ArenaSport2.hr" tvg-name="ARENA SPORT 2" tvg-logo="https://geil.to/live2/logo/3516788610.png" group-title="CROATIA (GEIL)",ARENA SPORT 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3516788610
-#EXTINF:-1 tvg-id="ArenaSport5.hr" tvg-name="ARENA SPORT 5" tvg-logo="https://geil.to/live2/logo/1673343890.png" group-title="CROATIA (GEIL)",ARENA SPORT 5
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1673343890
-#EXTINF:-1 tvg-id="ArenaSport7.hr" tvg-name="ARENA SPORT 7" tvg-logo="https://geil.to/live2/logo/427647218.png" group-title="CROATIA (GEIL)",ARENA SPORT 7
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F427647218
 #EXTINF:-1 tvg-id="ArenaSport8.hr" tvg-name="ARENA SPORT 8" tvg-logo="https://geil.to/live2/logo/2603480867.png" group-title="CROATIA (GEIL)",ARENA SPORT 8
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2603480867
+#EXTINF:-1 tvg-id="ArenaSport9.hr" tvg-name="ARENA SPORT 9" tvg-logo="https://geil.to/live2/logo/2790121107.png" group-title="CROATIA (GEIL)",ARENA SPORT 9
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2790121107
 #EXTINF:-1 tvg-id="Axn.hr" tvg-name="AXN" tvg-logo="https://geil.to/live2/logo/2895162225.png" group-title="CROATIA (GEIL)",AXN
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2895162225
+#EXTINF:-1 tvg-id="AxnSpin.hr" tvg-name="AXN SPIN" tvg-logo="https://geil.to/live2/logo/3438430055.png" group-title="CROATIA (GEIL)",AXN SPIN
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3438430055
+#EXTINF:-1 tvg-id="CbsReality.hr" tvg-name="CBS REALITY" tvg-logo="https://geil.to/live2/logo/2983893657.png" group-title="CROATIA (GEIL)",CBS REALITY
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2983893657
+#EXTINF:-1 tvg-id="Cinemax.hr" tvg-name="CINEMAX" tvg-logo="https://geil.to/live2/logo/3608745038.png" group-title="CROATIA (GEIL)",CINEMAX
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3608745038
 #EXTINF:-1 tvg-id="Cinemax2.hr" tvg-name="CINEMAX 2" tvg-logo="https://geil.to/live2/logo/2696386398.png" group-title="CROATIA (GEIL)",CINEMAX 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2696386398
 #EXTINF:-1 tvg-id="CinestarFantasy.hr" tvg-name="CINESTAR FANTASY" tvg-logo="https://geil.to/live2/logo/2874980355.png" group-title="CROATIA (GEIL)",CINESTAR FANTASY
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2874980355
+#EXTINF:-1 tvg-id="CineStarTV1.hr" tvg-name="CINESTAR TV 1" tvg-logo="https://geil.to/live2/logo/3160661843.png" group-title="CROATIA (GEIL)",CINESTAR TV 1
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3160661843
 #EXTINF:-1 tvg-id="CineStarTV2.hr" tvg-name="CINESTAR TV 2" tvg-logo="https://geil.to/live2/logo/4223903107.png" group-title="CROATIA (GEIL)",CINESTAR TV 2
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4223903107
 #EXTINF:-1 tvg-id="CineStarTVPremiere1.hr" tvg-name="CINESTAR TV PREMIERE 1" tvg-logo="https://geil.to/live2/logo/2277793336.png" group-title="CROATIA (GEIL)",CINESTAR TV PREMIERE 1
@@ -33,24 +39,30 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F115056047
 #EXTINF:-1 tvg-id="CroMaxSelect3.hr" tvg-name="CRO MAX SELECT 3" tvg-logo="https://geil.to/live2/logo/2043497956.png" group-title="CROATIA (GEIL)",CRO MAX SELECT 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2043497956
-#EXTINF:-1 tvg-id="Dalmacija.hr" tvg-name="DALMACIJA" group-title="CROATIA (GEIL)",DALMACIJA
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3805727741
+#EXTINF:-1 tvg-id="DaVinci.hr" tvg-name="DA VINCI" tvg-logo="https://geil.to/live2/logo/73167267.png" group-title="CROATIA (GEIL)",DA VINCI
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F73167267
 #EXTINF:-1 tvg-id="DiscoveryWorld.hr" tvg-name="DISCOVERY WORLD" tvg-logo="https://geil.to/live2/logo/3102386342.png" group-title="CROATIA (GEIL)",DISCOVERY WORLD
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3102386342
 #EXTINF:-1 tvg-id="Docubox.hr" tvg-name="DOCUBOX" tvg-logo="https://geil.to/live2/logo/2995435119.png" group-title="CROATIA (GEIL)",DOCUBOX
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2995435119
 #EXTINF:-1 tvg-id="DokuTV.hr" tvg-name="DOKU TV" tvg-logo="https://geil.to/live2/logo/3277456770.png" group-title="CROATIA (GEIL)",DOKU TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3277456770
+#EXTINF:-1 tvg-id="Doma.hr" tvg-name="DOMA" tvg-logo="https://geil.to/live2/logo/1628933788.png" group-title="CROATIA (GEIL)",DOMA
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1628933788
 #EXTINF:-1 tvg-id="E.hr" tvg-name="E!" tvg-logo="https://geil.to/live2/logo/3234357806.png" group-title="CROATIA (GEIL)",E!
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3234357806
 #EXTINF:-1 tvg-id="Ebs.hr" tvg-name="EBS+" group-title="CROATIA (GEIL)",EBS+
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F641000389
 #EXTINF:-1 tvg-id="FoxChannel.hr" tvg-name="FOX CHANNEL" tvg-logo="https://geil.to/live2/logo/2950728558.png" group-title="CROATIA (GEIL)",FOX CHANNEL
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2950728558
+#EXTINF:-1 tvg-id="FoxCrime.hr" tvg-name="FOX CRIME" tvg-logo="https://geil.to/live2/logo/669981290.png" group-title="CROATIA (GEIL)",FOX CRIME
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F669981290
 #EXTINF:-1 tvg-id="FoxLife.hr" tvg-name="FOX LIFE" tvg-logo="https://geil.to/live2/logo/3293378385.png" group-title="CROATIA (GEIL)",FOX LIFE
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3293378385
 #EXTINF:-1 tvg-id="FoxMovies.hr" tvg-name="FOX MOVIES" tvg-logo="https://geil.to/live2/logo/2403774632.png" group-title="CROATIA (GEIL)",FOX MOVIES
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2403774632
+#EXTINF:-1 tvg-id="Hbo.hr" tvg-name="HBO" tvg-logo="https://geil.to/live2/logo/2787501807.png" group-title="CROATIA (GEIL)",HBO
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2787501807
 #EXTINF:-1 tvg-id="Hbo3.hr" tvg-name="HBO 3" tvg-logo="https://geil.to/live2/logo/2037961034.png" group-title="CROATIA (GEIL)",HBO 3
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2037961034
 #EXTINF:-1 tvg-id="HboAdria.hr" tvg-name="HBO ADRIA" tvg-logo="https://geil.to/live2/logo/1535244980.png" group-title="CROATIA (GEIL)",HBO ADRIA
@@ -79,16 +91,18 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1905749171
 #EXTINF:-1 tvg-id="Klasik.hr" tvg-name="KLASIK TV" tvg-logo="https://geil.to/live2/logo/888503192.png" group-title="CROATIA (GEIL)",KLASIK TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F888503192
+#EXTINF:-1 tvg-id="KreatorTV.hr" tvg-name="KREATOR TV" group-title="CROATIA (GEIL)",KREATOR TV
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2312065053
 #EXTINF:-1 tvg-id="LaudatoTV.hr" tvg-name="LAUDATO TV" tvg-logo="https://geil.to/live2/logo/2418852749.png" group-title="CROATIA (GEIL)",LAUDATO TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2418852749
 #EXTINF:-1 tvg-id="LibertasTV.hr" tvg-name="LIBERTAS TV" group-title="CROATIA (GEIL)",LIBERTAS TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2189644056
+#EXTINF:-1 tvg-id="Loviribolov.rs" tvg-name="LOV I RIBOLOV" tvg-logo="https://geil.to/live2/logo/2851193921.png" group-title="CROATIA (GEIL)",LOV I RIBOLOV
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2851193921
 #EXTINF:-1 tvg-id="M1Film.hr" tvg-name="M1 FILM" tvg-logo="https://geil.to/live2/logo/2584643790.png" group-title="CROATIA (GEIL)",M1 FILM
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2584643790
 #EXTINF:-1 tvg-id="M1FilmGold.hr" tvg-name="M1 FILM GOLD" tvg-logo="https://geil.to/live2/logo/3781789209.png" group-title="CROATIA (GEIL)",M1 FILM GOLD
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3781789209
-#EXTINF:-1 tvg-id="MaxSport2.hr" tvg-name="MAX SPORT 2" group-title="CROATIA (GEIL)",MAX SPORT 2
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F514032118
 #EXTINF:-1 tvg-id="MiniTV.hr" tvg-name="MINI TV" tvg-logo="https://geil.to/live2/logo/3565824619.png" group-title="CROATIA (GEIL)",MINI TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3565824619
 #EXTINF:-1 tvg-id="Minimax.hr" tvg-name="MINIMAX" tvg-logo="https://geil.to/live2/logo/3535809031.png" group-title="CROATIA (GEIL)",MINIMAX
@@ -103,10 +117,16 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F449505325
 #EXTINF:-1 tvg-id="NickJr.hr" tvg-name="NICK JR" tvg-logo="https://geil.to/live2/logo/845048171.png" group-title="CROATIA (GEIL)",NICK JR
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F845048171
-#EXTINF:-1 tvg-id="NovaCinema.hr" tvg-name="NOVA CINEMA" tvg-logo="https://geil.to/live2/logo/3048394958.png" group-title="CROATIA (GEIL)",NOVA CINEMA
-https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3048394958
+#EXTINF:-1 tvg-id="Nickelodeon.hr" tvg-name="NICKELODEON" tvg-logo="https://geil.to/live2/logo/4087698623.png" group-title="CROATIA (GEIL)",NICKELODEON
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4087698623
+#EXTINF:-1 tvg-id="NovaFamily.hr" tvg-name="NOVA FAMILY" tvg-logo="https://geil.to/live2/logo/983620579.png" group-title="CROATIA (GEIL)",NOVA FAMILY
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F983620579
 #EXTINF:-1 tvg-id="NovaTV.hr" tvg-name="NOVA TV" tvg-logo="https://geil.to/live2/logo/2223753201.png" group-title="CROATIA (GEIL)",NOVA TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2223753201
+#EXTINF:-1 tvg-id="NovaWorld.hr" tvg-name="NOVA WORLD" tvg-logo="https://geil.to/live2/logo/77046719.png" group-title="CROATIA (GEIL)",NOVA WORLD
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F77046719
+#EXTINF:-1 tvg-id="OsjeckaTv.hr" tvg-name="OSJECKA TV" tvg-logo="https://geil.to/live2/logo/3843168037.png" group-title="CROATIA (GEIL)",OSJECKA TV
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3843168037
 #EXTINF:-1 tvg-id="OTV.hr" tvg-name="OTV" tvg-logo="https://geil.to/live2/logo/3690843156.png" group-title="CROATIA (GEIL)",OTV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3690843156
 #EXTINF:-1 tvg-id="OTVValentino.ba" tvg-name="OTV VALENTINO" group-title="CROATIA (GEIL)",OTV VALENTINO
@@ -137,6 +157,8 @@ https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2F
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3101065440
 #EXTINF:-1 tvg-id="SlavonskaTv.hr" tvg-name="SLAVONSKA TV" tvg-logo="https://geil.to/live2/logo/1719659925.png" group-title="CROATIA (GEIL)",SLAVONSKA TV
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1719659925
+#EXTINF:-1 tvg-id="SportKlub1.hr" tvg-name="SPORT KLUB 1" tvg-logo="https://geil.to/live2/logo/478362278.png" group-title="CROATIA (GEIL)",SPORT KLUB 1
+https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F478362278
 #EXTINF:-1 tvg-id="SportKlub10.hr" tvg-name="SPORT KLUB 10" group-title="CROATIA (GEIL)",SPORT KLUB 10
 https://hr-list.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3517959567
 #EXTINF:-1 tvg-id="SportKlub2.hr" tvg-name="SPORT KLUB 2" tvg-logo="https://geil.to/live2/logo/1529036918.png" group-title="CROATIA (GEIL)",SPORT KLUB 2
