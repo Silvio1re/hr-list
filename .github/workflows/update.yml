@@ -1,4 +1,4 @@
-name: Auto-Update M3U Lists
+name: Auto-Update Balkan M3U
 
 on:
   schedule:
@@ -11,7 +11,6 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
-
     steps:
       - name: Preuzmi kod
         uses: actions/checkout@v4
@@ -24,17 +23,20 @@ jobs:
       - name: Instaliraj biblioteke
         run: pip install requests python-dotenv
 
-      - name: Pokreni generator
+      - name: Generiraj M3U liste
+        env:
+          WORKER_BASE: ${{ secrets.WORKER_BASE }}
+          SECRET_KEY: ${{ secrets.SECRET_KEY }}
         run: python fetch_croatia.py
 
-      - name: Sačuvaj nove liste na GitHub
+      - name: Sačuvaj M3U liste na GitHub
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add -f *.m3u
+          git add -f oha.m3u geil.m3u vavoo.m3u
           if git diff --staged --quiet; then
             echo "Nema promjena, preskačem commit"
           else
-            git commit -m "Automatsko ažuriranje M3U lista"
+            git commit -m "Automatsko ažuriranje Balkan M3U lista"
             git push
           fi
