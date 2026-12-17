@@ -187,12 +187,16 @@
 /manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2095546389
 #EXTINF:-1 tvg-id="Elita8Live2.ba" tvg-name="ELITA8 LIVE 2" group-title="BALKAN (OHA)",ELITA8 LIVE 2
 /manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3498246128
+#EXTINF:-1 tvg-id="Elita8Live3.ba" tvg-name="ELITA8 LIVE 3" group-title="BALKAN (OHA)",ELITA8 LIVE 3
+/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3991066176
 #EXTINF:-1 tvg-id="Elita8Live4.ba" tvg-name="ELITA8 LIVE 4" group-title="BALKAN (OHA)",ELITA8 LIVE 4
 /manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1606552144
 #EXTINF:-1 tvg-id="EpicDrama.ba" tvg-name="EPIC DRAMA" group-title="BALKAN (OHA)",EPIC DRAMA
 /manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3559293169
 #EXTINF:-1 tvg-id="EuroCinema1.rs" tvg-name="EURO CINEMA 1" tvg-logo="https://oha.to/live2/logo/2233020299.png" group-title="BALKAN (OHA)",EURO CINEMA 1
 /manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2233020299
+#EXTINF:-1 tvg-id="EuroCinema2.rs" tvg-name="EURO CINEMA 2" tvg-logo="https://oha.to/live2/logo/3266925915.png" group-title="BALKAN (OHA)",EURO CINEMA 2
+/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3266925915
 #EXTINF:-1 tvg-id="EuroCinema3.rs" tvg-name="EURO CINEMA 3" tvg-logo="https://oha.to/live2/logo/4292443371.png" group-title="BALKAN (OHA)",EURO CINEMA 3
 /manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F4292443371
 #EXTINF:-1 tvg-id="EuroCinema4.rs" tvg-name="EURO CINEMA 4" tvg-logo="https://oha.to/live2/logo/1308205307.png" group-title="BALKAN (OHA)",EURO CINEMA 4
@@ -561,8 +565,6 @@
 /manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3830380986
 #EXTINF:-1 tvg-id="SuperTV.ba" tvg-name="SUPER TV" tvg-logo="https://oha.to/live2/logo/2327216525.png" group-title="BALKAN (OHA)",SUPER TV
 /manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2327216525
-#EXTINF:-1 tvg-id="Televizija5.ba" tvg-name="TELEVIZIJA 5" tvg-logo="https://oha.to/live2/logo/2748963032.png" group-title="BALKAN (OHA)",TELEVIZIJA 5
-/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2748963032
 #EXTINF:-1 tvg-id="TkTuzla.ba" tvg-name="TK TUZLA" group-title="BALKAN (OHA)",TK TUZLA
 /manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F924585577
 #EXTINF:-1 tvg-id="TkTuzlaBh.ba" tvg-name="TK TUZLA BH" group-title="BALKAN (OHA)",TK TUZLA BH
@@ -575,8 +577,6 @@
 /manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F829106058
 #EXTINF:-1 tvg-id="TopTV.rs" tvg-name="TOP TV" tvg-logo="https://oha.to/live2/logo/2292980296.png" group-title="BALKAN (OHA)",TOP TV
 /manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2292980296
-#EXTINF:-1 tvg-id="Toxic.ba" tvg-name="TOXIC" tvg-logo="https://oha.to/live2/logo/2096109922.png" group-title="BALKAN (OHA)",TOXIC
-/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2096109922
 #EXTINF:-1 tvg-id="TravelChannel.ba" tvg-name="TRAVEL CHANNEL" group-title="BALKAN (OHA)",TRAVEL CHANNEL
 /manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F494867044
 #EXTINF:-1 tvg-id="TvGlasDrine.ba" tvg-name="TV GLAS DRINE" tvg-logo="https://oha.to/live2/logo/3842226300.png" group-title="BALKAN (OHA)",TV GLAS DRINE

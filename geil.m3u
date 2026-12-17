@@ -237,6 +237,8 @@
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2828585546
 #EXTINF:-1 tvg-id="Grand2.rs" tvg-name="GRAND 2" group-title="BALKAN (GEIL)",GRAND 2
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F381504600
+#EXTINF:-1 tvg-id="GrandTv.ba" tvg-name="GRAND TV" group-title="BALKAN (GEIL)",GRAND TV
+/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1537612094
 #EXTINF:-1 tvg-id="HAHA.rs" tvg-name="HAHA" group-title="BALKAN (GEIL)",HAHA
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1788977439
 #EXTINF:-1 tvg-id="HappyTv.ba" tvg-name="HAPPY TV" group-title="BALKAN (GEIL)",HAPPY TV
@@ -245,8 +247,14 @@
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3601267133
 #EXTINF:-1 tvg-id="Hayat2.ba" tvg-name="HAYAT 2" tvg-logo="https://geil.to/live2/logo/1005969581.png" group-title="BALKAN (GEIL)",HAYAT 2
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1005969581
+#EXTINF:-1 tvg-id="HayatFolk.ba" tvg-name="HAYAT FOLK" group-title="BALKAN (GEIL)",HAYAT FOLK
+/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F4138302100
 #EXTINF:-1 tvg-id="HayatFolkBox.ba" tvg-name="HAYAT FOLK BOX" tvg-logo="https://geil.to/live2/logo/1348369557.png" group-title="BALKAN (GEIL)",HAYAT FOLK BOX
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1348369557
+#EXTINF:-1 tvg-id="HayatMusic.ba" tvg-name="HAYAT MUSIC" group-title="BALKAN (GEIL)",HAYAT MUSIC
+/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F206145844
+#EXTINF:-1 tvg-id="HayatMusicBox.ba" tvg-name="HAYAT MUSIC BOX" tvg-logo="https://geil.to/live2/logo/2001231385.png" group-title="BALKAN (GEIL)",HAYAT MUSIC BOX
+/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2001231385
 #EXTINF:-1 tvg-id="HayatPlus.ba" tvg-name="HAYAT PLUS" group-title="BALKAN (GEIL)",HAYAT PLUS
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F165468085
 #EXTINF:-1 tvg-id="Hayatovci.ba" tvg-name="HAYATOVCI" group-title="BALKAN (GEIL)",HAYATOVCI
@@ -261,6 +269,8 @@
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F655636936
 #EXTINF:-1 tvg-id="Hgtv.ba" tvg-name="HGTV" group-title="BALKAN (GEIL)",HGTV
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2946833751
+#EXTINF:-1 tvg-id="HistorijaTv.ba" tvg-name="HISTORIJA TV" group-title="BALKAN (GEIL)",HISTORIJA TV
+/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F694607918
 #EXTINF:-1 tvg-id="History2.ba" tvg-name="HISTORY 2" group-title="BALKAN (GEIL)",HISTORY 2
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F21335052
 #EXTINF:-1 tvg-id="HistoryChannel.ba" tvg-name="HISTORY CHANNEL" group-title="BALKAN (GEIL)",HISTORY CHANNEL
@@ -325,8 +335,6 @@
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2111332007
 #EXTINF:-1 tvg-id="Minimax.ba" tvg-name="MINIMAX" tvg-logo="https://geil.to/live2/logo/2690470424.png" group-title="BALKAN (GEIL)",MINIMAX
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2690470424
-#EXTINF:-1 tvg-id="MtvHits.ba" tvg-name="MTV HITS" group-title="BALKAN (GEIL)",MTV HITS
-/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2308335794
 #EXTINF:-1 tvg-id="MTVIgman.ba" tvg-name="MTV IGMAN" tvg-logo="https://geil.to/live2/logo/695607960.png" group-title="BALKAN (GEIL)",MTV IGMAN
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F695607960
 #EXTINF:-1 tvg-id="N1.ba" tvg-name="N1" tvg-logo="https://geil.to/live2/logo/1348777290.png" group-title="BALKAN (GEIL)",N1
@@ -355,8 +363,6 @@
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3470043142
 #EXTINF:-1 tvg-id="NovaSeries.rs" tvg-name="NOVA SERIES" tvg-logo="https://geil.to/live2/logo/1184051403.png" group-title="BALKAN (GEIL)",NOVA SERIES
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1184051403
-#EXTINF:-1 tvg-id="NTVICKakanj.ba" tvg-name="NTVIC KAKANJ" tvg-logo="https://geil.to/live2/logo/732636404.png" group-title="BALKAN (GEIL)",NTVIC KAKANJ
-/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F732636404
 #EXTINF:-1 tvg-id="OKanalMusic.ba" tvg-name="O KANAL MUSIC" group-title="BALKAN (GEIL)",O KANAL MUSIC
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F786558223
 #EXTINF:-1 tvg-id="OBN.ba" tvg-name="OBN" tvg-logo="https://geil.to/live2/logo/360492582.png" group-title="BALKAN (GEIL)",OBN
@@ -438,11 +444,9 @@
 #EXTINF:-1 tvg-id="PinkSerije.rs" tvg-name="PINK SERIJE" group-title="BALKAN (GEIL)",PINK SERIJE
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3210378316
 #EXTINF:-1 tvg-id="PinkShow.rs" tvg-name="PINK SHOW" group-title="BALKAN (GEIL)",PINK SHOW
-/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F817893838
+/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2049914417
 #EXTINF:-1 tvg-id="PinkSoap.rs" tvg-name="PINK SOAP" group-title="BALKAN (GEIL)",PINK SOAP
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2102235680
-#EXTINF:-1 tvg-id="PinkStyle.rs" tvg-name="PINK STYLE" group-title="BALKAN (GEIL)",PINK STYLE
-/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3493997669
 #EXTINF:-1 tvg-id="PinkSuperKids.rs" tvg-name="PINK SUPER KIDS" group-title="BALKAN (GEIL)",PINK SUPER KIDS
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3892334137
 #EXTINF:-1 tvg-id="PinkThriller.rs" tvg-name="PINK THRILLER" group-title="BALKAN (GEIL)",PINK THRILLER
@@ -557,8 +561,6 @@
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F567673356
 #EXTINF:-1 tvg-id="StudioB.rs" tvg-name="STUDIO B" group-title="BALKAN (GEIL)",STUDIO B
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3830380986
-#EXTINF:-1 tvg-id="Televizija5.ba" tvg-name="TELEVIZIJA 5" tvg-logo="https://geil.to/live2/logo/2748963032.png" group-title="BALKAN (GEIL)",TELEVIZIJA 5
-/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2748963032
 #EXTINF:-1 tvg-id="Tlc.ba" tvg-name="TLC" group-title="BALKAN (GEIL)",TLC
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2070451084
 #EXTINF:-1 tvg-id="TomAndJerry.ba" tvg-name="TOM AND JERRY" tvg-logo="https://geil.to/live2/logo/829106058.png" group-title="BALKAN (GEIL)",TOM AND JERRY
@@ -579,8 +581,6 @@
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2742200248
 #EXTINF:-1 tvg-id="UNATV.rs" tvg-name="UNA TV" tvg-logo="https://geil.to/live2/logo/3221509248.png" group-title="BALKAN (GEIL)",UNA TV
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3221509248
-#EXTINF:-1 tvg-id="Vavoom.rs" tvg-name="VAVOOM" group-title="BALKAN (GEIL)",VAVOOM
-/manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1411303991
 #EXTINF:-1 tvg-id="ViasatExplore.ba" tvg-name="VIASAT EXPLORE" tvg-logo="https://geil.to/live2/logo/2230799510.png" group-title="BALKAN (GEIL)",VIASAT EXPLORE
 /manifest.m3u8?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F2230799510
 #EXTINF:-1 tvg-id="ViasatHistory.ba" tvg-name="VIASAT HISTORY" group-title="BALKAN (GEIL)",VIASAT HISTORY
