@@ -1,12 +1,12 @@
 #EXTM3U url-tvg="https://iptv-epg.org/files/epg-hr.xml" x-tvg-url="https://iptv-epg.org/files/epg-hr.xml"
-#EXTINF:-1 tvg-id="24Kitchen.ba" tvg-name="24 KITCHEN" group-title="BALKAN (OHA)",24 KITCHEN
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F802245103
+#EXTINF:-1 tvg-id="24Kitchen.ba" tvg-name="24 KITCHEN" tvg-logo="https://oha.to/live2/logo/587942529.png" group-title="BALKAN (OHA)",24 KITCHEN
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F587942529
 #EXTINF:-1 tvg-id="AdriaTV.me" tvg-name="ADRIA TV" group-title="BALKAN (OHA)",ADRIA TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F353958916
+#EXTINF:-1 tvg-id="AdriaticSport1.ba" tvg-name="ADRIATIC SPORT 1" group-title="BALKAN (OHA)",ADRIATIC SPORT 1
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3645291205
 #EXTINF:-1 tvg-id="AdriaticSport2.ba" tvg-name="ADRIATIC SPORT 2" group-title="BALKAN (OHA)",ADRIATIC SPORT 2
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2665922581
-#EXTINF:-1 tvg-id="AlfaTV.ba" tvg-name="ALFA TV" tvg-logo="https://oha.to/live2/logo/572109402.png" group-title="BALKAN (OHA)",ALFA TV
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F572109402
 #EXTINF:-1 tvg-id="AlJazeeraBalkans.ba" tvg-name="ALJAZEERA BALKANS" tvg-logo="https://oha.to/live2/logo/1631085200.png" group-title="BALKAN (OHA)",ALJAZEERA BALKANS
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1631085200
 #EXTINF:-1 tvg-id="Amc.ba" tvg-name="AMC" group-title="BALKAN (OHA)",AMC
@@ -27,6 +27,8 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1441857735
 #EXTINF:-1 tvg-id="ArenaSport2.ba" tvg-name="ARENA SPORT 2 HD" group-title="BALKAN (OHA)",ARENA SPORT 2 HD
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2522975011
+#EXTINF:-1 tvg-id="ArenaSport2Premium.rs" tvg-name="ARENA SPORT 2 PREMIUM" tvg-logo="https://oha.to/live2/logo/4094009774.png" group-title="BALKAN (OHA)",ARENA SPORT 2 PREMIUM
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F4094009774
 #EXTINF:-1 tvg-id="ArenaSport2Srb.ba" tvg-name="ARENA SPORT 2 SRB" group-title="BALKAN (OHA)",ARENA SPORT 2 SRB
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3086581060
 #EXTINF:-1 tvg-id="ArenaSport3.ba" tvg-name="ARENA SPORT 3 HD" group-title="BALKAN (OHA)",ARENA SPORT 3 HD
@@ -53,26 +55,24 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1024017880
 #EXTINF:-1 tvg-id="ArenaSportPremium3.ba" tvg-name="ARENA SPORT PREMIUM 3" group-title="BALKAN (OHA)",ARENA SPORT PREMIUM 3
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F6909032
-#EXTINF:-1 tvg-id="ArenaTenis.ba" tvg-name="ARENA TENIS" group-title="BALKAN (OHA)",ARENA TENIS
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1267600786
+#EXTINF:-1 tvg-id="AtvBanjaLuka.ba" tvg-name="ATV BANJA LUKA" group-title="BALKAN (OHA)",ATV BANJA LUKA
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F4233589405
 #EXTINF:-1 tvg-id="Axn.ba" tvg-name="AXN" group-title="BALKAN (OHA)",AXN
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2587266077
 #EXTINF:-1 tvg-id="AxnAdria.ba" tvg-name="AXN ADRIA" group-title="BALKAN (OHA)",AXN ADRIA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1781921808
-#EXTINF:-1 tvg-id="AxnSpin.ba" tvg-name="AXN SPIN" tvg-logo="https://oha.to/live2/logo/1099487210.png" group-title="BALKAN (OHA)",AXN SPIN
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1099487210
+#EXTINF:-1 tvg-id="AxnSpin.ba" tvg-name="AXN SPIN" group-title="BALKAN (OHA)",AXN SPIN
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1179697406
 #EXTINF:-1 tvg-id="BabyTv.ba" tvg-name="BABY TV" tvg-logo="https://oha.to/live2/logo/3166119033.png" group-title="BALKAN (OHA)",BABY TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3166119033
 #EXTINF:-1 tvg-id="Balkanika.ba" tvg-name="BALKANIKA" group-title="BALKAN (OHA)",BALKANIKA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2398384130
-#EXTINF:-1 tvg-id="BbcEarth.ba" tvg-name="BBC EARTH" group-title="BALKAN (OHA)",BBC EARTH
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1561391128
-#EXTINF:-1 tvg-id="BHT1.ba" tvg-name="BHT 1" tvg-logo="https://oha.to/live2/logo/3265703113.png" group-title="BALKAN (OHA)",BHT 1
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3265703113
-#EXTINF:-1 tvg-id="BNMusic.ba" tvg-name="BN MUSIC" tvg-logo="https://oha.to/live2/logo/490769929.png" group-title="BALKAN (OHA)",BN MUSIC
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F490769929
-#EXTINF:-1 tvg-id="BravoMusic.rs" tvg-name="BRAVO MUSIC" group-title="BALKAN (OHA)",BRAVO MUSIC
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1791418334
+#EXTINF:-1 tvg-id="BbcEarth.ba" tvg-name="BBC EARTH" tvg-logo="https://oha.to/live2/logo/1595188996.png" group-title="BALKAN (OHA)",BBC EARTH
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1595188996
+#EXTINF:-1 tvg-id="BNMusic.ba" tvg-name="BN MUSIC" group-title="BALKAN (OHA)",BN MUSIC
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F446208285
+#EXTINF:-1 tvg-id="BN2.ba" tvg-name="BN2" tvg-logo="https://oha.to/live2/logo/1061880403.png" group-title="BALKAN (OHA)",BN2
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1061880403
 #EXTINF:-1 tvg-id="CartoonNetwork.ba" tvg-name="CARTOON NETWORK" group-title="BALKAN (OHA)",CARTOON NETWORK
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F4201794202
 #EXTINF:-1 tvg-id="CcExtra.ba" tvg-name="CC EXTRA" group-title="BALKAN (OHA)",CC EXTRA
@@ -83,22 +83,22 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F355106282
 #EXTINF:-1 tvg-id="CineSelect2.ba" tvg-name="CINE+ SELECT 2" group-title="BALKAN (OHA)",CINE+ SELECT 2
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3519388760
+#EXTINF:-1 tvg-id="CineSelect5.ba" tvg-name="CINE+ SELECT 5" group-title="BALKAN (OHA)",CINE+ SELECT 5
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1675968584
 #EXTINF:-1 tvg-id="CineSelect6.ba" tvg-name="CINE+ SELECT 6" group-title="BALKAN (OHA)",CINE+ SELECT 6
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F608516760
-#EXTINF:-1 tvg-id="CineSelect7.ba" tvg-name="CINE+ SELECT 7" group-title="BALKAN (OHA)",CINE+ SELECT 7
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F421860136
 #EXTINF:-1 tvg-id="CineSelect9.ba" tvg-name="CINE+ SELECT 9" group-title="BALKAN (OHA)",CINE+ SELECT 9
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2786438473
 #EXTINF:-1 tvg-id="CinemaTvBh.ba" tvg-name="CINEMA TV BH" group-title="BALKAN (OHA)",CINEMA TV BH
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3863662541
 #EXTINF:-1 tvg-id="Cinemania.rs" tvg-name="CINEMANIA" group-title="BALKAN (OHA)",CINEMANIA
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3999207369
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2763008054
 #EXTINF:-1 tvg-id="Cinemax.ba" tvg-name="CINEMAX" tvg-logo="https://oha.to/live2/logo/2776919121.png" group-title="BALKAN (OHA)",CINEMAX
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2776919121
 #EXTINF:-1 tvg-id="Cinemax1.ba" tvg-name="CINEMAX 1 HD" group-title="BALKAN (OHA)",CINEMAX 1 HD
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2636960944
-#EXTINF:-1 tvg-id="Cinemax2.ba" tvg-name="CINEMAX 2" group-title="BALKAN (OHA)",CINEMAX 2
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F825705807
+#EXTINF:-1 tvg-id="Cinemax2.ba" tvg-name="CINEMAX 2" tvg-logo="https://oha.to/live2/logo/858985043.png" group-title="BALKAN (OHA)",CINEMAX 2
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F858985043
 #EXTINF:-1 tvg-id="Cinestar.ba" tvg-name="CINESTAR" group-title="BALKAN (OHA)",CINESTAR
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3780174251
 #EXTINF:-1 tvg-id="CinestarAction.ba" tvg-name="CINESTAR ACTION" group-title="BALKAN (OHA)",CINESTAR ACTION
@@ -109,8 +109,6 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1202980829
 #EXTINF:-1 tvg-id="CinestarFantasy.ba" tvg-name="CINESTAR FANTASY" group-title="BALKAN (OHA)",CINESTAR FANTASY
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2407104780
-#EXTINF:-1 tvg-id="CinestarPremiere1.ba" tvg-name="CINESTAR PREMIERE 1" group-title="BALKAN (OHA)",CINESTAR PREMIERE 1
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2024576859
 #EXTINF:-1 tvg-id="CinestarPremiere2.ba" tvg-name="CINESTAR PREMIERE 2" group-title="BALKAN (OHA)",CINESTAR PREMIERE 2
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F993512041
 #EXTINF:-1 tvg-id="CinestarTv.ba" tvg-name="CINESTAR TV" group-title="BALKAN (OHA)",CINESTAR TV
@@ -125,8 +123,6 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F540984857
 #EXTINF:-1 tvg-id="CineStarTVFantasy.hr" tvg-name="CINESTAR TV FANTASY" tvg-logo="https://oha.to/live2/logo/198071826.png" group-title="BALKAN (OHA)",CINESTAR TV FANTASY
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F198071826
-#EXTINF:-1 tvg-id="CineStarTVPremiere1.hr" tvg-name="CINESTAR TV PREMIERE 1" tvg-logo="https://oha.to/live2/logo/3576189761.png" group-title="BALKAN (OHA)",CINESTAR TV PREMIERE 1
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3576189761
 #EXTINF:-1 tvg-id="CineStarTVPremiere2.hr" tvg-name="CINESTAR TV PREMIERE 2" tvg-logo="https://oha.to/live2/logo/2458397073.png" group-title="BALKAN (OHA)",CINESTAR TV PREMIERE 2
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2458397073
 #EXTINF:-1 tvg-id="CityTV.ba" tvg-name="CITY TV" tvg-logo="https://oha.to/live2/logo/2973008054.png" group-title="BALKAN (OHA)",CITY TV
@@ -155,12 +151,12 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1555492746
 #EXTINF:-1 tvg-id="DiscoveryTurboXtra.ba" tvg-name="DISCOVERY TURBO XTRA (DTX)" group-title="BALKAN (OHA)",DISCOVERY TURBO XTRA (DTX)
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1789028490
-#EXTINF:-1 tvg-id="Diva.ba" tvg-name="DIVA" tvg-logo="https://oha.to/live2/logo/1212461086.png" group-title="BALKAN (OHA)",DIVA
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1212461086
+#EXTINF:-1 tvg-id="DiscoveryWorld.ba" tvg-name="DISCOVERY WORLD" tvg-logo="https://oha.to/live2/logo/3759973215.png" group-title="BALKAN (OHA)",DISCOVERY WORLD
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3759973215
+#EXTINF:-1 tvg-id="DisneyChannel.ba" tvg-name="DISNEY CHANNEL" group-title="BALKAN (OHA)",DISNEY CHANNEL
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3093326914
 #EXTINF:-1 tvg-id="DMSat.rs" tvg-name="DM SAT" group-title="BALKAN (OHA)",DM SAT
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3274058933
-#EXTINF:-1 tvg-id="DMCTelevizija.hr" tvg-name="DMC TELEVIZIJA" group-title="BALKAN (OHA)",DMC TELEVIZIJA
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F930753178
 #EXTINF:-1 tvg-id="DobraDjecija.ba" tvg-name="DOBRA DJECIJA" group-title="BALKAN (OHA)",DOBRA DJECIJA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3171906554
 #EXTINF:-1 tvg-id="DobraExclusive.ba" tvg-name="DOBRA EXCLUSIVE" group-title="BALKAN (OHA)",DOBRA EXCLUSIVE
@@ -185,10 +181,8 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2095546389
 #EXTINF:-1 tvg-id="E.ba" tvg-name="E!" tvg-logo="https://oha.to/live2/logo/1514394123.png" group-title="BALKAN (OHA)",E!
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1514394123
-#EXTINF:-1 tvg-id="Elita8Live2.ba" tvg-name="ELITA8 LIVE 2" group-title="BALKAN (OHA)",ELITA8 LIVE 2
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3498246128
-#EXTINF:-1 tvg-id="EpicDrama.ba" tvg-name="EPIC DRAMA" group-title="BALKAN (OHA)",EPIC DRAMA
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3559293169
+#EXTINF:-1 tvg-id="Elita8Live1.ba" tvg-name="ELITA8 LIVE 1" group-title="BALKAN (OHA)",ELITA8 LIVE 1
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2535621920
 #EXTINF:-1 tvg-id="EuroCinema1.rs" tvg-name="EURO CINEMA 1" tvg-logo="https://oha.to/live2/logo/2233020299.png" group-title="BALKAN (OHA)",EURO CINEMA 1
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2233020299
 #EXTINF:-1 tvg-id="EuroCinema2.rs" tvg-name="EURO CINEMA 2" tvg-logo="https://oha.to/live2/logo/3266925915.png" group-title="BALKAN (OHA)",EURO CINEMA 2
@@ -205,8 +199,6 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2440641948
 #EXTINF:-1 tvg-id="Federalnatelevizija.ba" tvg-name="FEDERALNA TELEVIZIJA" group-title="BALKAN (OHA)",FEDERALNA TELEVIZIJA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F106979797
-#EXTINF:-1 tvg-id="Federalnatelevizija.ba" tvg-name="FEDERALNA TV" tvg-logo="https://oha.to/live2/logo/949584386.png" group-title="BALKAN (OHA)",FEDERALNA TV
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F949584386
 #EXTINF:-1 tvg-id="Filmbox.ba" tvg-name="FILMBOX" group-title="BALKAN (OHA)",FILMBOX
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3850560185
 #EXTINF:-1 tvg-id="FilmboxExtra.ba" tvg-name="FILMBOX EXTRA" group-title="BALKAN (OHA)",FILMBOX EXTRA
@@ -219,8 +211,8 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F445499990
 #EXTINF:-1 tvg-id="FoxCrime.hr" tvg-name="FOX CRIME" group-title="BALKAN (OHA)",FOX CRIME
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3026952039
-#EXTINF:-1 tvg-id="FoxLife.hr" tvg-name="FOX LIFE" group-title="BALKAN (OHA)",FOX LIFE
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3243625503
+#EXTINF:-1 tvg-id="FoxLife.hr" tvg-name="FOX LIFE" tvg-logo="https://oha.to/live2/logo/1228302300.png" group-title="BALKAN (OHA)",FOX LIFE
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1228302300
 #EXTINF:-1 tvg-id="FoxMovies.hr" tvg-name="FOX MOVIES" group-title="BALKAN (OHA)",FOX MOVIES
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2183237728
 #EXTINF:-1 tvg-id="GoraPremiere1.ba" tvg-name="GORA PREMIERE 1" group-title="BALKAN (OHA)",GORA PREMIERE 1
@@ -253,16 +245,14 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3030196232
 #EXTINF:-1 tvg-id="Hbo.ba" tvg-name="HBO HD" group-title="BALKAN (OHA)",HBO HD
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1525351276
-#EXTINF:-1 tvg-id="HemaTV.ba" tvg-name="HEMA TV" tvg-logo="https://oha.to/live2/logo/655636936.png" group-title="BALKAN (OHA)",HEMA TV
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F655636936
 #EXTINF:-1 tvg-id="Hgtv.ba" tvg-name="HGTV" group-title="BALKAN (OHA)",HGTV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2946833751
+#EXTINF:-1 tvg-id="History.ba" tvg-name="HISTORY" tvg-logo="https://oha.to/live2/logo/1149646634.png" group-title="BALKAN (OHA)",HISTORY
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1149646634
 #EXTINF:-1 tvg-id="History2.ba" tvg-name="HISTORY 2" group-title="BALKAN (OHA)",HISTORY 2
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F21335052
 #EXTINF:-1 tvg-id="HistoryChannel.ba" tvg-name="HISTORY CHANNEL" group-title="BALKAN (OHA)",HISTORY CHANNEL
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1761826370
-#EXTINF:-1 tvg-id="History.ba" tvg-name="HISTORY HD" group-title="BALKAN (OHA)",HISTORY HD
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F639412623
 #EXTINF:-1 tvg-id="HitBrcko.ba" tvg-name="HIT BRCKO" group-title="BALKAN (OHA)",HIT BRCKO
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2253144925
 #EXTINF:-1 tvg-id="HITTelevizija.ba" tvg-name="HIT TELEVIZIJA" tvg-logo="https://oha.to/live2/logo/1129689780.png" group-title="BALKAN (OHA)",HIT TELEVIZIJA
@@ -277,12 +267,12 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2919225623
 #EXTINF:-1 tvg-id="HRT4.hr" tvg-name="HRT 4" group-title="BALKAN (OHA)",HRT 4
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F534709511
-#EXTINF:-1 tvg-id="IDJKids.rs" tvg-name="IDJ KIDS" group-title="BALKAN (OHA)",IDJ KIDS
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2494427928
 #EXTINF:-1 tvg-id="IDJTV.rs" tvg-name="IDJ TV" group-title="BALKAN (OHA)",IDJ TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F789293011
 #EXTINF:-1 tvg-id="InformerTV.rs" tvg-name="INFORMER TV" tvg-logo="https://oha.to/live2/logo/2630264434.png" group-title="BALKAN (OHA)",INFORMER TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2630264434
+#EXTINF:-1 tvg-id="InvestigationDiscovery.ba" tvg-name="INVESTIGATION DISCOVERY" tvg-logo="https://oha.to/live2/logo/961900723.png" group-title="BALKAN (OHA)",INVESTIGATION DISCOVERY
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F961900723
 #EXTINF:-1 tvg-id="IzvornaTV.ba" tvg-name="IZVORNA TV" group-title="BALKAN (OHA)",IZVORNA TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2180774477
 #EXTINF:-1 tvg-id="JugotonTv.ba" tvg-name="JUGOTON TV" group-title="BALKAN (OHA)",JUGOTON TV
@@ -311,6 +301,8 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F861731842
 #EXTINF:-1 tvg-id="MasaIMedo.ba" tvg-name="MASA I MEDO" group-title="BALKAN (OHA)",MASA I MEDO
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F428491796
+#EXTINF:-1 tvg-id="MaxSport1.ba" tvg-name="MAX SPORT 1" group-title="BALKAN (OHA)",MAX SPORT 1
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1904173376
 #EXTINF:-1 tvg-id="MaxcroSelect3.ba" tvg-name="MAXCRO SELECT 3" group-title="BALKAN (OHA)",MAXCRO SELECT 3
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F784279434
 #EXTINF:-1 tvg-id="MaxcroSelect6.ba" tvg-name="MAXCRO SELECT 6" group-title="BALKAN (OHA)",MAXCRO SELECT 6
@@ -331,10 +323,10 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2308335794
 #EXTINF:-1 tvg-id="MTVIgman.ba" tvg-name="MTV IGMAN" tvg-logo="https://oha.to/live2/logo/695607960.png" group-title="BALKAN (OHA)",MTV IGMAN
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F695607960
-#EXTINF:-1 tvg-id="MyTv.ba" tvg-name="MY TV" group-title="BALKAN (OHA)",MY TV
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F243810847
-#EXTINF:-1 tvg-id="NatGeo.ba" tvg-name="NAT GEO" group-title="BALKAN (OHA)",NAT GEO
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3939261835
+#EXTINF:-1 tvg-id="N1.ba" tvg-name="N1" tvg-logo="https://oha.to/live2/logo/1348777290.png" group-title="BALKAN (OHA)",N1
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1348777290
+#EXTINF:-1 tvg-id="NatGeo.ba" tvg-name="NAT GEO" tvg-logo="https://oha.to/live2/logo/822301016.png" group-title="BALKAN (OHA)",NAT GEO
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F822301016
 #EXTINF:-1 tvg-id="NatGeoWild.ba" tvg-name="NAT GEO WILD" group-title="BALKAN (OHA)",NAT GEO WILD
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2112036279
 #EXTINF:-1 tvg-id="NationalGeoWild.ba" tvg-name="NATIONAL GEO WILD HD" group-title="BALKAN (OHA)",NATIONAL GEO WILD HD
@@ -362,7 +354,7 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 #EXTINF:-1 tvg-id="Nickelodeon.hr" tvg-name="NICKELODEON" tvg-logo="https://oha.to/live2/logo/3688484569.png" group-title="BALKAN (OHA)",NICKELODEON
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3688484569
 #EXTINF:-1 tvg-id="NickelodeonHr.ba" tvg-name="NICKELODEON HR" group-title="BALKAN (OHA)",NICKELODEON HR
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F543917900
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1246262761
 #EXTINF:-1 tvg-id="NickjrHr.ba" tvg-name="NICKJR HR" group-title="BALKAN (OHA)",NICKJR HR
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3723378765
 #EXTINF:-1 tvg-id="Nicktoons.ba" tvg-name="NICKTOONS" group-title="BALKAN (OHA)",NICKTOONS
@@ -394,17 +386,15 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 #EXTINF:-1 tvg-id="Pink1.ba" tvg-name="PINK 1" group-title="BALKAN (OHA)",PINK 1
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2085201572
 #EXTINF:-1 tvg-id="Pink2.ba" tvg-name="PINK 2" group-title="BALKAN (OHA)",PINK 2
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F4093993497
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1005182068
 #EXTINF:-1 tvg-id="Pink3.ba" tvg-name="PINK 3" group-title="BALKAN (OHA)",PINK 3
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3378858921
 #EXTINF:-1 tvg-id="PinkAction.rs" tvg-name="PINK ACTION" group-title="BALKAN (OHA)",PINK ACTION
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1266026394
-#EXTINF:-1 tvg-id="NovaTV.ba" tvg-name="PINK BH" tvg-logo="https://oha.to/live2/logo/2333021344.png" group-title="BALKAN (OHA)",PINK BH
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2333021344
 #EXTINF:-1 tvg-id="PinkBravo.ba" tvg-name="PINK BRAVO" group-title="BALKAN (OHA)",PINK BRAVO
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1858421691
 #EXTINF:-1 tvg-id="PinkClassic.rs" tvg-name="PINK CLASSIC" group-title="BALKAN (OHA)",PINK CLASSIC
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F366694651
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2552855542
 #EXTINF:-1 tvg-id="PinkComedy.rs" tvg-name="PINK COMEDY" group-title="BALKAN (OHA)",PINK COMEDY
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F4042990906
 #EXTINF:-1 tvg-id="PinkCrimeMystery.rs" tvg-name="PINK CRIME & MYSTERY" group-title="BALKAN (OHA)",PINK CRIME & MYSTERY
@@ -427,8 +417,6 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1019415557
 #EXTINF:-1 tvg-id="PinkHits.rs" tvg-name="PINK HITS" group-title="BALKAN (OHA)",PINK HITS
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1628980320
-#EXTINF:-1 tvg-id="PinkHits2.rs" tvg-name="PINK HITS 2" group-title="BALKAN (OHA)",PINK HITS 2
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1635528611
 #EXTINF:-1 tvg-id="PinkHorror.rs" tvg-name="PINK HORROR" group-title="BALKAN (OHA)",PINK HORROR
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1475437684
 #EXTINF:-1 tvg-id="PinkKids.rs" tvg-name="PINK KIDS" group-title="BALKAN (OHA)",PINK KIDS
@@ -455,18 +443,16 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2231709942
 #EXTINF:-1 tvg-id="PinkPlus.rs" tvg-name="PINK PLUS" group-title="BALKAN (OHA)",PINK PLUS
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F500020483
-#EXTINF:-1 tvg-id="PinkPlusTv.ba" tvg-name="PINK PLUS TV" group-title="BALKAN (OHA)",PINK PLUS TV
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2497251648
 #EXTINF:-1 tvg-id="PinkPremium.rs" tvg-name="PINK PREMIUM" group-title="BALKAN (OHA)",PINK PREMIUM
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F671059582
 #EXTINF:-1 tvg-id="PinkReality.rs" tvg-name="PINK REALITY" group-title="BALKAN (OHA)",PINK REALITY
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F4167644502
 #EXTINF:-1 tvg-id="PinkRomance.rs" tvg-name="PINK ROMANCE" group-title="BALKAN (OHA)",PINK ROMANCE
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3961402740
-#EXTINF:-1 tvg-id="PinkSciFiFantasy.rs" tvg-name="PINK SCI FI & FANTASY" group-title="BALKAN (OHA)",PINK SCI FI & FANTASY
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2309828666
+#EXTINF:-1 tvg-id="PinkSciFiFantasy.rs" tvg-name="PINK SCI-FI & FANTASY" group-title="BALKAN (OHA)",PINK SCI-FI & FANTASY
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F559958860
 #EXTINF:-1 tvg-id="PinkSerije.rs" tvg-name="PINK SERIJE" group-title="BALKAN (OHA)",PINK SERIJE
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3210378316
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F4198860512
 #EXTINF:-1 tvg-id="PinkShow.rs" tvg-name="PINK SHOW" group-title="BALKAN (OHA)",PINK SHOW
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F817893838
 #EXTINF:-1 tvg-id="PinkSoap.rs" tvg-name="PINK SOAP" group-title="BALKAN (OHA)",PINK SOAP
@@ -485,8 +471,8 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2507990858
 #EXTINF:-1 tvg-id="PodrinjeTv.ba" tvg-name="PODRINJE TV" group-title="BALKAN (OHA)",PODRINJE TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F236296466
-#EXTINF:-1 tvg-id="PosavinaTV.ba" tvg-name="POSAVINA TV" group-title="BALKAN (OHA)",POSAVINA TV
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F139247412
+#EXTINF:-1 tvg-id="PosavinaTV.ba" tvg-name="POSAVINA TV" tvg-logo="https://oha.to/live2/logo/3130225182.png" group-title="BALKAN (OHA)",POSAVINA TV
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3130225182
 #EXTINF:-1 tvg-id="PrvaKick.rs" tvg-name="PRVA KICK" group-title="BALKAN (OHA)",PRVA KICK
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3746124118
 #EXTINF:-1 tvg-id="PrvaMax.rs" tvg-name="PRVA MAX" group-title="BALKAN (OHA)",PRVA MAX
@@ -513,26 +499,22 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1016762712
 #EXTINF:-1 tvg-id="RTLCrime.hr" tvg-name="RTL CRIME" group-title="BALKAN (OHA)",RTL CRIME
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2708798092
-#EXTINF:-1 tvg-id="RTLKockica.hr" tvg-name="RTL KOCKICA" tvg-logo="https://oha.to/live2/logo/3251758357.png" group-title="BALKAN (OHA)",RTL KOCKICA
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3251758357
+#EXTINF:-1 tvg-id="RTLKockica.hr" tvg-name="RTL KOCKICA" group-title="BALKAN (OHA)",RTL KOCKICA
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1930307647
 #EXTINF:-1 tvg-id="RTLLiving.hr" tvg-name="RTL LIVING" tvg-logo="https://oha.to/live2/logo/2983585576.png" group-title="BALKAN (OHA)",RTL LIVING
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2983585576
 #EXTINF:-1 tvg-id="RTLPassion.hr" tvg-name="RTL PASSION" group-title="BALKAN (OHA)",RTL PASSION
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F370959430
-#EXTINF:-1 tvg-id="RtlPlus.ba" tvg-name="RTL PLUS" group-title="BALKAN (OHA)",RTL PLUS
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F4134849174
 #EXTINF:-1 tvg-id="Rtrs.ba" tvg-name="RTRS" group-title="BALKAN (OHA)",RTRS
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F173136522
+#EXTINF:-1 tvg-id="RTRSplus.ba" tvg-name="RTRS PLUS" tvg-logo="https://oha.to/live2/logo/928517033.png" group-title="BALKAN (OHA)",RTRS PLUS
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F928517033
 #EXTINF:-1 tvg-id="RTRSTV.ba" tvg-name="RTRS TV" tvg-logo="https://oha.to/live2/logo/4006016167.png" group-title="BALKAN (OHA)",RTRS TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F4006016167
 #EXTINF:-1 tvg-id="RTS1.rs" tvg-name="RTS 1" group-title="BALKAN (OHA)",RTS 1
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3977868689
 #EXTINF:-1 tvg-id="RTS2.rs" tvg-name="RTS 2" group-title="BALKAN (OHA)",RTS 2
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2864254785
-#EXTINF:-1 tvg-id="RTS3.rs" tvg-name="RTS 3" group-title="BALKAN (OHA)",RTS 3
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2547590897
-#EXTINF:-1 tvg-id="RTSSvet.rs" tvg-name="RTS SVET" group-title="BALKAN (OHA)",RTS SVET
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3688766735
 #EXTINF:-1 tvg-id="RTSTrezor.rs" tvg-name="RTS TREZOR" group-title="BALKAN (OHA)",RTS TREZOR
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F506589367
 #EXTINF:-1 tvg-id="RTSZivot.rs" tvg-name="RTS ZIVOT" group-title="BALKAN (OHA)",RTS ZIVOT
@@ -541,12 +523,20 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3206634038
 #EXTINF:-1 tvg-id="RTVBudva.me" tvg-name="RTV BUDVA" group-title="BALKAN (OHA)",RTV BUDVA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F265361885
+#EXTINF:-1 tvg-id="RtvHercegBosne.ba" tvg-name="RTV HERCEG BOSNE" tvg-logo="https://oha.to/live2/logo/546689730.png" group-title="BALKAN (OHA)",RTV HERCEG BOSNE
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F546689730
 #EXTINF:-1 tvg-id="RTVSana.ba" tvg-name="RTV SANA" tvg-logo="https://oha.to/live2/logo/1519487790.png" group-title="BALKAN (OHA)",RTV SANA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1519487790
 #EXTINF:-1 tvg-id="RTVVisoko.ba" tvg-name="RTV VISOKO" tvg-logo="https://oha.to/live2/logo/754651832.png" group-title="BALKAN (OHA)",RTV VISOKO
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F754651832
 #EXTINF:-1 tvg-id="RTVZenica.ba" tvg-name="RTV ZENICA" tvg-logo="https://oha.to/live2/logo/134098158.png" group-title="BALKAN (OHA)",RTV ZENICA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F134098158
+#EXTINF:-1 tvg-id="SciFi.rs" tvg-name="SCIFI" group-title="BALKAN (OHA)",SCIFI
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1488837929
+#EXTINF:-1 tvg-id="SeharaTv.ba" tvg-name="SEHARA TV" tvg-logo="https://oha.to/live2/logo/866066055.png" group-title="BALKAN (OHA)",SEHARA TV
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F866066055
+#EXTINF:-1 tvg-id="SevdahTV.ba" tvg-name="SEVDAH TV" tvg-logo="https://oha.to/live2/logo/2738118545.png" group-title="BALKAN (OHA)",SEVDAH TV
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2738118545
 #EXTINF:-1 tvg-id="SmartTelevizija.ba" tvg-name="SMART TELEVIZIJA" tvg-logo="https://oha.to/live2/logo/3125687685.png" group-title="BALKAN (OHA)",SMART TELEVIZIJA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3125687685
 #EXTINF:-1 tvg-id="SosKanal.ba" tvg-name="SOS KANAL" group-title="BALKAN (OHA)",SOS KANAL
@@ -563,8 +553,6 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1308238993
 #EXTINF:-1 tvg-id="SportKlub7.ba" tvg-name="SPORT KLUB 7" group-title="BALKAN (OHA)",SPORT KLUB 7
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F926578673
-#EXTINF:-1 tvg-id="SportKlub8.ba" tvg-name="SPORT KLUB 8" group-title="BALKAN (OHA)",SPORT KLUB 8
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3043680288
 #EXTINF:-1 tvg-id="SportKlubFight.ba" tvg-name="SPORT KLUB FIGHT" tvg-logo="https://oha.to/live2/logo/3944612551.png" group-title="BALKAN (OHA)",SPORT KLUB FIGHT
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3944612551
 #EXTINF:-1 tvg-id="SportKlubGolf.ba" tvg-name="SPORT KLUB GOLF" group-title="BALKAN (OHA)",SPORT KLUB GOLF
@@ -573,16 +561,26 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1645162648
 #EXTINF:-1 tvg-id="SportskaTV.hr" tvg-name="SPORTSKA TV" group-title="BALKAN (OHA)",SPORTSKA TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1583059029
+#EXTINF:-1 tvg-id="StarChannel.ba" tvg-name="STAR CHANNEL" group-title="BALKAN (OHA)",STAR CHANNEL
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2996132298
 #EXTINF:-1 tvg-id="StarCrime.ba" tvg-name="STAR CRIME" tvg-logo="https://oha.to/live2/logo/852536790.png" group-title="BALKAN (OHA)",STAR CRIME
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F852536790
 #EXTINF:-1 tvg-id="StarMovies.ba" tvg-name="STAR MOVIES" group-title="BALKAN (OHA)",STAR MOVIES
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1300525240
-#EXTINF:-1 tvg-id="Tlc.ba" tvg-name="TLC" group-title="BALKAN (OHA)",TLC
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3473390408
+#EXTINF:-1 tvg-id="SuperTV.ba" tvg-name="SUPER TV" tvg-logo="https://oha.to/live2/logo/2327216525.png" group-title="BALKAN (OHA)",SUPER TV
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2327216525
+#EXTINF:-1 tvg-id="Tlc.ba" tvg-name="TLC" tvg-logo="https://oha.to/live2/logo/2990523347.png" group-title="BALKAN (OHA)",TLC
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2990523347
+#EXTINF:-1 tvg-id="TntKids.ba" tvg-name="TNT KIDS" tvg-logo="https://oha.to/live2/logo/3721590485.png" group-title="BALKAN (OHA)",TNT KIDS
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3721590485
 #EXTINF:-1 tvg-id="TomAndJerry.ba" tvg-name="TOM AND JERRY" tvg-logo="https://oha.to/live2/logo/829106058.png" group-title="BALKAN (OHA)",TOM AND JERRY
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F829106058
 #EXTINF:-1 tvg-id="Tv5Islam.ba" tvg-name="TV 5 ISLAM" group-title="BALKAN (OHA)",TV 5 ISLAM
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2975285148
+#EXTINF:-1 tvg-id="TvBanovina.ba" tvg-name="TV BANOVINA" tvg-logo="https://oha.to/live2/logo/3793523698.png" group-title="BALKAN (OHA)",TV BANOVINA
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3793523698
+#EXTINF:-1 tvg-id="Tv1000.ba" tvg-name="TV1000" group-title="BALKAN (OHA)",TV1000
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2742200248
 #EXTINF:-1 tvg-id="TvsaSarajevo.ba" tvg-name="TVSA SARAJEVO" group-title="BALKAN (OHA)",TVSA SARAJEVO
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F3605622874
 #EXTINF:-1 tvg-id="ViasatExplore.ba" tvg-name="VIASAT EXPLORE" group-title="BALKAN (OHA)",VIASAT EXPLORE
@@ -597,5 +595,7 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F4549989
 #EXTINF:-1 tvg-id="Zadruga3.ba" tvg-name="ZADRUGA 3" group-title="BALKAN (OHA)",ZADRUGA 3
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1025852629
-#EXTINF:-1 tvg-id="Zadruga4.ba" tvg-name="ZADRUGA 4" group-title="BALKAN (OHA)",ZADRUGA 4
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F2399508677
+#EXTINF:-1 tvg-id="ZadrugaLive1.rs" tvg-name="ZADRUGA LIVE 1" group-title="BALKAN (OHA)",ZADRUGA LIVE 1
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F1955484242
+#EXTINF:-1 tvg-id="ZadrugaLive3.rs" tvg-name="ZADRUGA LIVE 3" group-title="BALKAN (OHA)",ZADRUGA LIVE 3
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Foha.to%2Flive%2Fplay%2F239993138
