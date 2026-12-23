@@ -3,6 +3,8 @@
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F802245103
 #EXTINF:-1 tvg-id="AdriaTV.me" tvg-name="ADRIA TV" group-title="BALKAN (VAVOO)",ADRIA TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F353958916
+#EXTINF:-1 tvg-id="AdriaticSport1.ba" tvg-name="ADRIATIC SPORT 1" group-title="BALKAN (VAVOO)",ADRIATIC SPORT 1
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3645291205
 #EXTINF:-1 tvg-id="AdriaticSport2.ba" tvg-name="ADRIATIC SPORT 2" group-title="BALKAN (VAVOO)",ADRIATIC SPORT 2
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2665922581
 #EXTINF:-1 tvg-id="AdriaticSport3.ba" tvg-name="ADRIATIC SPORT 3" group-title="BALKAN (VAVOO)",ADRIATIC SPORT 3
@@ -11,10 +13,12 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F572109402
 #EXTINF:-1 tvg-id="AlJazeeraBalkans.ba" tvg-name="ALJAZEERA BALKANS" tvg-logo="https://vavoo.to/live2/logo/1631085200.png" group-title="BALKAN (VAVOO)",ALJAZEERA BALKANS
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1631085200
+#EXTINF:-1 tvg-id="AlternativnaTV.ba" tvg-name="ALTERNATIVNA TV" group-title="BALKAN (VAVOO)",ALTERNATIVNA TV
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1165363416
 #EXTINF:-1 tvg-id="AMC.rs" tvg-name="AMC" group-title="BALKAN (VAVOO)",AMC
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2245194560
-#EXTINF:-1 tvg-id="AnimalPlanet.ba" tvg-name="ANIMAL PLANET" group-title="BALKAN (VAVOO)",ANIMAL PLANET
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2260062238
+#EXTINF:-1 tvg-id="Animal.Planet.HD.(BIH).ba" tvg-name="ANIMAL PLANET" group-title="BALKAN (VAVOO)",ANIMAL PLANET
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2168918882
 #EXTINF:-1 tvg-id="ArenaBox.ba" tvg-name="ARENA BOX" group-title="BALKAN (VAVOO)",ARENA BOX
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3839592343
 #EXTINF:-1 tvg-id="ArenaSport1.ba" tvg-name="ARENA SPORT 1 HD" group-title="BALKAN (VAVOO)",ARENA SPORT 1 HD
@@ -31,24 +35,18 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1441857735
 #EXTINF:-1 tvg-id="ArenaSport2.ba" tvg-name="ARENA SPORT 2 HD" group-title="BALKAN (VAVOO)",ARENA SPORT 2 HD
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2522975011
-#EXTINF:-1 tvg-id="ArenaSport2Premium.rs" tvg-name="ARENA SPORT 2 PREMIUM" tvg-logo="https://vavoo.to/live2/logo/4094009774.png" group-title="BALKAN (VAVOO)",ARENA SPORT 2 PREMIUM
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F4094009774
 #EXTINF:-1 tvg-id="ArenaSport2Srb.ba" tvg-name="ARENA SPORT 2 SRB" group-title="BALKAN (VAVOO)",ARENA SPORT 2 SRB
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3086581060
 #EXTINF:-1 tvg-id="ArenaSport3.ba" tvg-name="ARENA SPORT 3 HD" group-title="BALKAN (VAVOO)",ARENA SPORT 3 HD
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1523289021
-#EXTINF:-1 tvg-id="ArenaSport3Premium.rs" tvg-name="ARENA SPORT 3 PREMIUM" tvg-logo="https://vavoo.to/live2/logo/697530411.png" group-title="BALKAN (VAVOO)",ARENA SPORT 3 PREMIUM
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F697530411
 #EXTINF:-1 tvg-id="ArenaSport3Srb.ba" tvg-name="ARENA SPORT 3 SRB" group-title="BALKAN (VAVOO)",ARENA SPORT 3 SRB
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2692901127
 #EXTINF:-1 tvg-id="ArenaSport4Bih.ba" tvg-name="ARENA SPORT 4 BIH" group-title="BALKAN (VAVOO)",ARENA SPORT 4 BIH
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F652966221
 #EXTINF:-1 tvg-id="ArenaSport4.ba" tvg-name="ARENA SPORT 4 HD" group-title="BALKAN (VAVOO)",ARENA SPORT 4 HD
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1343128228
-#EXTINF:-1 tvg-id="ArenaSport4Srb.ba" tvg-name="ARENA SPORT 4 SRB" group-title="BALKAN (VAVOO)",ARENA SPORT 4 SRB
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3303212238
-#EXTINF:-1 tvg-id="ArenaSport5.hr" tvg-name="ARENA SPORT 5 [LIVE DURING EVENTS ONLY]" group-title="BALKAN (VAVOO)",ARENA SPORT 5 [LIVE DURING EVENTS ONLY]
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2118074007
+#EXTINF:-1 tvg-id="ArenaSport5.hr" tvg-name="ARENA SPORT 5 HD" group-title="BALKAN (VAVOO)",ARENA SPORT 5 HD
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2628026938
 #EXTINF:-1 tvg-id="ArenaSport5Premium.rs" tvg-name="ARENA SPORT 5 PREMIUM" group-title="BALKAN (VAVOO)",ARENA SPORT 5 PREMIUM
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2306254838
 #EXTINF:-1 tvg-id="ArenaSport5Srb.ba" tvg-name="ARENA SPORT 5 SRB" group-title="BALKAN (VAVOO)",ARENA SPORT 5 SRB
@@ -75,26 +73,22 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3166119033
 #EXTINF:-1 tvg-id="Balkanika.ba" tvg-name="BALKANIKA" group-title="BALKAN (VAVOO)",BALKANIKA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2398384130
-#EXTINF:-1 tvg-id="BbcEarth.ba" tvg-name="BBC EARTH" group-title="BALKAN (VAVOO)",BBC EARTH
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1561391128
-#EXTINF:-1 tvg-id="BHT1.ba" tvg-name="BHT 1" group-title="BALKAN (VAVOO)",BHT 1
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2942971146
+#EXTINF:-1 tvg-id="BbcEarth.ba" tvg-name="BBC EARTH" tvg-logo="https://vavoo.to/live2/logo/1595188996.png" group-title="BALKAN (VAVOO)",BBC EARTH
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1595188996
+#EXTINF:-1 tvg-id="BHT1.ba" tvg-name="BHT 1" tvg-logo="https://vavoo.to/live2/logo/3265703113.png" group-title="BALKAN (VAVOO)",BHT 1
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3265703113
 #EXTINF:-1 tvg-id="Bn.ba" tvg-name="BN" tvg-logo="https://vavoo.to/live2/logo/1545863727.png" group-title="BALKAN (VAVOO)",BN
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1545863727
 #EXTINF:-1 tvg-id="BNMusic.ba" tvg-name="BN MUSIC" group-title="BALKAN (VAVOO)",BN MUSIC
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F446208285
 #EXTINF:-1 tvg-id="BN2.ba" tvg-name="BN2" tvg-logo="https://vavoo.to/live2/logo/1061880403.png" group-title="BALKAN (VAVOO)",BN2
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1061880403
+#EXTINF:-1 tvg-id="BravoMusic.rs" tvg-name="BRAVO MUSIC" group-title="BALKAN (VAVOO)",BRAVO MUSIC
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1791418334
 #EXTINF:-1 tvg-id="CartoonNetwork.ba" tvg-name="CARTOON NETWORK" group-title="BALKAN (VAVOO)",CARTOON NETWORK
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F4201794202
 #EXTINF:-1 tvg-id="CcExtra.ba" tvg-name="CC EXTRA" group-title="BALKAN (VAVOO)",CC EXTRA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F867765469
-#EXTINF:-1 tvg-id="CineSelect1.ba" tvg-name="CINE+ SELECT 1" group-title="BALKAN (VAVOO)",CINE+ SELECT 1
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2523260552
-#EXTINF:-1 tvg-id="CineSelect10.ba" tvg-name="CINE+ SELECT 10" group-title="BALKAN (VAVOO)",CINE+ SELECT 10
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F355106282
-#EXTINF:-1 tvg-id="CineSelect2.ba" tvg-name="CINE+ SELECT 2" group-title="BALKAN (VAVOO)",CINE+ SELECT 2
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3519388760
 #EXTINF:-1 tvg-id="CineSelect4.ba" tvg-name="CINE+ SELECT 4" group-title="BALKAN (VAVOO)",CINE+ SELECT 4
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1585801720
 #EXTINF:-1 tvg-id="CineSelect5.ba" tvg-name="CINE+ SELECT 5" group-title="BALKAN (VAVOO)",CINE+ SELECT 5
@@ -103,18 +97,14 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F608516760
 #EXTINF:-1 tvg-id="CineSelect7.ba" tvg-name="CINE+ SELECT 7" group-title="BALKAN (VAVOO)",CINE+ SELECT 7
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F421860136
-#EXTINF:-1 tvg-id="CineSelect9.ba" tvg-name="CINE+ SELECT 9" group-title="BALKAN (VAVOO)",CINE+ SELECT 9
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2786438473
 #EXTINF:-1 tvg-id="CinemaTvBh.ba" tvg-name="CINEMA TV BH" group-title="BALKAN (VAVOO)",CINEMA TV BH
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3863662541
 #EXTINF:-1 tvg-id="Cinemania.rs" tvg-name="CINEMANIA" group-title="BALKAN (VAVOO)",CINEMANIA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3999207369
-#EXTINF:-1 tvg-id="Cinemax.ba" tvg-name="CINEMAX" tvg-logo="https://vavoo.to/live2/logo/2776919121.png" group-title="BALKAN (VAVOO)",CINEMAX
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2776919121
-#EXTINF:-1 tvg-id="Cinemax1.ba" tvg-name="CINEMAX 1" group-title="BALKAN (VAVOO)",CINEMAX 1
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1989623711
-#EXTINF:-1 tvg-id="Cinemax2.ba" tvg-name="CINEMAX 2" group-title="BALKAN (VAVOO)",CINEMAX 2
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F825705807
+#EXTINF:-1 tvg-id="Cinemax1.ba" tvg-name="CINEMAX 1 HD" group-title="BALKAN (VAVOO)",CINEMAX 1 HD
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2636960944
+#EXTINF:-1 tvg-id="Cinemax2.ba" tvg-name="CINEMAX 2" tvg-logo="https://vavoo.to/live2/logo/858985043.png" group-title="BALKAN (VAVOO)",CINEMAX 2
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F858985043
 #EXTINF:-1 tvg-id="Cinestar.ba" tvg-name="CINESTAR" group-title="BALKAN (VAVOO)",CINESTAR
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3780174251
 #EXTINF:-1 tvg-id="CineStar.TV.Action.HD.(RS).rs" tvg-name="CINESTAR ACTION" group-title="BALKAN (VAVOO)",CINESTAR ACTION
@@ -129,10 +119,10 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1057811851
 #EXTINF:-1 tvg-id="CinestarTv.ba" tvg-name="CINESTAR TV" group-title="BALKAN (VAVOO)",CINESTAR TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3677791084
+#EXTINF:-1 tvg-id="CineStarTV1.hr" tvg-name="CINESTAR TV 1" tvg-logo="https://vavoo.to/live2/logo/2669560148.png" group-title="BALKAN (VAVOO)",CINESTAR TV 1
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2669560148
 #EXTINF:-1 tvg-id="CineStarTV2.hr" tvg-name="CINESTAR TV 2" group-title="BALKAN (VAVOO)",CINESTAR TV 2
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F4087852378
-#EXTINF:-1 tvg-id="CineStarTVAction.hr" tvg-name="CINESTAR TV ACTION" tvg-logo="https://vavoo.to/live2/logo/3735821845.png" group-title="BALKAN (VAVOO)",CINESTAR TV ACTION
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3735821845
 #EXTINF:-1 tvg-id="CineStarTVComedy.hr" tvg-name="CINESTAR TV COMEDY" tvg-logo="https://vavoo.to/live2/logo/540984857.png" group-title="BALKAN (VAVOO)",CINESTAR TV COMEDY
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F540984857
 #EXTINF:-1 tvg-id="CineStarTVFantasy.hr" tvg-name="CINESTAR TV FANTASY" tvg-logo="https://vavoo.to/live2/logo/198071826.png" group-title="BALKAN (VAVOO)",CINESTAR TV FANTASY
@@ -141,8 +131,8 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3576189761
 #EXTINF:-1 tvg-id="CineStarTVPremiere2.hr" tvg-name="CINESTAR TV PREMIERE 2" tvg-logo="https://vavoo.to/live2/logo/2458397073.png" group-title="BALKAN (VAVOO)",CINESTAR TV PREMIERE 2
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2458397073
-#EXTINF:-1 tvg-id="CityTV.ba" tvg-name="CITY TV" tvg-logo="https://vavoo.to/live2/logo/2973008054.png" group-title="BALKAN (VAVOO)",CITY TV
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2973008054
+#EXTINF:-1 tvg-id="CityTV.ba" tvg-name="CITY TV" group-title="BALKAN (VAVOO)",CITY TV
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1794870373
 #EXTINF:-1 tvg-id="CityPlay.rs" tvg-name="CITYPLAY" group-title="BALKAN (VAVOO)",CITYPLAY
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3120372067
 #EXTINF:-1 tvg-id="CMCTV.hr" tvg-name="CMC TV" group-title="BALKAN (VAVOO)",CMC TV
@@ -169,12 +159,16 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1789028490
 #EXTINF:-1 tvg-id="DiscoveryWorld.ba" tvg-name="DISCOVERY WORLD" tvg-logo="https://vavoo.to/live2/logo/3759973215.png" group-title="BALKAN (VAVOO)",DISCOVERY WORLD
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3759973215
+#EXTINF:-1 tvg-id="Disney.Channel.hr" tvg-name="DISNEY CHANNEL" group-title="BALKAN (VAVOO)",DISNEY CHANNEL
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3093326914
 #EXTINF:-1 tvg-id="Diva.ba" tvg-name="DIVA" tvg-logo="https://vavoo.to/live2/logo/1212461086.png" group-title="BALKAN (VAVOO)",DIVA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1212461086
 #EXTINF:-1 tvg-id="DMSat.rs" tvg-name="DM SAT" group-title="BALKAN (VAVOO)",DM SAT
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3274058933
 #EXTINF:-1 tvg-id="DMCTelevizija.hr" tvg-name="DMC TELEVIZIJA" group-title="BALKAN (VAVOO)",DMC TELEVIZIJA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F930753178
+#EXTINF:-1 tvg-id="Dobra.ba" tvg-name="DOBRA" group-title="BALKAN (VAVOO)",DOBRA
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F5192107
 #EXTINF:-1 tvg-id="DobraDjecija.ba" tvg-name="DOBRA DJECIJA" group-title="BALKAN (VAVOO)",DOBRA DJECIJA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3171906554
 #EXTINF:-1 tvg-id="DobraExclusive.ba" tvg-name="DOBRA EXCLUSIVE" group-title="BALKAN (VAVOO)",DOBRA EXCLUSIVE
@@ -199,6 +193,8 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2095546389
 #EXTINF:-1 tvg-id="E.ba" tvg-name="E!" tvg-logo="https://vavoo.to/live2/logo/1514394123.png" group-title="BALKAN (VAVOO)",E!
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1514394123
+#EXTINF:-1 tvg-id="Elita8Live1.ba" tvg-name="ELITA8 LIVE 1" group-title="BALKAN (VAVOO)",ELITA8 LIVE 1
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2535621920
 #EXTINF:-1 tvg-id="Elita8Live3.ba" tvg-name="ELITA8 LIVE 3" group-title="BALKAN (VAVOO)",ELITA8 LIVE 3
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3991066176
 #EXTINF:-1 tvg-id="Elita8Live4.ba" tvg-name="ELITA8 LIVE 4" group-title="BALKAN (VAVOO)",ELITA8 LIVE 4
@@ -215,10 +211,10 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1308205307
 #EXTINF:-1 tvg-id="Eurosport1.ba" tvg-name="EUROSPORT 1" group-title="BALKAN (VAVOO)",EUROSPORT 1
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F330188485
-#EXTINF:-1 tvg-id="Eurosport2.ba" tvg-name="EUROSPORT 2" group-title="BALKAN (VAVOO)",EUROSPORT 2
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1410219029
 #EXTINF:-1 tvg-id="ExtraTV.hr" tvg-name="EXTRA TV" group-title="BALKAN (VAVOO)",EXTRA TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2440641948
+#EXTINF:-1 tvg-id="FACETV.ba" tvg-name="FACE TV" tvg-logo="https://vavoo.to/live2/logo/805398492.png" group-title="BALKAN (VAVOO)",FACE TV
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F805398492
 #EXTINF:-1 tvg-id="Federalnatelevizija.ba" tvg-name="FEDERALNA TELEVIZIJA" group-title="BALKAN (VAVOO)",FEDERALNA TELEVIZIJA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F106979797
 #EXTINF:-1 tvg-id="Federalnatelevizija.ba" tvg-name="FEDERALNA TV" tvg-logo="https://vavoo.to/live2/logo/949584386.png" group-title="BALKAN (VAVOO)",FEDERALNA TV
@@ -229,8 +225,8 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2174124399
 #EXTINF:-1 tvg-id="FilmboxPlus.ba" tvg-name="FILMBOX PLUS" group-title="BALKAN (VAVOO)",FILMBOX PLUS
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3436666239
-#EXTINF:-1 tvg-id="FoodNetwork.ba" tvg-name="FOOD NETWORK" tvg-logo="https://vavoo.to/live2/logo/3662258554.png" group-title="BALKAN (VAVOO)",FOOD NETWORK
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3662258554
+#EXTINF:-1 tvg-id="FoodNetwork.ba" tvg-name="FOOD NETWORK" group-title="BALKAN (VAVOO)",FOOD NETWORK
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F429517847
 #EXTINF:-1 tvg-id="Fox.hr" tvg-name="FOX" group-title="BALKAN (VAVOO)",FOX
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F445499990
 #EXTINF:-1 tvg-id="FoxCrime.hr" tvg-name="FOX CRIME" group-title="BALKAN (VAVOO)",FOX CRIME
@@ -241,20 +237,16 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2183237728
 #EXTINF:-1 tvg-id="GoraPremiere1.ba" tvg-name="GORA PREMIERE 1" group-title="BALKAN (VAVOO)",GORA PREMIERE 1
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2828585546
-#EXTINF:-1 tvg-id="Grand2.rs" tvg-name="GRAND 2" group-title="BALKAN (VAVOO)",GRAND 2
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F381504600
+#EXTINF:-1 tvg-id="GrandTv.ba" tvg-name="GRAND TV" group-title="BALKAN (VAVOO)",GRAND TV
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1537612094
 #EXTINF:-1 tvg-id="HAHA.rs" tvg-name="HAHA" group-title="BALKAN (VAVOO)",HAHA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1788977439
 #EXTINF:-1 tvg-id="HappyTv.ba" tvg-name="HAPPY TV" group-title="BALKAN (VAVOO)",HAPPY TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1442214730
-#EXTINF:-1 tvg-id="Hayat.ba" tvg-name="HAYAT" group-title="BALKAN (VAVOO)",HAYAT
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3601267133
 #EXTINF:-1 tvg-id="Hayat2.ba" tvg-name="HAYAT 2" tvg-logo="https://vavoo.to/live2/logo/1005969581.png" group-title="BALKAN (VAVOO)",HAYAT 2
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1005969581
 #EXTINF:-1 tvg-id="HayatFolk.ba" tvg-name="HAYAT FOLK" group-title="BALKAN (VAVOO)",HAYAT FOLK
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F4138302100
-#EXTINF:-1 tvg-id="HayatFolkBox.ba" tvg-name="HAYAT FOLK BOX" tvg-logo="https://vavoo.to/live2/logo/1348369557.png" group-title="BALKAN (VAVOO)",HAYAT FOLK BOX
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1348369557
 #EXTINF:-1 tvg-id="HayatMusic.ba" tvg-name="HAYAT MUSIC" group-title="BALKAN (VAVOO)",HAYAT MUSIC
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F206145844
 #EXTINF:-1 tvg-id="HayatMusicBox.ba" tvg-name="HAYAT MUSIC BOX" tvg-logo="https://vavoo.to/live2/logo/2001231385.png" group-title="BALKAN (VAVOO)",HAYAT MUSIC BOX
@@ -263,16 +255,12 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F165468085
 #EXTINF:-1 tvg-id="Hayatovci.ba" tvg-name="HAYATOVCI" group-title="BALKAN (VAVOO)",HAYATOVCI
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1368386480
-#EXTINF:-1 tvg-id="Hbo.ba" tvg-name="HBO" tvg-logo="https://vavoo.to/live2/logo/3988502808.png" group-title="BALKAN (VAVOO)",HBO
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3988502808
 #EXTINF:-1 tvg-id="HBO.2.rs" tvg-name="HBO 2 HD" group-title="BALKAN (VAVOO)",HBO 2 HD
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2249984707
 #EXTINF:-1 tvg-id="Hbo3.ba" tvg-name="HBO 3" group-title="BALKAN (VAVOO)",HBO 3
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3030196232
-#EXTINF:-1 tvg-id="HemaTV.ba" tvg-name="HEMA TV" tvg-logo="https://vavoo.to/live2/logo/655636936.png" group-title="BALKAN (VAVOO)",HEMA TV
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F655636936
-#EXTINF:-1 tvg-id="Hgtv.ba" tvg-name="HGTV" group-title="BALKAN (VAVOO)",HGTV
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2946833751
+#EXTINF:-1 tvg-id="HBO.rs" tvg-name="HBO HD" group-title="BALKAN (VAVOO)",HBO HD
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1525351276
 #EXTINF:-1 tvg-id="HistorijaTv.ba" tvg-name="HISTORIJA TV" group-title="BALKAN (VAVOO)",HISTORIJA TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F694607918
 #EXTINF:-1 tvg-id="History2.ba" tvg-name="HISTORY 2" group-title="BALKAN (VAVOO)",HISTORY 2
@@ -283,8 +271,6 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F639412623
 #EXTINF:-1 tvg-id="HitBrcko.ba" tvg-name="HIT BRCKO" group-title="BALKAN (VAVOO)",HIT BRCKO
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2253144925
-#EXTINF:-1 tvg-id="HITTelevizija.ba" tvg-name="HIT TELEVIZIJA" tvg-logo="https://vavoo.to/live2/logo/1129689780.png" group-title="BALKAN (VAVOO)",HIT TELEVIZIJA
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1129689780
 #EXTINF:-1 tvg-id="HNTV.hr" tvg-name="HNTV" group-title="BALKAN (VAVOO)",HNTV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F977098884
 #EXTINF:-1 tvg-id="HRT1.hr" tvg-name="HRT 1" group-title="BALKAN (VAVOO)",HRT 1
@@ -299,26 +285,20 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2494427928
 #EXTINF:-1 tvg-id="IDJTV.rs" tvg-name="IDJ TV" group-title="BALKAN (VAVOO)",IDJ TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F789293011
+#EXTINF:-1 tvg-id="InformerTV.rs" tvg-name="INFORMER TV" tvg-logo="https://vavoo.to/live2/logo/2630264434.png" group-title="BALKAN (VAVOO)",INFORMER TV
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2630264434
 #EXTINF:-1 tvg-id="InvestigationDiscovery.ba" tvg-name="INVESTIGATION DISCOVERY" tvg-logo="https://vavoo.to/live2/logo/961900723.png" group-title="BALKAN (VAVOO)",INVESTIGATION DISCOVERY
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F961900723
 #EXTINF:-1 tvg-id="IzvornaTV.ba" tvg-name="IZVORNA TV" tvg-logo="https://vavoo.to/live2/logo/2367813923.png" group-title="BALKAN (VAVOO)",IZVORNA TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2367813923
-#EXTINF:-1 tvg-id="JugotonTv.ba" tvg-name="JUGOTON TV" group-title="BALKAN (VAVOO)",JUGOTON TV
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2383601048
 #EXTINF:-1 tvg-id="Kafanska.ba" tvg-name="KAFANSKA" group-title="BALKAN (VAVOO)",KAFANSKA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1057298539
 #EXTINF:-1 tvg-id="Kcn1.ba" tvg-name="KCN 1" group-title="BALKAN (VAVOO)",KCN 1
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2634892423
-#EXTINF:-1 tvg-id="Kcn2.ba" tvg-name="KCN 2" group-title="BALKAN (VAVOO)",KCN 2
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3668786775
 #EXTINF:-1 tvg-id="KinoTV.hr" tvg-name="KINO TV" group-title="BALKAN (VAVOO)",KINO TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1392680291
-#EXTINF:-1 tvg-id="KlapeITambure.ba" tvg-name="KLAPE I TAMBURE" group-title="BALKAN (VAVOO)",KLAPE I TAMBURE
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1571019946
 #EXTINF:-1 tvg-id="Klasik.hr" tvg-name="KLASIK TV" group-title="BALKAN (VAVOO)",KLASIK TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F4019883638
-#EXTINF:-1 tvg-id="LooneyTunes.ba" tvg-name="LOONEY TUNES" group-title="BALKAN (VAVOO)",LOONEY TUNES
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2107037648
 #EXTINF:-1 tvg-id="Loviribolov.rs" tvg-name="LOV I RIBOLOV" group-title="BALKAN (VAVOO)",LOV I RIBOLOV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2710949016
 #EXTINF:-1 tvg-id="LudZbunjenNormalan.ba" tvg-name="LUD ZBUNJEN NORMALAN" group-title="BALKAN (VAVOO)",LUD ZBUNJEN NORMALAN
@@ -333,8 +313,6 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F784279434
 #EXTINF:-1 tvg-id="MaxcroSelect6.ba" tvg-name="MAXCRO SELECT 6" group-title="BALKAN (VAVOO)",MAXCRO SELECT 6
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3865028858
-#EXTINF:-1 tvg-id="MaxcroSelect8.ba" tvg-name="MAXCRO SELECT 8" group-title="BALKAN (VAVOO)",MAXCRO SELECT 8
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1500452507
 #EXTINF:-1 tvg-id="MiniTV.hr" tvg-name="MINI TV" group-title="BALKAN (VAVOO)",MINI TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2111332007
 #EXTINF:-1 tvg-id="MojaTvPremijerLiga.ba" tvg-name="MOJA TV PREMIJER LIGA" group-title="BALKAN (VAVOO)",MOJA TV PREMIJER LIGA
@@ -349,10 +327,12 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F243810847
 #EXTINF:-1 tvg-id="N1.ba" tvg-name="N1" tvg-logo="https://vavoo.to/live2/logo/1348777290.png" group-title="BALKAN (VAVOO)",N1
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1348777290
-#EXTINF:-1 tvg-id="NatGeo.ba" tvg-name="NAT GEO" group-title="BALKAN (VAVOO)",NAT GEO
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3939261835
-#EXTINF:-1 tvg-id="NatGeoWild.ba" tvg-name="NAT GEO WILD" group-title="BALKAN (VAVOO)",NAT GEO WILD
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2112036279
+#EXTINF:-1 tvg-id="NatGeo.ba" tvg-name="NAT GEO" tvg-logo="https://vavoo.to/live2/logo/822301016.png" group-title="BALKAN (VAVOO)",NAT GEO
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F822301016
+#EXTINF:-1 tvg-id="NatGeoWild.ba" tvg-name="NAT GEO WILD" tvg-logo="https://vavoo.to/live2/logo/3191034074.png" group-title="BALKAN (VAVOO)",NAT GEO WILD
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3191034074
+#EXTINF:-1 tvg-id="NationalGeoWild.ba" tvg-name="NATIONAL GEO WILD HD" group-title="BALKAN (VAVOO)",NATIONAL GEO WILD HD
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1589024375
 #EXTINF:-1 tvg-id="NationalGeographic.hr" tvg-name="NATIONAL GEOGRAPHIC HD" group-title="BALKAN (VAVOO)",NATIONAL GEOGRAPHIC HD
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1939231416
 #EXTINF:-1 tvg-id="NEONTV.ba" tvg-name="NEON TV" group-title="BALKAN (VAVOO)",NEON TV
@@ -363,10 +343,12 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F507653490
 #EXTINF:-1 tvg-id="NetipCinema3.ba" tvg-name="NETIP CINEMA 3" group-title="BALKAN (VAVOO)",NETIP CINEMA 3
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F589432002
+#EXTINF:-1 tvg-id="NetipDomaciFilmovi1.ba" tvg-name="NETIP DOMACI FILMOVI 1" group-title="BALKAN (VAVOO)",NETIP DOMACI FILMOVI 1
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F956183225
 #EXTINF:-1 tvg-id="NetipDomaciFilmovi2.ba" tvg-name="NETIP DOMACI FILMOVI 2" group-title="BALKAN (VAVOO)",NETIP DOMACI FILMOVI 2
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2136885353
-#EXTINF:-1 tvg-id="NickJr.hr" tvg-name="NICK JR" tvg-logo="https://vavoo.to/live2/logo/1086525812.png" group-title="BALKAN (VAVOO)",NICK JR
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1086525812
+#EXTINF:-1 tvg-id="NetipNetflix.ba" tvg-name="NETIP NETFLIX" group-title="BALKAN (VAVOO)",NETIP NETFLIX
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F78698057
 #EXTINF:-1 tvg-id="Nickelodeon.hr" tvg-name="NICKELODEON" group-title="BALKAN (VAVOO)",NICKELODEON
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1762001907
 #EXTINF:-1 tvg-id="NickelodeonHr.ba" tvg-name="NICKELODEON HR" group-title="BALKAN (VAVOO)",NICKELODEON HR
@@ -381,12 +363,14 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1184051403
 #EXTINF:-1 tvg-id="OKanalMusic.ba" tvg-name="O KANAL MUSIC" group-title="BALKAN (VAVOO)",O KANAL MUSIC
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F786558223
-#EXTINF:-1 tvg-id="OBN.ba" tvg-name="OBN" group-title="BALKAN (VAVOO)",OBN
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1749341885
-#EXTINF:-1 tvg-id="OTVValentino.ba" tvg-name="OTV VALENTINO" group-title="BALKAN (VAVOO)",OTV VALENTINO
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3149793644
+#EXTINF:-1 tvg-id="OBN.ba" tvg-name="OBN" tvg-logo="https://vavoo.to/live2/logo/360492582.png" group-title="BALKAN (VAVOO)",OBN
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F360492582
+#EXTINF:-1 tvg-id="OTVValentino.ba" tvg-name="OTV VALENTINO" tvg-logo="https://vavoo.to/live2/logo/2426904498.png" group-title="BALKAN (VAVOO)",OTV VALENTINO
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2426904498
 #EXTINF:-1 tvg-id="Parovi1Live.ba" tvg-name="PAROVI 1 LIVE" group-title="BALKAN (VAVOO)",PAROVI 1 LIVE
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2962569010
+#EXTINF:-1 tvg-id="PepaPracic.ba" tvg-name="PEPA PRAŠCIC" group-title="BALKAN (VAVOO)",PEPA PRAŠCIC
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2322202062
 #EXTINF:-1 tvg-id="Pikaboo.rs" tvg-name="PIKABOO" group-title="BALKAN (VAVOO)",PIKABOO
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F4162582937
 #EXTINF:-1 tvg-id="Pink1.ba" tvg-name="PINK 1" group-title="BALKAN (VAVOO)",PINK 1
@@ -397,26 +381,24 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F109704644
 #EXTINF:-1 tvg-id="PinkAction.rs" tvg-name="PINK ACTION" group-title="BALKAN (VAVOO)",PINK ACTION
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1266026394
-#EXTINF:-1 tvg-id="NovaTV.ba" tvg-name="PINK BH" tvg-logo="https://vavoo.to/live2/logo/2333021344.png" group-title="BALKAN (VAVOO)",PINK BH
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2333021344
 #EXTINF:-1 tvg-id="PinkClassic.rs" tvg-name="PINK CLASSIC" group-title="BALKAN (VAVOO)",PINK CLASSIC
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F366694651
 #EXTINF:-1 tvg-id="PinkComedy.rs" tvg-name="PINK COMEDY" group-title="BALKAN (VAVOO)",PINK COMEDY
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3051675542
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F4042990906
 #EXTINF:-1 tvg-id="PinkCrimeMystery.rs" tvg-name="PINK CRIME & MYSTERY" group-title="BALKAN (VAVOO)",PINK CRIME & MYSTERY
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1398596310
 #EXTINF:-1 tvg-id="PinkExtra.rs" tvg-name="PINK EXTRA" group-title="BALKAN (VAVOO)",PINK EXTRA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2317581732
 #EXTINF:-1 tvg-id="PinkFamily.rs" tvg-name="PINK FAMILY" group-title="BALKAN (VAVOO)",PINK FAMILY
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2969315161
-#EXTINF:-1 tvg-id="PinkFashion.rs" tvg-name="PINK FASHION" group-title="BALKAN (VAVOO)",PINK FASHION
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1375797154
 #EXTINF:-1 tvg-id="PinkFilm.rs" tvg-name="PINK FILM" group-title="BALKAN (VAVOO)",PINK FILM
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F237557944
 #EXTINF:-1 tvg-id="PinkFolk.ba" tvg-name="PINK FOLK" group-title="BALKAN (VAVOO)",PINK FOLK
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2824290269
 #EXTINF:-1 tvg-id="PinkFolk1.rs" tvg-name="PINK FOLK 1" group-title="BALKAN (VAVOO)",PINK FOLK 1
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F4118748881
+#EXTINF:-1 tvg-id="PinkFolk2.rs" tvg-name="PINK FOLK 2" group-title="BALKAN (VAVOO)",PINK FOLK 2
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F4156595885
 #EXTINF:-1 tvg-id="PinkHaha.ba" tvg-name="PINK HAHA" group-title="BALKAN (VAVOO)",PINK HAHA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1982606330
 #EXTINF:-1 tvg-id="PinkHorror.rs" tvg-name="PINK HORROR" group-title="BALKAN (VAVOO)",PINK HORROR
@@ -427,14 +409,14 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3573600116
 #EXTINF:-1 tvg-id="PinkKuvar.rs" tvg-name="PINK KUVAR" group-title="BALKAN (VAVOO)",PINK KUVAR
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2481382455
-#EXTINF:-1 tvg-id="PinkLol.ba" tvg-name="PINK LOL" group-title="BALKAN (VAVOO)",PINK LOL
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1318827435
 #EXTINF:-1 tvg-id="PinkMovies.rs" tvg-name="PINK MOVIES" group-title="BALKAN (VAVOO)",PINK MOVIES
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3434111784
 #EXTINF:-1 tvg-id="PinkMusic1.ba" tvg-name="PINK MUSIC 1" group-title="BALKAN (VAVOO)",PINK MUSIC 1
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F946661176
-#EXTINF:-1 tvg-id="PinkPanter.ba" tvg-name="PINK PANTER" group-title="BALKAN (VAVOO)",PINK PANTER
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3050666820
+#EXTINF:-1 tvg-id="PinkMusic2.rs" tvg-name="PINK MUSIC 2" group-title="BALKAN (VAVOO)",PINK MUSIC 2
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2144116200
+#EXTINF:-1 tvg-id="PinknRoll.rs" tvg-name="PINK N ROLL" group-title="BALKAN (VAVOO)",PINK N ROLL
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3278309033
 #EXTINF:-1 tvg-id="PinkPedia.rs" tvg-name="PINK PEDIA" group-title="BALKAN (VAVOO)",PINK PEDIA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2231709942
 #EXTINF:-1 tvg-id="PinkPlus.rs" tvg-name="PINK PLUS" group-title="BALKAN (VAVOO)",PINK PLUS
@@ -445,8 +427,10 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1973100123
 #EXTINF:-1 tvg-id="PinkRomance.rs" tvg-name="PINK ROMANCE" group-title="BALKAN (VAVOO)",PINK ROMANCE
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3961402740
-#EXTINF:-1 tvg-id="PinkSciFiFantasy.rs" tvg-name="PINK SCI FI & FANTASY" group-title="BALKAN (VAVOO)",PINK SCI FI & FANTASY
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2309828666
+#EXTINF:-1 tvg-id="PinkSciFiFantasy.rs" tvg-name="PINK SCI-FI & FANTASY" group-title="BALKAN (VAVOO)",PINK SCI-FI & FANTASY
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F559958860
+#EXTINF:-1 tvg-id="PinkSerije.rs" tvg-name="PINK SERIJE" group-title="BALKAN (VAVOO)",PINK SERIJE
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F4198860512
 #EXTINF:-1 tvg-id="PinkShow.rs" tvg-name="PINK SHOW" group-title="BALKAN (VAVOO)",PINK SHOW
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F817893838
 #EXTINF:-1 tvg-id="PinkSoap.rs" tvg-name="PINK SOAP" group-title="BALKAN (VAVOO)",PINK SOAP
@@ -463,34 +447,36 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3844486588
 #EXTINF:-1 tvg-id="PinkZabava.rs" tvg-name="PINK ZABAVA" group-title="BALKAN (VAVOO)",PINK ZABAVA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2507990858
-#EXTINF:-1 tvg-id="PodrinjeTv.ba" tvg-name="PODRINJE TV" group-title="BALKAN (VAVOO)",PODRINJE TV
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F236296466
 #EXTINF:-1 tvg-id="PosavinaTV.ba" tvg-name="POSAVINA TV" tvg-logo="https://vavoo.to/live2/logo/3130225182.png" group-title="BALKAN (VAVOO)",POSAVINA TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3130225182
+#EXTINF:-1 tvg-id="PrvaKick.rs" tvg-name="PRVA KICK" group-title="BALKAN (VAVOO)",PRVA KICK
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3746124118
 #EXTINF:-1 tvg-id="PrvaMax.rs" tvg-name="PRVA MAX" group-title="BALKAN (VAVOO)",PRVA MAX
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1795614240
 #EXTINF:-1 tvg-id="PrvaPlus.rs" tvg-name="PRVA PLUS" group-title="BALKAN (VAVOO)",PRVA PLUS
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F700411465
 #EXTINF:-1 tvg-id="PrvaTv.ba" tvg-name="PRVA TV" group-title="BALKAN (VAVOO)",PRVA TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F50943656
+#EXTINF:-1 tvg-id="PrvaTvCg.ba" tvg-name="PRVA TV CG" group-title="BALKAN (VAVOO)",PRVA TV CG
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3016747789
+#EXTINF:-1 tvg-id="PrvaWorldTv.ba" tvg-name="PRVA WORLD TV" group-title="BALKAN (VAVOO)",PRVA WORLD TV
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F240416575
 #EXTINF:-1 tvg-id="RedTV.rs" tvg-name="RED TV" group-title="BALKAN (VAVOO)",RED TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F4071939005
 #EXTINF:-1 tvg-id="TVCG1.me" tvg-name="RTCG 1" group-title="BALKAN (VAVOO)",RTCG 1
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3061453431
-#EXTINF:-1 tvg-id="RTL.hr" tvg-name="RTL" tvg-logo="https://vavoo.to/live2/logo/3157975502.png" group-title="BALKAN (VAVOO)",RTL
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3157975502
-#EXTINF:-1 tvg-id="RTL2.hr" tvg-name="RTL 2" group-title="BALKAN (VAVOO)",RTL 2
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F992994150
+#EXTINF:-1 tvg-id="RTL2.hr" tvg-name="RTL 2" tvg-logo="https://vavoo.to/live2/logo/1457742501.png" group-title="BALKAN (VAVOO)",RTL 2
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1457742501
+#EXTINF:-1 tvg-id="RTLAdria.hr" tvg-name="RTL ADRIA" tvg-logo="https://vavoo.to/live2/logo/1016762712.png" group-title="BALKAN (VAVOO)",RTL ADRIA
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1016762712
 #EXTINF:-1 tvg-id="RTLCrime.hr" tvg-name="RTL CRIME" group-title="BALKAN (VAVOO)",RTL CRIME
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2708798092
-#EXTINF:-1 tvg-id="RTLKockica.hr" tvg-name="RTL KOCKICA" tvg-logo="https://vavoo.to/live2/logo/3251758357.png" group-title="BALKAN (VAVOO)",RTL KOCKICA
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3251758357
+#EXTINF:-1 tvg-id="RTLKockica.hr" tvg-name="RTL KOCKICA" group-title="BALKAN (VAVOO)",RTL KOCKICA
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1930307647
 #EXTINF:-1 tvg-id="RTLLiving.hr" tvg-name="RTL LIVING" tvg-logo="https://vavoo.to/live2/logo/2983585576.png" group-title="BALKAN (VAVOO)",RTL LIVING
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2983585576
-#EXTINF:-1 tvg-id="RTLPassion.hr" tvg-name="RTL PASSION" group-title="BALKAN (VAVOO)",RTL PASSION
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F370959430
-#EXTINF:-1 tvg-id="RtlPlus.ba" tvg-name="RTL PLUS" group-title="BALKAN (VAVOO)",RTL PLUS
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F4134849174
+#EXTINF:-1 tvg-id="RTLPassion.hr" tvg-name="RTL PASSION" tvg-logo="https://vavoo.to/live2/logo/2764286316.png" group-title="BALKAN (VAVOO)",RTL PASSION
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2764286316
 #EXTINF:-1 tvg-id="Rtrs.ba" tvg-name="RTRS" group-title="BALKAN (VAVOO)",RTRS
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F173136522
 #EXTINF:-1 tvg-id="RTRSplus.ba" tvg-name="RTRS PLUS" tvg-logo="https://vavoo.to/live2/logo/928517033.png" group-title="BALKAN (VAVOO)",RTRS PLUS
@@ -507,22 +493,24 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3688766735
 #EXTINF:-1 tvg-id="RTSZivot.rs" tvg-name="RTS ZIVOT" group-title="BALKAN (VAVOO)",RTS ZIVOT
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1008132296
+#EXTINF:-1 tvg-id="RTV1.rs" tvg-name="RTV 1" group-title="BALKAN (VAVOO)",RTV 1
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3206634038
 #EXTINF:-1 tvg-id="RTVCazin.ba" tvg-name="RTV CAZIN" tvg-logo="https://vavoo.to/live2/logo/2808803907.png" group-title="BALKAN (VAVOO)",RTV CAZIN
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2808803907
+#EXTINF:-1 tvg-id="RTVSana.ba" tvg-name="RTV SANA" tvg-logo="https://vavoo.to/live2/logo/1519487790.png" group-title="BALKAN (VAVOO)",RTV SANA
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1519487790
 #EXTINF:-1 tvg-id="RtvTkTuzla.ba" tvg-name="RTV TK TUZLA" tvg-logo="https://vavoo.to/live2/logo/287149973.png" group-title="BALKAN (VAVOO)",RTV TK TUZLA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F287149973
 #EXTINF:-1 tvg-id="SciFi.rs" tvg-name="SCIFI" group-title="BALKAN (VAVOO)",SCIFI
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2981047212
 #EXTINF:-1 tvg-id="SevdahTV.ba" tvg-name="SEVDAH TV" tvg-logo="https://vavoo.to/live2/logo/2738118545.png" group-title="BALKAN (VAVOO)",SEVDAH TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2738118545
-#EXTINF:-1 tvg-id="SmartTelevizija.ba" tvg-name="SMART TELEVIZIJA" tvg-logo="https://vavoo.to/live2/logo/3125687685.png" group-title="BALKAN (VAVOO)",SMART TELEVIZIJA
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3125687685
-#EXTINF:-1 tvg-id="Sos.ba" tvg-name="SOS" group-title="BALKAN (VAVOO)",SOS
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2448169073
+#EXTINF:-1 tvg-id="SosKanal.ba" tvg-name="SOS KANAL" group-title="BALKAN (VAVOO)",SOS KANAL
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3405730466
 #EXTINF:-1 tvg-id="SportKlub1.ba" tvg-name="SPORT KLUB 1" group-title="BALKAN (VAVOO)",SPORT KLUB 1
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F4133020721
-#EXTINF:-1 tvg-id="SportKlub2.ba" tvg-name="SPORT KLUB 2" group-title="BALKAN (VAVOO)",SPORT KLUB 2
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2985860833
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2074791740
+#EXTINF:-1 tvg-id="SportKlub2LiveDuringEventsOnly.ba" tvg-name="SPORT KLUB 2 [LIVE DURING EVENTS ONLY]" group-title="BALKAN (VAVOO)",SPORT KLUB 2 [LIVE DURING EVENTS ONLY]
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2936483261
 #EXTINF:-1 tvg-id="SportKlub3.ba" tvg-name="SPORT KLUB 3" group-title="BALKAN (VAVOO)",SPORT KLUB 3
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2358818641
 #EXTINF:-1 tvg-id="SportKlub4.ba" tvg-name="SPORT KLUB 4" group-title="BALKAN (VAVOO)",SPORT KLUB 4
@@ -533,48 +521,62 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F926578673
 #EXTINF:-1 tvg-id="SportKlub8.ba" tvg-name="SPORT KLUB 8" group-title="BALKAN (VAVOO)",SPORT KLUB 8
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3043680288
+#EXTINF:-1 tvg-id="SportKlubFight.ba" tvg-name="SPORT KLUB FIGHT" tvg-logo="https://vavoo.to/live2/logo/3944612551.png" group-title="BALKAN (VAVOO)",SPORT KLUB FIGHT
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3944612551
 #EXTINF:-1 tvg-id="SportKlubGolf.ba" tvg-name="SPORT KLUB GOLF" tvg-logo="https://vavoo.to/live2/logo/3604260757.png" group-title="BALKAN (VAVOO)",SPORT KLUB GOLF
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3604260757
 #EXTINF:-1 tvg-id="SportTv1.ba" tvg-name="SPORT TV 1" group-title="BALKAN (VAVOO)",SPORT TV 1
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1645162648
 #EXTINF:-1 tvg-id="SportskaTV.hr" tvg-name="SPORTSKA TV" group-title="BALKAN (VAVOO)",SPORTSKA TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1583059029
-#EXTINF:-1 tvg-id="StarCrime.ba" tvg-name="STAR CRIME" tvg-logo="https://vavoo.to/live2/logo/852536790.png" group-title="BALKAN (VAVOO)",STAR CRIME
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F852536790
+#EXTINF:-1 tvg-id="StarChannel.ba" tvg-name="STAR CHANNEL" group-title="BALKAN (VAVOO)",STAR CHANNEL
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2996132298
 #EXTINF:-1 tvg-id="StarLife.rs" tvg-name="STAR LIFE" group-title="BALKAN (VAVOO)",STAR LIFE
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F567673356
 #EXTINF:-1 tvg-id="StarMovies.ba" tvg-name="STAR MOVIES" group-title="BALKAN (VAVOO)",STAR MOVIES
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1300525240
-#EXTINF:-1 tvg-id="StudioB.rs" tvg-name="STUDIO B" group-title="BALKAN (VAVOO)",STUDIO B
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3830380986
 #EXTINF:-1 tvg-id="SUPERSTARTV.rs" tvg-name="SUPER STAR TV HD" group-title="BALKAN (VAVOO)",SUPER STAR TV HD
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1773133498
-#EXTINF:-1 tvg-id="SuperTV.ba" tvg-name="SUPER TV" tvg-logo="https://vavoo.to/live2/logo/2327216525.png" group-title="BALKAN (VAVOO)",SUPER TV
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2327216525
 #EXTINF:-1 tvg-id="TatabradaTV.ba" tvg-name="TATABRADA TV" group-title="BALKAN (VAVOO)",TATABRADA TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F783672446
+#EXTINF:-1 tvg-id="TkTuzla.ba" tvg-name="TK TUZLA" group-title="BALKAN (VAVOO)",TK TUZLA
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F924585577
 #EXTINF:-1 tvg-id="TkTuzlaBh.ba" tvg-name="TK TUZLA BH" group-title="BALKAN (VAVOO)",TK TUZLA BH
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2043372515
 #EXTINF:-1 tvg-id="Tlc.ba" tvg-name="TLC" group-title="BALKAN (VAVOO)",TLC
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3473390408
 #EXTINF:-1 tvg-id="TomAndJerry.ba" tvg-name="TOM AND JERRY" tvg-logo="https://vavoo.to/live2/logo/829106058.png" group-title="BALKAN (VAVOO)",TOM AND JERRY
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F829106058
+#EXTINF:-1 tvg-id="TopTV.rs" tvg-name="TOP TV" tvg-logo="https://vavoo.to/live2/logo/2292980296.png" group-title="BALKAN (VAVOO)",TOP TV
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2292980296
 #EXTINF:-1 tvg-id="Toxic.ba" tvg-name="TOXIC" tvg-logo="https://vavoo.to/live2/logo/2096109922.png" group-title="BALKAN (VAVOO)",TOXIC
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2096109922
+#EXTINF:-1 tvg-id="TravelChannel.ba" tvg-name="TRAVEL CHANNEL" group-title="BALKAN (VAVOO)",TRAVEL CHANNEL
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F494867044
 #EXTINF:-1 tvg-id="TvGlasDrine.ba" tvg-name="TV GLAS DRINE" tvg-logo="https://vavoo.to/live2/logo/3842226300.png" group-title="BALKAN (VAVOO)",TV GLAS DRINE
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3842226300
+#EXTINF:-1 tvg-id="TvNoviPazar.ba" tvg-name="TV NOVI PAZAR" group-title="BALKAN (VAVOO)",TV NOVI PAZAR
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2682748849
 #EXTINF:-1 tvg-id="TvSarajevo.ba" tvg-name="TV SARAJEVO" tvg-logo="https://vavoo.to/live2/logo/1022425106.png" group-title="BALKAN (VAVOO)",TV SARAJEVO
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1022425106
+#EXTINF:-1 tvg-id="TvSehara.ba" tvg-name="TV SEHARA" group-title="BALKAN (VAVOO)",TV SEHARA
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F9735466
+#EXTINF:-1 tvg-id="TvSevdah.ba" tvg-name="TV SEVDAH" group-title="BALKAN (VAVOO)",TV SEVDAH
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3016725456
 #EXTINF:-1 tvg-id="TvSlon.ba" tvg-name="TV SLON" group-title="BALKAN (VAVOO)",TV SLON
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1921712595
 #EXTINF:-1 tvg-id="TVSlonExtra.ba" tvg-name="TV SLON EXTRA" tvg-logo="https://vavoo.to/live2/logo/392740988.png" group-title="BALKAN (VAVOO)",TV SLON EXTRA
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F392740988
 #EXTINF:-1 tvg-id="TvUsk.ba" tvg-name="TV USK" tvg-logo="https://vavoo.to/live2/logo/532341749.png" group-title="BALKAN (VAVOO)",TV USK
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F532341749
+#EXTINF:-1 tvg-id="TvVijestiCg.ba" tvg-name="TV VIJESTI CG" group-title="BALKAN (VAVOO)",TV VIJESTI CG
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1464267314
 #EXTINF:-1 tvg-id="TV1000.hr" tvg-name="TV1000" group-title="BALKAN (VAVOO)",TV1000
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2742200248
 #EXTINF:-1 tvg-id="UNATV.rs" tvg-name="UNA TV" tvg-logo="https://vavoo.to/live2/logo/3221509248.png" group-title="BALKAN (VAVOO)",UNA TV
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3221509248
+#EXTINF:-1 tvg-id="ValentinoMusic.ba" tvg-name="VALENTINO MUSIC" group-title="BALKAN (VAVOO)",VALENTINO MUSIC
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2834889577
 #EXTINF:-1 tvg-id="Vavoom.rs" tvg-name="VAVOOM" group-title="BALKAN (VAVOO)",VAVOOM
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1411303991
 #EXTINF:-1 tvg-id="Viasat.Explore.hr" tvg-name="VIASAT EXPLORE" group-title="BALKAN (VAVOO)",VIASAT EXPLORE
@@ -583,6 +585,8 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2809579529
 #EXTINF:-1 tvg-id="Viasat.Nature.hr" tvg-name="VIASAT NATURE" group-title="BALKAN (VAVOO)",VIASAT NATURE
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F4180679982
+#EXTINF:-1 tvg-id="Xtoxic.ba" tvg-name="X-TOXIC" group-title="BALKAN (VAVOO)",X-TOXIC
+https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1295762615
 #EXTINF:-1 tvg-id="Zadruga1.ba" tvg-name="ZADRUGA 1" group-title="BALKAN (VAVOO)",ZADRUGA 1
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1206196149
 #EXTINF:-1 tvg-id="Zadruga2.ba" tvg-name="ZADRUGA 2" group-title="BALKAN (VAVOO)",ZADRUGA 2
@@ -591,11 +595,7 @@ https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1025852629
 #EXTINF:-1 tvg-id="Zadruga4.ba" tvg-name="ZADRUGA 4" group-title="BALKAN (VAVOO)",ZADRUGA 4
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F2399508677
-#EXTINF:-1 tvg-id="ZadrugaLive2.rs" tvg-name="ZADRUGA LIVE 2" group-title="BALKAN (VAVOO)",ZADRUGA LIVE 2
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F858663042
 #EXTINF:-1 tvg-id="ZadrugaLive3.rs" tvg-name="ZADRUGA LIVE 3" group-title="BALKAN (VAVOO)",ZADRUGA LIVE 3
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F239993138
-#EXTINF:-1 tvg-id="ZadrugaLive4.rs" tvg-name="ZADRUGA LIVE 4" group-title="BALKAN (VAVOO)",ZADRUGA LIVE 4
-https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F3161382178
 #EXTINF:-1 tvg-id="Zivinice.ba" tvg-name="ZIVINICE" group-title="BALKAN (VAVOO)",ZIVINICE
 https://withered-frost-8444.hallgrunt.workers.dev/manifest.m3u8?url=https%3A%2F%2Fwww.vavoo.to%2Flive%2Fplay%2F1416666208
